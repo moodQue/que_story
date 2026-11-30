@@ -1,51 +1,51 @@
 {
-  "scan_set_id": "2026-11-29-daily-v1",
+  "scan_set_id": "2026-11-30-daily-v1",
   "date": "2026-11-30",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
-      "id": "muse_20261129_q1_v1",
-      "theme": "black_friday_deal_hunt_gone_wrong",
+      "id": "muse_20261130_q1_v1",
+      "theme": "gta6_fidelity_is_the_design_stepping_in",
       "state_target": "current_state",
-      "prompt": "Black Friday's in full swing — and one of the day's big deals already went sideways, Marvel Snap's offer blowing up in its face. Tonight, you're in the middle of the hunt — where are you in it?",
+      "prompt": "GTA 6 is what happens when fidelity becomes the game itself — Vice City so detailed the world IS the design. Tonight, you're standing at the edge of it — how do you step in?",
       "options": [
         {
-          "id": "chargein",
-          "text": "Charging in — the hunt's the whole point, deals be damned."
+          "id": "divein",
+          "text": "Diving straight in — a world this alive, I want all of it tonight."
         },
         {
-          "id": "picksteady",
-          "text": "Picking through it steady — one good find beats a cart full of noise."
+          "id": "soakdetails",
+          "text": "Soaking in the details slow — every street corner is worth a look."
         },
         {
-          "id": "highlights",
-          "text": "Hanging back for the highlights — the real deals will find me."
+          "id": "sidelines",
+          "text": "Watching from the sidelines for now — I'll step in when I'm ready."
         },
         {
-          "id": "burned",
-          "text": "Burned by a deal that went wrong — tonight's hunt can keep its bargains."
+          "id": "toomuch",
+          "text": "Overwhelmed by how much world there is — where would I even start?"
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261129_q2_v1",
-      "theme": "gta6_launch_week_verdict_hype",
+      "id": "muse_20261130_q2_v1",
+      "theme": "gta6_skeptic_converted_won_over",
       "state_target": "current_state",
-      "prompt": "Launch week's verdict is landing — a week in, everyone's asking the same thing: did GTA 6 actually live up to the hype? Tonight, where do you land on it?",
+      "prompt": "One longtime skeptic just admitted it: 'I've never liked GTA games. GTA 6 changed my mind.' Tonight, a thing you swore wasn't for you is suddenly pulling you in — where are you with that?",
       "options": [
         {
-          "id": "delivered",
-          "text": "It delivered — buzzing, and the hype was worth it."
+          "id": "wonover",
+          "text": "Won over — buzzing, and the skeptic in me has gone quiet."
         },
         {
           "id": "turningover",
-          "text": "Still turning it over — the verdict's not settled in my head yet."
+          "text": "Still turning it over — the change of heart hasn't settled yet."
         },
         {
           "id": "takingitslow",
-          "text": "Taking it slow — letting Vice City sink in at my own pace."
+          "text": "Taking it slow — letting Vice City win me over at my own pace."
         },
         {
           "id": "flat",
@@ -55,47 +55,47 @@
       "allow_skip": true
     },
     {
-      "id": "muse_20261129_q3_v1",
-      "theme": "dragon_ball_super_saiyan_form_returns_35_years",
+      "id": "muse_20261130_q3_v1",
+      "theme": "canceled_star_wars_game_leak_what_if",
       "state_target": "response_tendency",
-      "prompt": "Dragon Ball just brought back a Super Saiyan form that hasn't been seen in 35 years — something fans thought was gone for good is back on the table. Tonight, a comeback you never expected is staring you in the face — what do you do?",
+      "prompt": "A canceled EA Star Wars game just surfaced in a huge leak — footage of a game that will never exist. Tonight, something gone for good is suddenly right in front of you — what do you do with that?",
       "options": [
         {
-          "id": "divein",
-          "text": "Diving straight back in — 35 years is a long time to wait."
+          "id": "everyclip",
+          "text": "Diving into every leaked clip — if I can't play it, I'll see all of it."
         },
         {
-          "id": "easein",
-          "text": "Easing back in slow — I want to see if it still feels like home."
+          "id": "whatif",
+          "text": "Savoring the what-if slow — imagining the game it could have been."
         },
         {
           "id": "sidelines",
-          "text": "Watching from the sidelines — I'll see how this one lands first."
+          "text": "Watching from the sidelines — a peek is enough, I'll let it go."
         },
         {
-          "id": "toomuch",
-          "text": "Overwhelmed by 35 years of catching up — where would I even start?"
+          "id": "stings",
+          "text": "It stings a little — a whole world, built and then shelved."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261129_q4_v1",
-      "theme": "parade_morning_after_table_drink",
+      "id": "muse_20261130_q4_v1",
+      "theme": "survivor_series_watch_party_table",
       "state_target": "desired_state",
-      "prompt": "The parade finally stepped off yesterday morning — Devo bringing 'Whip It' under the balloons, the whole Saturday scene. Tonight, the parade table's still set — if someone handled it while the day winds down, what would you want beside you?",
+      "prompt": "Survivor Series is live tonight — the matches are rolling and the watch-party table's set. If someone handled it while the night plays out, what would you want beside you?",
       "options": [
         {
-          "id": "cocoa",
-          "text": "A big mug of cocoa — slow sips while the day settles."
+          "id": "fullspread",
+          "text": "The full spread — loaded nachos, the works, the night deserves it."
         },
         {
-          "id": "mule",
-          "text": "Virgin or hard — a Moscow mule hits just right tonight."
+          "id": "slowsnacks",
+          "text": "Something slow and easy — snacks I can graze while the matches roll."
         },
         {
-          "id": "leftovers",
-          "text": "The leftover plate — a little of everything, no cooking, no rush."
+          "id": "steadyfavorite",
+          "text": "My steady favorite — the same plate I always reach for on big nights."
         },
         {
           "id": "justwater",
@@ -105,51 +105,51 @@
       "allow_skip": true
     },
     {
-      "id": "muse_20261129_q5_v1",
-      "theme": "devo_whip_it_parade_sound",
+      "id": "muse_20261130_q5_v1",
+      "theme": "dune3_free_adaptation_return_to_arrakis_sound",
       "state_target": "context_only",
-      "prompt": "Devo brought 'Whip It' to the parade — a song from 1980 cracking open the biggest morning of the year. Tonight, which sound of that moment is yours?",
+      "prompt": "Villeneuve says Dune 3 is a 'free adaptation' — Arrakis coming back on his own terms, a familiar world made new. Tonight, which sound of that return is yours?",
       "options": [
         {
-          "id": "chorus",
-          "text": "The full whip-crack chorus — loud, weird, perfect."
+          "id": "desertswell",
+          "text": "The full desert swell — huge, sweeping, the dunes coming back loud."
         },
         {
-          "id": "singalong",
-          "text": "Singing along with the crowd — everyone's on the chorus."
+          "id": "sanddrift",
+          "text": "The quiet sand drifting underneath — the part that sneaks up on you."
         },
         {
-          "id": "synth",
-          "text": "The quiet synth underneath — the part that sneaks up on you."
+          "id": "familiar",
+          "text": "The familiar theme, hummed along — the part I already know by heart."
         },
         {
-          "id": "skipreplay",
-          "text": "Skipping the replay — I've heard it, my quiet tonight is enough."
+          "id": "silence",
+          "text": "Silence — let the desert speak for itself tonight."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261129_q6_v1",
-      "theme": "shrek5_new_look_sinking_in_hour",
+      "id": "muse_20261130_q6_v1",
+      "theme": "black_friday_last_stretch_hour_ahead",
       "state_target": "desired_state",
-      "prompt": "Shrek 5's new look is out — and the internet is not quiet about it. In the hour ahead, the new Shrek's still sinking in — how does it sit with you?",
+      "prompt": "Black Friday's last stretch is here — Fanatical's sale still has thousands of PC game deals up, but the clock's running out. In the hour ahead, how does the end of the hunt feel?",
       "options": [
         {
-          "id": "warming",
-          "text": "Warming to it — give it an hour and it'll grow on me."
+          "id": "lastsweep",
+          "text": "One last sweep — the sale ends tonight and I'm not done yet."
         },
         {
-          "id": "sideeye",
-          "text": "Still side-eyeing it — that's not quite my Shrek."
+          "id": "leftovers",
+          "text": "Browsing the leftovers slow — the best finds hide at the end."
         },
         {
-          "id": "memes",
-          "text": "Diving into the reactions — the memes are half the fun tonight."
+          "id": "listchecked",
+          "text": "Steady, list in hand — checking off what's left, no rush."
         },
         {
-          "id": "parkingit",
-          "text": "Parking it — the old Shrek's still mine, no rush to decide."
+          "id": "done",
+          "text": "Done with deals — the hunt's had its hour, I'm switching off."
         }
       ],
       "allow_skip": true
