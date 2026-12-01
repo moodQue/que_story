@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-01-daily-v1",
+  "date": "2026-12-02",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261201_q1_v1",
+      "theme": "cyber_monday_last_hours_deal_hunt",
+      "state_target": "current_state",
+      "prompt": "Cyber Monday's last hours are here — Apple's deals are live and the clock's running out. Tonight, you're staring down the final stretch of the hunt — how's it sitting with you?",
+      "options": [
+        {
+          "id": "stillhunting",
+          "text": "Still hunting — one more tab, one more deal before the clock runs out."
+        },
+        {
+          "id": "doneandsettled",
+          "text": "Done and settled — got what I came for, the night's mine now."
+        },
+        {
+          "id": "tabsoverwhelm",
+          "text": "Tabs everywhere, decision fatigue — too many deals, I can't pick."
+        },
+        {
+          "id": "lettingitpass",
+          "text": "Letting it pass — the sale can end tonight without me."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261201_q2_v1",
+      "theme": "starfighter_trailer_first_look_reveal",
+      "state_target": "current_state",
+      "prompt": "The first Star Wars Starfighter trailer dropped yesterday — the first look is out in the world. How does the reveal land with you?",
+      "options": [
+        {
+          "id": "watchedtwice",
+          "text": "Watched it twice already — buzzing, and the theories are starting."
+        },
+        {
+          "id": "savingfirstwatch",
+          "text": "Saving the first watch — I'll sit with it properly when the night slows down."
+        },
+        {
+          "id": "framebyframe",
+          "text": "Already deep in the frame-by-frame — every detail matters tonight."
+        },
+        {
+          "id": "lettingitwait",
+          "text": "Letting it wait — trailers come and go, I'll catch it when I catch it."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261201_q3_v1",
+      "theme": "gta6_ending_explained_spoiler_dilemma",
+      "state_target": "response_tendency",
+      "prompt": "GTA 6's ending is being explained everywhere tonight — and the spoilers are in every feed. The ending you've waited years for is one click away — what do you do?",
+      "options": [
+        {
+          "id": "readingitnow",
+          "text": "Reading it now — if the ending's out there, I want to know."
+        },
+        {
+          "id": "dodging",
+          "text": "Dodging every headline — I'll find out when I play it myself."
+        },
+        {
+          "id": "finishedalready",
+          "text": "Finished it already — sitting with how it landed."
+        },
+        {
+          "id": "spoiledsting",
+          "text": "Frustrated — the ending I waited for, spoiled in a headline."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261201_q4_v1",
+      "theme": "hunger_games_movie_night_table",
+      "state_target": "desired_state",
+      "prompt": "The Hunger Games held strong over Thanksgiving weekend — the box office is still buzzing, and tonight's a movie night. If someone handled the table while the film plays, what would you want beside you?",
+      "options": [
+        {
+          "id": "fullspread",
+          "text": "The full movie-night spread — popcorn piled high, candy on the side."
+        },
+        {
+          "id": "graze",
+          "text": "Something slow to graze — snacks I can pick at through the whole film."
+        },
+        {
+          "id": "steadyfavorite",
+          "text": "My steady favorite — the same plate I always reach for on film nights."
+        },
+        {
+          "id": "justwater",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261201_q5_v1",
+      "theme": "harry_potter_free_audiobooks_tomorrow_sound",
+      "state_target": "context_only",
+      "prompt": "Harry Potter drops three free audiobook releases today — a story you already love, coming back to your ears for free. Tonight, with the drop live, which sound is yours?",
+      "options": [
+        {
+          "id": "narratorvoice",
+          "text": "The narrator's voice, already playing in my head — today it's free and real."
+        },
+        {
+          "id": "softunderneath",
+          "text": "Something soft underneath — lofi while I wait for the drop."
+        },
+        {
+          "id": "hummingtheme",
+          "text": "Humming the theme while I wait — I know every note by heart."
+        },
+        {
+          "id": "silenceholds",
+          "text": "Silence — letting the quiet hold the story until tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261201_q6_v1",
+      "theme": "avengers_doom_easter_egg_hunt_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "Avengers: Doomsday seems to be hiding an MF DOOM easter egg — the hunt for the hidden detail is on tonight. In the hour ahead, how do you sit with a secret hiding in plain sight?",
+      "options": [
+        {
+          "id": "framehunt",
+          "text": "Hunting frame by frame — the hidden detail is out there tonight."
+        },
+        {
+          "id": "cometome",
+          "text": "Letting it come to me — someone will spot it, I'll catch the reveal."
+        },
+        {
+          "id": "rewatchonce",
+          "text": "Steady, rewatching the trailer once more — the clue's in there somewhere."
+        },
+        {
+          "id": "lettingitgo",
+          "text": "Letting it go — the easter egg can wait, my evening can't."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
