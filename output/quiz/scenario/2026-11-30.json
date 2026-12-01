@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-11-30-daily-v1",
+  "date": "2026-11-30",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261130_q1_v1",
+      "theme": "gta6_fidelity_is_the_design_stepping_in",
+      "state_target": "current_state",
+      "prompt": "GTA 6 is what happens when fidelity becomes the game itself — Vice City so detailed the world IS the design. Tonight, you're standing at the edge of it — how do you step in?",
+      "options": [
+        {
+          "id": "divein",
+          "text": "Diving straight in — a world this alive, I want all of it tonight."
+        },
+        {
+          "id": "soakdetails",
+          "text": "Soaking in the details slow — every street corner is worth a look."
+        },
+        {
+          "id": "sidelines",
+          "text": "Watching from the sidelines for now — I'll step in when I'm ready."
+        },
+        {
+          "id": "toomuch",
+          "text": "Overwhelmed by how much world there is — where would I even start?"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261130_q2_v1",
+      "theme": "gta6_skeptic_converted_won_over",
+      "state_target": "current_state",
+      "prompt": "One longtime skeptic just admitted it: 'I've never liked GTA games. GTA 6 changed my mind.' Tonight, a thing you swore wasn't for you is suddenly pulling you in — where are you with that?",
+      "options": [
+        {
+          "id": "wonover",
+          "text": "Won over — buzzing, and the skeptic in me has gone quiet."
+        },
+        {
+          "id": "turningover",
+          "text": "Still turning it over — the change of heart hasn't settled yet."
+        },
+        {
+          "id": "takingitslow",
+          "text": "Taking it slow — letting Vice City win me over at my own pace."
+        },
+        {
+          "id": "flat",
+          "text": "A bit flat after all that build-up — the hype set the bar too high."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261130_q3_v1",
+      "theme": "canceled_star_wars_game_leak_what_if",
+      "state_target": "response_tendency",
+      "prompt": "A canceled EA Star Wars game just surfaced in a huge leak — footage of a game that will never exist. Tonight, something gone for good is suddenly right in front of you — what do you do with that?",
+      "options": [
+        {
+          "id": "everyclip",
+          "text": "Diving into every leaked clip — if I can't play it, I'll see all of it."
+        },
+        {
+          "id": "whatif",
+          "text": "Savoring the what-if slow — imagining the game it could have been."
+        },
+        {
+          "id": "sidelines",
+          "text": "Watching from the sidelines — a peek is enough, I'll let it go."
+        },
+        {
+          "id": "stings",
+          "text": "It stings a little — a whole world, built and then shelved."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261130_q4_v1",
+      "theme": "survivor_series_watch_party_table",
+      "state_target": "desired_state",
+      "prompt": "Survivor Series is live tonight — the matches are rolling and the watch-party table's set. If someone handled it while the night plays out, what would you want beside you?",
+      "options": [
+        {
+          "id": "fullspread",
+          "text": "The full spread — loaded nachos, the works, the night deserves it."
+        },
+        {
+          "id": "slowsnacks",
+          "text": "Something slow and easy — snacks I can graze while the matches roll."
+        },
+        {
+          "id": "steadyfavorite",
+          "text": "My steady favorite — the same plate I always reach for on big nights."
+        },
+        {
+          "id": "justwater",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261130_q5_v1",
+      "theme": "dune3_free_adaptation_return_to_arrakis_sound",
+      "state_target": "context_only",
+      "prompt": "Villeneuve says Dune 3 is a 'free adaptation' — Arrakis coming back on his own terms, a familiar world made new. Tonight, which sound of that return is yours?",
+      "options": [
+        {
+          "id": "desertswell",
+          "text": "The full desert swell — huge, sweeping, the dunes coming back loud."
+        },
+        {
+          "id": "sanddrift",
+          "text": "The quiet sand drifting underneath — the part that sneaks up on you."
+        },
+        {
+          "id": "familiar",
+          "text": "The familiar theme, hummed along — the part I already know by heart."
+        },
+        {
+          "id": "silence",
+          "text": "Silence — let the desert speak for itself tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261130_q6_v1",
+      "theme": "black_friday_last_stretch_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "Black Friday's last stretch is here — Fanatical's sale still has thousands of PC game deals up, but the clock's running out. In the hour ahead, how does the end of the hunt feel?",
+      "options": [
+        {
+          "id": "lastsweep",
+          "text": "One last sweep — the sale ends tonight and I'm not done yet."
+        },
+        {
+          "id": "leftovers",
+          "text": "Browsing the leftovers slow — the best finds hide at the end."
+        },
+        {
+          "id": "listchecked",
+          "text": "Steady, list in hand — checking off what's left, no rush."
+        },
+        {
+          "id": "done",
+          "text": "Done with deals — the hunt's had its hour, I'm switching off."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}

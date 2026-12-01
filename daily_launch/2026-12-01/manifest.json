@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-01",
+  "territory": "the_pressure",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Akira",
+    "artist": "AGST",
+    "epidemic_track_id": "143244",
+    "duration_seconds": 186.0,
+    "bpm": 85.0,
+    "scene": "Synthwave",
+    "tier": "Tier 1",
+    "plays_in_scene": 66,
+    "search_url": "https://www.epidemicsound.com/search/?term=Akira%20AGST",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJZX9MFKWD1WB7N48WQ8PMEN.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2026-12-01_reel.mp4",
+        "caption_file": "2026-12-01_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_01_field_report_morning.png",
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#MoodQue #pressureMood #EmotionalIntelligence #MindsetShift #LateNightThoughts #pressuretok #aesthetic #mindset #nightaesthetic #pressureenergy #pressureseason #pressurewisdom #moodregulation #pressurejourney #shadowwork #pressurethoughts #emotionalregulation #moodboard #pressurevibes #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "06:00",
+          "image": "slide_01_field_report_morning.png",
+          "caption": "The weight you feel this morning is real — meet it steady, not braced, and it becomes something you can actually move through."
+        },
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "You're in the middle of it right now, and the middle is supposed to feel like this — keep your footing, not your speed."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "Whatever the day pressed against you, it pressed against something that held — that's worth sitting with before you let it go."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2026-12-01_reel.mp4",
+      "caption_file": "2026-12-01_tiktok_caption.txt"
+    },
+    "pinterest": {
+      "boards": [
+        "Storm Lands — Pressure & Intensity"
+      ],
+      "keywords": [
+        "dealing with pressure",
+        "stress management",
+        "when everything feels urgent",
+        "high stakes days",
+        "channeling frustration"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: Why the Hard Part of a Difficult Season Is Actually Doing Something Important",
+          "description": "Relief only feels like relief because something real came before it — the difficulty isn't background noise, it's what gives the easier moment its weight.\n\nFor days about dealing with pressure, stress management, when everything feels urgent, high stakes days.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-09_the_pressure_pisces_938"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: Why the Hard Part of a Difficult Season Is Actually Doing Something Important",
+          "description": "When you're in the middle of a hard stretch and nothing has resolved yet, that's not a stall. That's the part of the arc that makes the resolution mean something when it arrives.\n\nFor days about high stakes days, channeling frustration, dealing with pressure, stress management.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-09_the_pressure_pisces_938"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: Why the Hard Part of a Difficult Season Is Actually Doing Something Important",
+          "description": "The mind measures value against difficulty. A moment of ease after sustained pressure lands completely differently than the same ease in a smooth, uneventful run — same feeling, different depth.\n\nFor days about stress management, when everything feels urgent, high stakes days, channeling frustration.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-09_the_pressure_pisces_938"
+        },
+        {
+          "image": "slide_02_the_arc.png",
+          "title": "Why the Hard Part of a Difficult Season Is Actually Doing Something Important",
+          "description": "The next time you feel genuine relief, slow down long enough to actually feel it. That contrast is information — your signal that something real was at stake and something real shifted.\n\nFor days about channeling frustration, dealing with pressure, stress management, when everything feels urgent.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-09_the_pressure_pisces_938"
+        },
+        {
+          "image": "slide_03_ques_read.png",
+          "title": "Why the Hard Part of a Difficult Season Is Actually Doing Something Important",
+          "description": "Sitting steadily inside a hard season, without forcing a resolution before it's ready, is one of the quieter forms of strength. The story can't skip this part and still earn its ending.\n\nFor days about when everything feels urgent, high stakes days, channeling frustration, dealing with pressure.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-09_the_pressure_pisces_938"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "Why the Hard Part of a Difficult Season Is Actually Doing Something Important",
+          "description": "Relief only feels like relief because something real came before it — the difficulty isn't background noise, it's what gives the easier moment its weight.\n\nFor days about dealing with pressure, stress management, when everything feels urgent, high stakes days.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-09_the_pressure_pisces_938"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "Why the Hard Part of a Difficult Season Is Actually Doing Something Important",
+          "description": "When you're in the middle of a hard stretch and nothing has resolved yet, that's not a stall. That's the part of the arc that makes the resolution mean something when it arrives.\n\nFor days about high stakes days, channeling frustration, dealing with pressure, stress management.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-09_the_pressure_pisces_938"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2026-12-01_instagram_caption.txt",
+    "2026-12-01_lemon8.txt",
+    "2026-12-01_metadata.json",
+    "2026-12-01_pinterest_caption.txt",
+    "2026-12-01_pinterest_pin_01.txt",
+    "2026-12-01_pinterest_pin_02.txt",
+    "2026-12-01_pinterest_pin_03.txt",
+    "2026-12-01_pinterest_pin_05.txt",
+    "2026-12-01_pinterest_pin_06.txt",
+    "2026-12-01_pinterest_pin_07.txt",
+    "2026-12-01_pinterest_pin_08.txt",
+    "2026-12-01_pinterest_pins.json",
+    "2026-12-01_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_01_field_report_morning.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2026-12-01_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}
