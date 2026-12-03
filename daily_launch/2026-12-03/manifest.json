@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-03",
+  "territory": "the_current",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Make Yourself Useful",
+    "artist": "Auxjack",
+    "epidemic_track_id": "145915",
+    "duration_seconds": 162.0,
+    "bpm": 87.0,
+    "scene": "City_Walk",
+    "tier": "Tier 1",
+    "plays_in_scene": 138,
+    "search_url": "https://www.epidemicsound.com/search/?term=Make%20Yourself%20Useful%20Auxjack",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK66STGKSSDX3E9W4NK7GC6N.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2026-12-03_reel.mp4",
+        "caption_file": "2026-12-03_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_01_field_report_morning.png",
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#middleway #balanceavoidsdestructiveextremes #buddhism #balance #moderation #moodquebuddhism #emotionalintelligence #mindsetreframe #middlewaystory #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "06:00",
+          "image": "slide_01_field_report_morning.png",
+          "caption": "The current is steady today — not flat, but held. Find the line between pushing too hard and not enough, and ride it."
+        },
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "You don't need more force right now. The move that works is the one that doesn't cost you the next one."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "You held the middle today. That's not a small thing. The quarter moon cuts away what you no longer need to carry."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2026-12-03_reel.mp4",
+      "caption_file": "2026-12-03_tiktok_caption.txt"
+    },
+    "pinterest": {
+      "boards": [
+        "Lit Realms — Connection & Energy"
+      ],
+      "keywords": [
+        "social energy",
+        "feeling connected",
+        "high energy days",
+        "community",
+        "extrovert energy"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: Why Balance Is Actually the Hardest Thing to Maintain (And How to Stop Losing It)",
+          "description": "Balance isn't a midpoint you reach and stay at — it's a continuous set of small corrections, the way a rider adjusts weight on a moving horse without ever fully stopping.\n\nFor days about social energy, feeling connected, high energy days, community.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_current_capricorn_487"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: Why Balance Is Actually the Hardest Thing to Maintain (And How to Stop Losing It)",
+          "description": "Every mood, relationship, and workflow generates its own momentum in one direction; the work is noticing that pull before it runs unchecked.\n\nFor days about community, extrovert energy, social energy, feeling connected.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_current_capricorn_487"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: Why Balance Is Actually the Hardest Thing to Maintain (And How to Stop Losing It)",
+          "description": "Going all-in and completely withdrawing are two faces of the same pattern — both happen when one force has been left unquestioned long enough to take over.\n\nFor days about feeling connected, high energy days, community, extrovert energy.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_current_capricorn_487"
+        },
+        {
+          "image": "slide_02_the_arc.png",
+          "title": "Why Balance Is Actually the Hardest Thing to Maintain (And How to Stop Losing It)",
+          "description": "The first correction is almost never an action — it's naming which direction you're being pulled, because you can't redirect a force you haven't identified yet.\n\nFor days about extrovert energy, social energy, feeling connected, high energy days.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_current_capricorn_487"
+        },
+        {
+          "image": "slide_03_ques_read.png",
+          "title": "Why Balance Is Actually the Hardest Thing to Maintain (And How to Stop Losing It)",
+          "description": "Intensity isn't the problem; the problem is intensity with no counterpressure — the middle way isn't about dialing things down, it's about keeping any single current from breaking what it flows through.\n\nFor days about high energy days, community, extrovert energy, social energy.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_current_capricorn_487"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "Why Balance Is Actually the Hardest Thing to Maintain (And How to Stop Losing It)",
+          "description": "Balance isn't a midpoint you reach and stay at — it's a continuous set of small corrections, the way a rider adjusts weight on a moving horse without ever fully stopping.\n\nFor days about social energy, feeling connected, high energy days, community.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_current_capricorn_487"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "Why Balance Is Actually the Hardest Thing to Maintain (And How to Stop Losing It)",
+          "description": "Every mood, relationship, and workflow generates its own momentum in one direction; the work is noticing that pull before it runs unchecked.\n\nFor days about community, extrovert energy, social energy, feeling connected.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_current_capricorn_487"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2026-12-03_instagram_caption.txt",
+    "2026-12-03_lemon8.txt",
+    "2026-12-03_metadata.json",
+    "2026-12-03_pinterest_caption.txt",
+    "2026-12-03_pinterest_pin_01.txt",
+    "2026-12-03_pinterest_pin_02.txt",
+    "2026-12-03_pinterest_pin_03.txt",
+    "2026-12-03_pinterest_pin_05.txt",
+    "2026-12-03_pinterest_pin_06.txt",
+    "2026-12-03_pinterest_pin_07.txt",
+    "2026-12-03_pinterest_pin_08.txt",
+    "2026-12-03_pinterest_pins.json",
+    "2026-12-03_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_01_field_report_morning.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2026-12-03_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}

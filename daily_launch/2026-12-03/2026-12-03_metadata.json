@@ -1,0 +1,112 @@
+{
+  "package_id": "2026-12-03_daily",
+  "territory": "the_current",
+  "platforms": {
+    "youtube": {
+      "video": "ok",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-03\\render\\video\\platforms\\2026-12-03_yt_short.mp4",
+      "reason": null,
+      "title": "Territory Talk: The Current | Middle Way",
+      "hashtags": [
+        "#middleway",
+        "#balanceavoidsdestructiveextremes",
+        "#buddhism",
+        "#balance",
+        "#moderation",
+        "#moodquebuddhism",
+        "#emotionalintelligence",
+        "#mindsetreframe",
+        "#middlewaystory",
+        "#bloomscrolling",
+        "#shorts",
+        "#moodQue",
+        "#QueTheMoodDjinn",
+        "#ambient",
+        "#lofi"
+      ]
+    },
+    "tiktok": {
+      "video": "ok",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-03\\render\\video\\platforms\\2026-12-03_tiktok.mp4",
+      "reason": null,
+      "title": "Territory Talk: The Current | Middle Way",
+      "hashtags": [
+        "#middleway",
+        "#balanceavoidsdestructiveextremes",
+        "#buddhism",
+        "#balance",
+        "#moderation",
+        "#moodquebuddhism",
+        "#emotionalintelligence",
+        "#mindsetreframe",
+        "#middlewaystory",
+        "#bloomscrolling",
+        "#moodQue",
+        "#QueTheMoodDjinn",
+        "#ambientvibes",
+        "#lofi",
+        "#cinematic"
+      ]
+    },
+    "instagram": {
+      "video": "ok",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-03\\render\\video\\platforms\\2026-12-03_reel.mp4",
+      "reason": null,
+      "title": "Territory Talk: The Current | Middle Way",
+      "hashtags": [
+        "#middleway",
+        "#balanceavoidsdestructiveextremes",
+        "#buddhism",
+        "#balance",
+        "#moderation",
+        "#moodquebuddhism",
+        "#emotionalintelligence",
+        "#mindsetreframe",
+        "#middlewaystory",
+        "#bloomscrolling",
+        "#moodQue",
+        "#QueTheMoodDjinn",
+        "#reels",
+        "#ambientart",
+        "#lofivibes"
+      ]
+    },
+    "pinterest": {
+      "video": "ok",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-03\\render\\video\\platforms\\2026-12-03_pinterest.mp4",
+      "reason": null,
+      "title": "Territory Talk: The Current | Middle Way",
+      "hashtags": [
+        "#middleway",
+        "#balanceavoidsdestructiveextremes",
+        "#buddhism",
+        "#balance",
+        "#moderation",
+        "#moodquebuddhism",
+        "#emotionalintelligence",
+        "#mindsetreframe",
+        "#middlewaystory",
+        "#bloomscrolling",
+        "#moodQue",
+        "#QueTheMoodDjinn",
+        "#moodboard",
+        "#ambient"
+      ]
+    }
+  },
+  "note": "Credentials are NOT stored here. Publishing is a separate opt-in step.",
+  "music": {
+    "title": "Make Yourself Useful",
+    "artist": "Auxjack",
+    "epidemic_track_id": "145915",
+    "duration_seconds": 162.0,
+    "bpm": 87.0,
+    "scene": "City_Walk",
+    "tier": "Tier 1",
+    "plays_in_scene": 138,
+    "search_url": "https://www.epidemicsound.com/search/?term=Make%20Yourself%20Useful%20Auxjack",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK66STGKSSDX3E9W4NK7GC6N.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  }
+}
