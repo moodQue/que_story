@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-03-daily-v1",
+  "date": "2026-12-04",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261203_q1_v1",
+      "theme": "spotify_wrapped_reveal_tonight",
+      "state_target": "current_state",
+      "prompt": "Spotify Wrapped 2026 just landed — your whole year in music, laid out in one scroll. You're looking at what you actually played on repeat — how's it sitting with you tonight?",
+      "options": [
+        {
+          "id": "topfive",
+          "text": "My top five is exactly right — turning the playlist up, this is my year in sound."
+        },
+        {
+          "id": "scrollslow",
+          "text": "Scrolling slow, saving the playlist — I'll sit with my year properly."
+        },
+        {
+          "id": "waitwhat",
+          "text": "Wait, that song made my top five? My brain's replaying the whole year at once."
+        },
+        {
+          "id": "soundsme",
+          "text": "Exactly what I expected — my year sounds like me, steady as ever."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261203_q2_v1",
+      "theme": "state_of_decay3_saved_return",
+      "state_target": "current_state",
+      "prompt": "State of Decay 3 was cut from Xbox — and now it's officially saved, new publisher, early access on the way. A world you thought was gone is coming back — how does that land tonight?",
+      "options": [
+        {
+          "id": "firstrun",
+          "text": "Already planning my first run — I'm back in the moment it drops."
+        },
+        {
+          "id": "waitgates",
+          "text": "Waiting for early access, steady — I'll step in when the gates open."
+        },
+        {
+          "id": "toomuchnews",
+          "text": "Too much news at once — saved, new publisher, early access, my head's spinning."
+        },
+        {
+          "id": "lettingwait",
+          "text": "Letting it wait — the game's months away, my evening's mine tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261203_q3_v1",
+      "theme": "cavill_reboot_first_trailer_dilemma",
+      "state_target": "response_tendency",
+      "prompt": "Henry Cavill's 42-year-old sci-fi reboot trailer dropped Tuesday — the first look has been out for two days now. Have you watched it yet, or are you still holding it for the right night — what do you do?",
+      "options": [
+        {
+          "id": "watchnow",
+          "text": "Watching it tonight — the first look is out, and I'm not waiting."
+        },
+        {
+          "id": "saveit",
+          "text": "Saving it for the right night — some first looks deserve the ritual."
+        },
+        {
+          "id": "torn",
+          "text": "Torn — half of me already pressed play, the other half wants to wait."
+        },
+        {
+          "id": "dodgingclips",
+          "text": "Dodging the clips — everyone's posting frames and I just want a clean first watch."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261203_q4_v1",
+      "theme": "super_bowl_pregame_table",
+      "state_target": "desired_state",
+      "prompt": "ESPN unveiled the big Super Bowl LXI pregame plans this week — the big night is starting to take shape. If someone handled the table while the pregame builds tonight, what would you want beside you?",
+      "options": [
+        {
+          "id": "fullspread",
+          "text": "The full game-day spread — snacks piled high, something for every quarter."
+        },
+        {
+          "id": "graze",
+          "text": "Something slow to graze — treats I can pick at through the whole pregame."
+        },
+        {
+          "id": "steadyfavorite",
+          "text": "My steady favorite — the same plate I always reach for on game night."
+        },
+        {
+          "id": "justwater",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261203_q5_v1",
+      "theme": "foo_fighters_tour_sound",
+      "state_target": "context_only",
+      "prompt": "Foo Fighters just plotted their 2027 tour — the next live night is officially on the horizon. Tonight, with the announcement still ringing, which sound is yours?",
+      "options": [
+        {
+          "id": "liveroar",
+          "text": "The live roar, turned up — I can already hear the room singing along."
+        },
+        {
+          "id": "softunder",
+          "text": "Something soft underneath — the tour's a year away, tonight stays easy."
+        },
+        {
+          "id": "hummingsetlist",
+          "text": "Humming the setlist already — every chorus, right on cue."
+        },
+        {
+          "id": "silence",
+          "text": "Silence for now — I'll let the announcement settle before the music starts."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261203_q6_v1",
+      "theme": "soft_scifi_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "A list of the 10 best soft sci-fi movies just dropped — slow, atmospheric worlds made for a quiet night. In the hour ahead tonight, how do you sit with a night that's still unfolding?",
+      "options": [
+        {
+          "id": "divein",
+          "text": "Diving into a new world tonight — picking one and pressing play."
+        },
+        {
+          "id": "letitbuild",
+          "text": "Letting it build slow — the list can simmer, I've got the whole evening."
+        },
+        {
+          "id": "savingpick",
+          "text": "Steady, saving the pick — the right film for the right hour."
+        },
+        {
+          "id": "notmovienight",
+          "text": "Letting it go — tonight's not a movie night, and that's fine."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
