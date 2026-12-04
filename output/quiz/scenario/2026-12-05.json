@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-04-daily-v1",
+  "date": "2026-12-05",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261204_q1_v1",
+      "theme": "gta6_vice_city_first_nights",
+      "state_target": "current_state",
+      "prompt": "GTA 6 is out and the guides are everywhere — how to rob ATMs, where to start, what to try first. You're staring at Vice City tonight, a whole new world waiting. How's it sitting with you?",
+      "options": [
+        {
+          "id": "buzzing",
+          "text": "Buzzing — straight into the thick of it, windows down, Vice City tonight."
+        },
+        {
+          "id": "steady",
+          "text": "Steady — learning the ropes first, one street at a time."
+        },
+        {
+          "id": "warming",
+          "text": "Warming up slow — soaking the city in before I make a move."
+        },
+        {
+          "id": "scattered",
+          "text": "Scattered — too many guides, too much city, my head's all over the map."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261204_q2_v1",
+      "theme": "iron_man_first_trailer_lift",
+      "state_target": "current_state",
+      "prompt": "Marvel's Iron Man just took flight in the first trailer — the suit, the sky, the whole thing finally real. You've seen it (or it's everywhere tonight) — how's your energy sitting right now?",
+      "options": [
+        {
+          "id": "flying",
+          "text": "Flying — the trailer lit me up, I'm ready to suit up."
+        },
+        {
+          "id": "takingitin",
+          "text": "Taking it in, steady — letting the first look settle before I decide anything."
+        },
+        {
+          "id": "mindracing",
+          "text": "My mind's already racing — suit, story, release date, all of it at once."
+        },
+        {
+          "id": "lettingwait",
+          "text": "Letting it wait — the trailer can keep, my evening's mine tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261204_q3_v1",
+      "theme": "halo_new_hands_dilemma",
+      "state_target": "response_tendency",
+      "prompt": "Activision just revealed who's making the next Halo — a franchise you know by heart, now in new hands. It's not the news you expected tonight. What do you do with that?",
+      "options": [
+        {
+          "id": "curious",
+          "text": "Curious — new hands, new ideas, I'm open to what they build."
+        },
+        {
+          "id": "cautious",
+          "text": "Cautious — I'll wait and see, steady, before I get my hopes up."
+        },
+        {
+          "id": "frustrated",
+          "text": "Frustrated — some things shouldn't change hands, and I'm not hiding it."
+        },
+        {
+          "id": "carried",
+          "text": "Carried along — whatever happens, happens, I'm just along for the ride."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261204_q4_v1",
+      "theme": "dune_premiere_night_table",
+      "state_target": "desired_state",
+      "prompt": "The first reactions from the Dune: Part Three premiere are in — the desert's back, and premiere night is officially on. If someone handled the table while the reactions roll in tonight, what would you want beside you?",
+      "options": [
+        {
+          "id": "spicepopcorn",
+          "text": "Spiced popcorn, piled high — the full premiere-night spread."
+        },
+        {
+          "id": "graze",
+          "text": "Something slow to graze — treats I can pick at through the whole night."
+        },
+        {
+          "id": "steadyfavorite",
+          "text": "My steady favorite — the same plate I always reach for on a big night."
+        },
+        {
+          "id": "justwater",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261204_q5_v1",
+      "theme": "hunchback_bells_return_sound",
+      "state_target": "context_only",
+      "prompt": "Netflix just revived a 200-year-old classic — the Hunchback of Notre-Dame is back, and the bells are ringing for a whole new crowd tonight. Which sound is yours?",
+      "options": [
+        {
+          "id": "bells",
+          "text": "The bells, full and ringing — a 200-year-old sound, loud again tonight."
+        },
+        {
+          "id": "choir",
+          "text": "A quiet choir underneath — soft, old, and steady under the night."
+        },
+        {
+          "id": "hush",
+          "text": "The hush between the bells — letting a two-century-old story settle in."
+        },
+        {
+          "id": "humming",
+          "text": "Already humming along — the tune caught me and I'm not fighting it."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261204_q6_v1",
+      "theme": "cod_ww2_movie_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "The Call of Duty director's new WW2 movie is officially a Netflix hit — it's sitting right there on the home screen, waiting. In the hour ahead tonight, how do you sit with a film night that's still unfolding?",
+      "options": [
+        {
+          "id": "pressplay",
+          "text": "Pressing play tonight — the film's a hit, and I'm not waiting."
+        },
+        {
+          "id": "letitbuild",
+          "text": "Letting it build slow — the pick can simmer, I've got the whole evening."
+        },
+        {
+          "id": "savingpick",
+          "text": "Steady, saving the pick — the right film for the right hour."
+        },
+        {
+          "id": "notmovienight",
+          "text": "Letting it go — tonight's not a movie night, and that's fine."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
