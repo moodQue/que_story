@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-05-daily-v1",
+  "date": "2026-12-06",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261205_q1_v1",
+      "theme": "game_awards_countdown_gta6_music",
+      "state_target": "current_state",
+      "prompt": "The Game Awards are Thursday — GTA 6's music takes center stage, and the biggest night in gaming is almost here. The countdown's ticking tonight — how's it sitting with you?",
+      "options": [
+        {
+          "id": "buzzing",
+          "text": "Buzzing — counting down the hours, already locked in for Thursday night."
+        },
+        {
+          "id": "steady",
+          "text": "Steady — letting the hype build, one day at a time."
+        },
+        {
+          "id": "warming",
+          "text": "Warming up slow — the big night's coming, I'm easing into it."
+        },
+        {
+          "id": "scattered",
+          "text": "Scattered — too many reveals, too much noise, my head's everywhere."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261205_q2_v1",
+      "theme": "dispatch_season2_announcement_lands",
+      "state_target": "current_state",
+      "prompt": "Dispatch Season 2 is finally, officially announced — after all that waiting, it's real. The news landed Thursday night — how's it hitting you?",
+      "options": [
+        {
+          "id": "flying",
+          "text": "Flying — the wait's over, I'm all in."
+        },
+        {
+          "id": "takingitin",
+          "text": "Taking it in, steady — letting the news settle before I get ahead of myself."
+        },
+        {
+          "id": "mindracing",
+          "text": "My mind's already racing — season 2, the story, all of it at once."
+        },
+        {
+          "id": "lettingwait",
+          "text": "Letting it wait — the announcement can keep, my evening's mine tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261205_q3_v1",
+      "theme": "gta6_ascot_paragon_hunt",
+      "state_target": "response_tendency",
+      "prompt": "The guides are out — how to get the Ascot Paragon in GTA 6, and everyone's hunting the same ride tonight. The chase is on — what do you do?",
+      "options": [
+        {
+          "id": "chasing",
+          "text": "Chasing it — full throttle, that car's mine tonight."
+        },
+        {
+          "id": "steadyhunt",
+          "text": "Steady — I'll get there, one street at a time, no rush."
+        },
+        {
+          "id": "frustrated",
+          "text": "Frustrated — everyone's got the guide but me, and it's getting under my skin."
+        },
+        {
+          "id": "cruising",
+          "text": "Cruising — wherever the night takes me, car or no car."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261205_q4_v1",
+      "theme": "avengers_doomsday_watch_guide_table",
+      "state_target": "desired_state",
+      "prompt": "The real Avengers: Doomsday watch guide is out — the big night's being planned, the table's getting set. If someone handled the spread while the guide does its thing tonight, what would you want on it?",
+      "options": [
+        {
+          "id": "fullspread",
+          "text": "The full spread, piled high — the whole premiere-night table."
+        },
+        {
+          "id": "graze",
+          "text": "Something slow to graze — snacks I can pick at all night."
+        },
+        {
+          "id": "steadyfavorite",
+          "text": "My steady favorite — the same plate I always reach for on a big night."
+        },
+        {
+          "id": "justwater",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261205_q5_v1",
+      "theme": "drake_fortnite_concert_stage",
+      "state_target": "context_only",
+      "prompt": "Drake announced a concert inside Fortnite on Thursday — a full show, in the game, with the whole world logging in. The show's today at 2pm — where are you standing?",
+      "options": [
+        {
+          "id": "frontrow",
+          "text": "Front row, loud — the bass, the crowd, all of it."
+        },
+        {
+          "id": "squad",
+          "text": "Dancing with my squad — the show's better with everyone in it."
+        },
+        {
+          "id": "edge",
+          "text": "Watching from the edge — taking the whole thing in, steady."
+        },
+        {
+          "id": "skipping",
+          "text": "Skipping the crowd — I'll catch the clips later, tonight stays quiet."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261205_q6_v1",
+      "theme": "calico_christmas_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "Lana Del Rey unwrapped Calico Christmas yesterday — a holiday drop for the slow nights. The hour ahead is yours, the music's on — how do you want it to feel?",
+      "options": [
+        {
+          "id": "sloweasy",
+          "text": "Slow and easy — lights low, letting the songs carry the hour."
+        },
+        {
+          "id": "onesong",
+          "text": "Steady, one song at a time — the night unwinding at its own pace."
+        },
+        {
+          "id": "gettingthingsdone",
+          "text": "Getting things done — wrapping, tidying, the record keeping me moving."
+        },
+        {
+          "id": "drifting",
+          "text": "Done for the night — the record can play, I'm already drifting off."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
