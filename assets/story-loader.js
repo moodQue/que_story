@@ -15,6 +15,11 @@
   const STORIES_URL =
     "https://moodque.github.io/que_story/data/stories.json";
 
+  // The site root, from this script's own address (assets/story-loader.js), so the same file
+  // works on story.html (root) and story/<name>.html (one folder down).
+  const SITE_ROOT = document.currentScript && document.currentScript.src
+    ? new URL("..", document.currentScript.src).href : "";
+
   const params  = new URLSearchParams(window.location.search);
   const storyId = params.get("story");
 
@@ -74,6 +79,12 @@
         document.title = story.title + " | moodQue";
       }
 
+      // The chapter's illustration: the APPROVED scene for its territory (Cyan City brief step 6/7).
+      // que_engine's publish step copies only review-gate-approved territory images into
+      // assets/field_backgrounds/, so the page always shows the same scene the stream and
+      // Shorts use. Any problem keeps the page's default image.
+      setChapterScene(story);
+
       // Update eyebrow with territory + emoji
       if (story.territory) {
         const ew = document.querySelector(".eyebrow");
@@ -87,6 +98,40 @@
     } catch (err) {
       // Fail silently — static seed content remains visible
       console.warn("[story-loader] Could not load story signal:", err);
+    }
+  }
+
+  // Turns "The Weight" into "the_weight" (the field_backgrounds key).
+  function slugFor(name) {
+    return String(name || "").trim().toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
+  }
+
+  // Sets the hero to the approved background for the story's territory.
+  // field_backgrounds/index.json maps both MIS slugs ("the_weight") and the older public
+  // ids ("terra") to a file; its generated_at busts the browser cache after a new publish.
+  async function setChapterScene(story) {
+    try {
+      const hero = document.querySelector(".hero");
+      if (!hero) return;
+      const base = SITE_ROOT + "assets/field_backgrounds/";
+      const res = await fetch(base + "index.json", { cache: "no-cache" });
+      if (!res.ok) return;
+      const index = await res.json();
+      const files = index.backgrounds || {};
+      const file = files[slugFor(story.territory)] || files[story.territory_id];
+      if (!file) return;
+      const url = base + file + "?v=" + encodeURIComponent(index.generated_at || "");
+      // Swap only once the image really loads, so a 404 leaves the page's default art alone.
+      const probe = new Image();
+      probe.onload = function () {
+        hero.style.backgroundImage =
+          "linear-gradient(rgba(7,17,28,.25), rgba(7,17,28,.82)), url('" + url + "')";
+        hero.style.backgroundSize = "cover";
+        hero.style.backgroundPosition = "center";
+      };
+      probe.src = url;
+    } catch (err) {
+      console.warn("[story-loader] chapter scene unavailable:", err);
     }
   }
 
