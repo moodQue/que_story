@@ -1,100 +1,100 @@
 {
-  "scan_set_id": "2026-12-05-daily-v1",
+  "scan_set_id": "2026-12-06-daily-v1",
   "date": "2026-12-06",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
-      "id": "muse_20261205_q1_v1",
-      "theme": "game_awards_countdown_gta6_music",
+      "id": "muse_20261206_q1_v1",
+      "theme": "gta6_99_details_world_pull",
       "state_target": "current_state",
-      "prompt": "The Game Awards are Thursday — GTA 6's music takes center stage, and the biggest night in gaming is almost here. The countdown's ticking tonight — how's it sitting with you?",
+      "prompt": "GTA 6 keeps getting bigger — another 99 details are out there, and the world feels more alive with every one. The pull to step into it is real tonight — how's it sitting with you?",
       "options": [
         {
           "id": "buzzing",
-          "text": "Buzzing — counting down the hours, already locked in for Thursday night."
+          "text": "Buzzing — already picking out my first route through the city."
+        },
+        {
+          "id": "soaking",
+          "text": "Soaking it in slow — one clip at a time, letting the world build."
         },
         {
           "id": "steady",
-          "text": "Steady — letting the hype build, one day at a time."
+          "text": "Steady — I'll get there when I get there, no rush."
         },
         {
-          "id": "warming",
-          "text": "Warming up slow — the big night's coming, I'm easing into it."
-        },
-        {
-          "id": "scattered",
-          "text": "Scattered — too many reveals, too much noise, my head's everywhere."
+          "id": "overwhelmed",
+          "text": "Overwhelmed — ninety-nine details in, my head's spinning."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261205_q2_v1",
-      "theme": "dispatch_season2_announcement_lands",
+      "id": "muse_20261206_q2_v1",
+      "theme": "avengers_stewart_final_day_farewell",
       "state_target": "current_state",
-      "prompt": "Dispatch Season 2 is finally, officially announced — after all that waiting, it's real. The news landed Thursday night — how's it hitting you?",
+      "prompt": "Sir Patrick Stewart wrapped his final day on Avengers: Doomsday, and the crew was in tears saying goodbye to a legend. A farewell like that lands differently — how's it hitting you tonight?",
       "options": [
         {
-          "id": "flying",
-          "text": "Flying — the wait's over, I'm all in."
+          "id": "raisingglass",
+          "text": "Raising a glass — a legend's send-off, and I'm here for it."
         },
         {
-          "id": "takingitin",
-          "text": "Taking it in, steady — letting the news settle before I get ahead of myself."
+          "id": "quiet",
+          "text": "Quiet about it — taking the goodbye in, steady."
         },
         {
-          "id": "mindracing",
-          "text": "My mind's already racing — season 2, the story, all of it at once."
+          "id": "heavy",
+          "text": "Heavy — the goodbye's sitting with me tonight."
         },
         {
-          "id": "lettingwait",
-          "text": "Letting it wait — the announcement can keep, my evening's mine tonight."
+          "id": "notready",
+          "text": "Not ready — I'll deal with the goodbye later, tonight's mine."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261205_q3_v1",
-      "theme": "gta6_ascot_paragon_hunt",
+      "id": "muse_20261206_q3_v1",
+      "theme": "violent_night2_holiday_chaos",
       "state_target": "response_tendency",
-      "prompt": "The guides are out — how to get the Ascot Paragon in GTA 6, and everyone's hunting the same ride tonight. The chase is on — what do you do?",
+      "prompt": "Violent Night 2 is on its way — the holidays are about to get loud, and your quiet evening just met Christmas chaos head-on. The night's gone sideways — what do you do?",
       "options": [
         {
-          "id": "chasing",
-          "text": "Chasing it — full throttle, that car's mine tonight."
+          "id": "leanin",
+          "text": "Leaning in — bring on the chaos, I'm in."
         },
         {
-          "id": "steadyhunt",
-          "text": "Steady — I'll get there, one street at a time, no rush."
+          "id": "holdingline",
+          "text": "Holding the line — my quiet night stays quiet."
         },
         {
-          "id": "frustrated",
-          "text": "Frustrated — everyone's got the guide but me, and it's getting under my skin."
+          "id": "rattled",
+          "text": "Rattled — the noise is getting under my skin."
         },
         {
-          "id": "cruising",
-          "text": "Cruising — wherever the night takes me, car or no car."
+          "id": "sweptalong",
+          "text": "Swept along — wherever the chaos takes me tonight."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261205_q4_v1",
-      "theme": "avengers_doomsday_watch_guide_table",
+      "id": "muse_20261206_q4_v1",
+      "theme": "fallout_rewatch_night_table",
       "state_target": "desired_state",
-      "prompt": "The real Avengers: Doomsday watch guide is out — the big night's being planned, the table's getting set. If someone handled the spread while the guide does its thing tonight, what would you want on it?",
+      "prompt": "Mission: Impossible – Fallout is back on streaming — eight years on, still the one to rewatch. If tonight's a rewatch night and someone handled the table, what would you want on it?",
       "options": [
         {
           "id": "fullspread",
-          "text": "The full spread, piled high — the whole premiere-night table."
+          "text": "The full spread, piled high — the whole movie-night table."
         },
         {
           "id": "graze",
           "text": "Something slow to graze — snacks I can pick at all night."
         },
         {
-          "id": "steadyfavorite",
+          "id": "favorite",
           "text": "My steady favorite — the same plate I always reach for on a big night."
         },
         {
@@ -105,51 +105,51 @@
       "allow_skip": true
     },
     {
-      "id": "muse_20261205_q5_v1",
-      "theme": "drake_fortnite_concert_stage",
+      "id": "muse_20261206_q5_v1",
+      "theme": "gta6_world_sound",
       "state_target": "context_only",
-      "prompt": "Drake announced a concert inside Fortnite on Thursday — a full show, in the game, with the whole world logging in. The show's today at 2pm — where are you standing?",
+      "prompt": "Ninety-nine more details, and GTA 6's world is humming — the radio, the streets, the whole city alive. That's the sound of stepping in tonight — where are you standing?",
       "options": [
         {
           "id": "frontrow",
-          "text": "Front row, loud — the bass, the crowd, all of it."
+          "text": "Front row, loud — the city's sound turned all the way up."
         },
         {
-          "id": "squad",
-          "text": "Dancing with my squad — the show's better with everyone in it."
+          "id": "cruising",
+          "text": "Cruising with the radio low — taking the whole city in, steady."
         },
         {
-          "id": "edge",
-          "text": "Watching from the edge — taking the whole thing in, steady."
+          "id": "background",
+          "text": "The city's hum in the background — sound on, hands busy elsewhere."
         },
         {
-          "id": "skipping",
-          "text": "Skipping the crowd — I'll catch the clips later, tonight stays quiet."
+          "id": "savingit",
+          "text": "Saving it for later — tonight stays quiet, the city can wait."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261205_q6_v1",
-      "theme": "calico_christmas_hour_ahead",
+      "id": "muse_20261206_q6_v1",
+      "theme": "cross_2027_wait_hour_ahead",
       "state_target": "desired_state",
-      "prompt": "Lana Del Rey unwrapped Calico Christmas yesterday — a holiday drop for the slow nights. The hour ahead is yours, the music's on — how do you want it to feel?",
+      "prompt": "Cross won't be back until 2027 — the wait just got longer, and the hour ahead stretches out in front of you. The show can wait — how do you want this hour to feel?",
       "options": [
         {
-          "id": "sloweasy",
-          "text": "Slow and easy — lights low, letting the songs carry the hour."
-        },
-        {
-          "id": "onesong",
-          "text": "Steady, one song at a time — the night unwinding at its own pace."
+          "id": "slowstretch",
+          "text": "Slow and easy — stretching the hour out, no rush."
         },
         {
           "id": "gettingthingsdone",
-          "text": "Getting things done — wrapping, tidying, the record keeping me moving."
+          "text": "Getting things done — the wait keeps me moving."
         },
         {
           "id": "drifting",
-          "text": "Done for the night — the record can play, I'm already drifting off."
+          "text": "Done for the night — the hour can drift, I'm already gone."
+        },
+        {
+          "id": "mindracing",
+          "text": "My mind's racing — what's next, when's it back, all of it at once."
         }
       ],
       "allow_skip": true

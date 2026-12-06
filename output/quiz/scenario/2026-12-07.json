@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-06-daily-v1",
+  "date": "2026-12-07",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261206_q1_v1",
+      "theme": "gta6_99_details_world_pull",
+      "state_target": "current_state",
+      "prompt": "GTA 6 keeps getting bigger — another 99 details are out there, and the world feels more alive with every one. The pull to step into it is real tonight — how's it sitting with you?",
+      "options": [
+        {
+          "id": "buzzing",
+          "text": "Buzzing — already picking out my first route through the city."
+        },
+        {
+          "id": "soaking",
+          "text": "Soaking it in slow — one clip at a time, letting the world build."
+        },
+        {
+          "id": "steady",
+          "text": "Steady — I'll get there when I get there, no rush."
+        },
+        {
+          "id": "overwhelmed",
+          "text": "Overwhelmed — ninety-nine details in, my head's spinning."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261206_q2_v1",
+      "theme": "avengers_stewart_final_day_farewell",
+      "state_target": "current_state",
+      "prompt": "Sir Patrick Stewart wrapped his final day on Avengers: Doomsday, and the crew was in tears saying goodbye to a legend. A farewell like that lands differently — how's it hitting you tonight?",
+      "options": [
+        {
+          "id": "raisingglass",
+          "text": "Raising a glass — a legend's send-off, and I'm here for it."
+        },
+        {
+          "id": "quiet",
+          "text": "Quiet about it — taking the goodbye in, steady."
+        },
+        {
+          "id": "heavy",
+          "text": "Heavy — the goodbye's sitting with me tonight."
+        },
+        {
+          "id": "notready",
+          "text": "Not ready — I'll deal with the goodbye later, tonight's mine."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261206_q3_v1",
+      "theme": "violent_night2_holiday_chaos",
+      "state_target": "response_tendency",
+      "prompt": "Violent Night 2 is on its way — the holidays are about to get loud, and your quiet evening just met Christmas chaos head-on. The night's gone sideways — what do you do?",
+      "options": [
+        {
+          "id": "leanin",
+          "text": "Leaning in — bring on the chaos, I'm in."
+        },
+        {
+          "id": "holdingline",
+          "text": "Holding the line — my quiet night stays quiet."
+        },
+        {
+          "id": "rattled",
+          "text": "Rattled — the noise is getting under my skin."
+        },
+        {
+          "id": "sweptalong",
+          "text": "Swept along — wherever the chaos takes me tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261206_q4_v1",
+      "theme": "fallout_rewatch_night_table",
+      "state_target": "desired_state",
+      "prompt": "Mission: Impossible – Fallout is back on streaming — eight years on, still the one to rewatch. If tonight's a rewatch night and someone handled the table, what would you want on it?",
+      "options": [
+        {
+          "id": "fullspread",
+          "text": "The full spread, piled high — the whole movie-night table."
+        },
+        {
+          "id": "graze",
+          "text": "Something slow to graze — snacks I can pick at all night."
+        },
+        {
+          "id": "favorite",
+          "text": "My steady favorite — the same plate I always reach for on a big night."
+        },
+        {
+          "id": "justwater",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261206_q5_v1",
+      "theme": "gta6_world_sound",
+      "state_target": "context_only",
+      "prompt": "Ninety-nine more details, and GTA 6's world is humming — the radio, the streets, the whole city alive. That's the sound of stepping in tonight — where are you standing?",
+      "options": [
+        {
+          "id": "frontrow",
+          "text": "Front row, loud — the city's sound turned all the way up."
+        },
+        {
+          "id": "cruising",
+          "text": "Cruising with the radio low — taking the whole city in, steady."
+        },
+        {
+          "id": "background",
+          "text": "The city's hum in the background — sound on, hands busy elsewhere."
+        },
+        {
+          "id": "savingit",
+          "text": "Saving it for later — tonight stays quiet, the city can wait."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261206_q6_v1",
+      "theme": "cross_2027_wait_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "Cross won't be back until 2027 — the wait just got longer, and the hour ahead stretches out in front of you. The show can wait — how do you want this hour to feel?",
+      "options": [
+        {
+          "id": "slowstretch",
+          "text": "Slow and easy — stretching the hour out, no rush."
+        },
+        {
+          "id": "gettingthingsdone",
+          "text": "Getting things done — the wait keeps me moving."
+        },
+        {
+          "id": "drifting",
+          "text": "Done for the night — the hour can drift, I'm already gone."
+        },
+        {
+          "id": "mindracing",
+          "text": "My mind's racing — what's next, when's it back, all of it at once."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
