@@ -1,0 +1,112 @@
+{
+  "package_id": "2026-12-06_daily",
+  "territory": "the_hollow",
+  "platforms": {
+    "youtube": {
+      "video": "ok",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-06\\render\\video\\platforms\\2026-12-06_yt_short.mp4",
+      "reason": null,
+      "title": "Territory Talk: The Hollow | Middle Way",
+      "hashtags": [
+        "#middleway",
+        "#balanceavoidsdestructiveextremes",
+        "#buddhism",
+        "#balance",
+        "#moderation",
+        "#moodquebuddhism",
+        "#emotionalintelligence",
+        "#mindsetreframe",
+        "#middlewaystory",
+        "#bloomscrolling",
+        "#shorts",
+        "#moodQue",
+        "#QueTheMoodDjinn",
+        "#ambient",
+        "#lofi"
+      ]
+    },
+    "tiktok": {
+      "video": "ok",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-06\\render\\video\\platforms\\2026-12-06_tiktok.mp4",
+      "reason": null,
+      "title": "Territory Talk: The Hollow | Middle Way",
+      "hashtags": [
+        "#middleway",
+        "#balanceavoidsdestructiveextremes",
+        "#buddhism",
+        "#balance",
+        "#moderation",
+        "#moodquebuddhism",
+        "#emotionalintelligence",
+        "#mindsetreframe",
+        "#middlewaystory",
+        "#bloomscrolling",
+        "#moodQue",
+        "#QueTheMoodDjinn",
+        "#ambientvibes",
+        "#lofi",
+        "#cinematic"
+      ]
+    },
+    "instagram": {
+      "video": "ok",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-06\\render\\video\\platforms\\2026-12-06_reel.mp4",
+      "reason": null,
+      "title": "Territory Talk: The Hollow | Middle Way",
+      "hashtags": [
+        "#middleway",
+        "#balanceavoidsdestructiveextremes",
+        "#buddhism",
+        "#balance",
+        "#moderation",
+        "#moodquebuddhism",
+        "#emotionalintelligence",
+        "#mindsetreframe",
+        "#middlewaystory",
+        "#bloomscrolling",
+        "#moodQue",
+        "#QueTheMoodDjinn",
+        "#reels",
+        "#ambientart",
+        "#lofivibes"
+      ]
+    },
+    "pinterest": {
+      "video": "ok",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-06\\render\\video\\platforms\\2026-12-06_pinterest.mp4",
+      "reason": null,
+      "title": "Territory Talk: The Hollow | Middle Way",
+      "hashtags": [
+        "#middleway",
+        "#balanceavoidsdestructiveextremes",
+        "#buddhism",
+        "#balance",
+        "#moderation",
+        "#moodquebuddhism",
+        "#emotionalintelligence",
+        "#mindsetreframe",
+        "#middlewaystory",
+        "#bloomscrolling",
+        "#moodQue",
+        "#QueTheMoodDjinn",
+        "#moodboard",
+        "#ambient"
+      ]
+    }
+  },
+  "note": "Credentials are NOT stored here. Publishing is a separate opt-in step.",
+  "music": {
+    "title": "Monday Moonwalk",
+    "artist": "Guustavv",
+    "epidemic_track_id": "144431",
+    "duration_seconds": 122.0,
+    "bpm": 88.0,
+    "scene": "Dark_Ambient",
+    "tier": "Tier 1",
+    "plays_in_scene": 69,
+    "search_url": "https://www.epidemicsound.com/search/?term=Monday%20Moonwalk%20Guustavv",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJW738SKG7NA989AE82T05SB.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  }
+}

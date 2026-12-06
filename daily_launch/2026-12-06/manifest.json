@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-06",
+  "territory": "the_hollow",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Monday Moonwalk",
+    "artist": "Guustavv",
+    "epidemic_track_id": "144431",
+    "duration_seconds": 122.0,
+    "bpm": 88.0,
+    "scene": "Dark_Ambient",
+    "tier": "Tier 1",
+    "plays_in_scene": 69,
+    "search_url": "https://www.epidemicsound.com/search/?term=Monday%20Moonwalk%20Guustavv",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJW738SKG7NA989AE82T05SB.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2026-12-06_reel.mp4",
+        "caption_file": "2026-12-06_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_01_field_report_morning.png",
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#middleway #balanceavoidsdestructiveextremes #buddhism #balance #moderation #moodquebuddhism #emotionalintelligence #mindsetreframe #middlewaystory #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "06:00",
+          "image": "slide_01_field_report_morning.png",
+          "caption": "The middle path isn't compromise — it's the one that keeps moving when the edges have burned themselves out. Walk it today."
+        },
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "You don't need more force right now. You need better aim. The hollow knows the difference between pushing and finding the line."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "You held the tension today without collapsing into either side of it. That's not nothing. That's the whole thing."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2026-12-06_reel.mp4",
+      "caption_file": "2026-12-06_tiktok_caption.txt"
+    },
+    "pinterest": {
+      "boards": [
+        "Hollow Grounds — Heaviness & Rest"
+      ],
+      "keywords": [
+        "low energy days",
+        "emotional heaviness",
+        "grief",
+        "when you feel empty",
+        "gentle self care"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: Why Balance Is Not a Fixed Point You Find and Hold",
+          "description": "Balance isn't something you achieve once — it's something you keep renegotiating as conditions shift around you.\n\nFor days about low energy days, emotional heaviness, grief, when you feel empty.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_hollow_capricorn_923"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: Why Balance Is Not a Fixed Point You Find and Hold",
+          "description": "The real warning sign isn't intensity. It's duration. Running hard in one direction becomes a problem when there's no correction built in.\n\nFor days about when you feel empty, gentle self care, low energy days, emotional heaviness.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_hollow_capricorn_923"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: Why Balance Is Not a Fixed Point You Find and Hold",
+          "description": "That hollow, wrung-out feeling after a long push isn't weakness — it's the system telling you the return trip is overdue.\n\nFor days about emotional heaviness, grief, when you feel empty, gentle self care.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_hollow_capricorn_923"
+        },
+        {
+          "image": "slide_02_the_arc.png",
+          "title": "Why Balance Is Not a Fixed Point You Find and Hold",
+          "description": "Instead of asking 'am I balanced right now,' try asking how long you've been this far from center, and what staying there has quietly cost you.\n\nFor days about gentle self care, low energy days, emotional heaviness, grief.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_hollow_capricorn_923"
+        },
+        {
+          "image": "slide_03_ques_read.png",
+          "title": "Why Balance Is Not a Fixed Point You Find and Hold",
+          "description": "Rest and adjustment aren't interruptions to progress — they're the mechanism that keeps progress from collapsing in on itself.\n\nFor days about grief, when you feel empty, gentle self care, low energy days.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_hollow_capricorn_923"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "Why Balance Is Not a Fixed Point You Find and Hold",
+          "description": "Balance isn't something you achieve once — it's something you keep renegotiating as conditions shift around you.\n\nFor days about low energy days, emotional heaviness, grief, when you feel empty.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_hollow_capricorn_923"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "Why Balance Is Not a Fixed Point You Find and Hold",
+          "description": "The real warning sign isn't intensity. It's duration. Running hard in one direction becomes a problem when there's no correction built in.\n\nFor days about when you feel empty, gentle self care, low energy days, emotional heaviness.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_hollow_capricorn_923"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2026-12-06_instagram_caption.txt",
+    "2026-12-06_lemon8.txt",
+    "2026-12-06_metadata.json",
+    "2026-12-06_pinterest_caption.txt",
+    "2026-12-06_pinterest_pin_01.txt",
+    "2026-12-06_pinterest_pin_02.txt",
+    "2026-12-06_pinterest_pin_03.txt",
+    "2026-12-06_pinterest_pin_05.txt",
+    "2026-12-06_pinterest_pin_06.txt",
+    "2026-12-06_pinterest_pin_07.txt",
+    "2026-12-06_pinterest_pin_08.txt",
+    "2026-12-06_pinterest_pins.json",
+    "2026-12-06_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_01_field_report_morning.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2026-12-06_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}
