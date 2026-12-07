@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-07-daily-v1",
+  "date": "2026-12-08",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261207_q1_v1",
+      "theme": "gta6_mission_failure_retry",
+      "state_target": "current_state",
+      "prompt": "GTA 6's latest lesson is that failure is part of the run — a mission goes sideways, the plan falls apart, and you're standing in the middle of it tonight. Which one's most like your evening right now?",
+      "options": [
+        {
+          "id": "laughback",
+          "text": "Laughing it off — running it back, straight into the next try."
+        },
+        {
+          "id": "regroup",
+          "text": "Regrouping — same plan, calmer this time."
+        },
+        {
+          "id": "stepback",
+          "text": "Stepping back — the run can wait, I'm resetting."
+        },
+        {
+          "id": "scattered",
+          "text": "Scattered — too much went wrong at once, head spinning."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261207_q2_v1",
+      "theme": "drake_fortnite_record_crowd",
+      "state_target": "current_state",
+      "prompt": "Drake's Fortnite concert pulled a record-breaking crowd — millions in one virtual room, all at once. A shared moment that big hits different depending on where you're standing — where are you tonight?",
+      "options": [
+        {
+          "id": "frontrow",
+          "text": "Front row — I was in it, and I'm still buzzing."
+        },
+        {
+          "id": "couchclips",
+          "text": "Catching the clips after — the buzz, from my own couch, easy."
+        },
+        {
+          "id": "passedby",
+          "text": "It passed me by — the crowd's energy, and I'm running on empty."
+        },
+        {
+          "id": "keepingup",
+          "text": "Everyone's talking about it, and I'm just trying to keep up."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261207_q3_v1",
+      "theme": "college_football_playoff_bowl_night",
+      "state_target": "response_tendency",
+      "prompt": "The College Football Playoff bracket is set and bowl season's about to take over the weekends — everyone's picking their game nights, and your quiet evening just met the biggest night of the season. The night's gone sideways — what do you do?",
+      "options": [
+        {
+          "id": "allin",
+          "text": "All in — the game night takes over, I'm here for it."
+        },
+        {
+          "id": "ownnight",
+          "text": "Holding my own night — my quiet evening stays quiet."
+        },
+        {
+          "id": "carried",
+          "text": "Going along — wherever the crowd goes tonight."
+        },
+        {
+          "id": "onedge",
+          "text": "On edge — the noise is getting under my skin."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261207_q4_v1",
+      "theme": "gta6_session_table_between_runs",
+      "state_target": "desired_state",
+      "prompt": "GTA 6 runs are long — mission after mission, retry after retry, and the session doesn't stop. If someone handled the table between runs tonight, what would you want on it?",
+      "options": [
+        {
+          "id": "bigplate",
+          "text": "A big plate to share — the table's the meeting point."
+        },
+        {
+          "id": "pickat",
+          "text": "Something to pick at — snacks I can graze between runs."
+        },
+        {
+          "id": "steadyplate",
+          "text": "My steady favorite — the same fuel I always reach for on a long night."
+        },
+        {
+          "id": "wateronly",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261207_q5_v1",
+      "theme": "don_toliver_snl_debut_sound",
+      "state_target": "context_only",
+      "prompt": "Don Toliver made his Saturday Night Live debut — first time on that stage, live, no safety net. That's the sound of a debut happening — where are you standing while it plays?",
+      "options": [
+        {
+          "id": "allup",
+          "text": "All the way up — the debut loud, the room buzzing."
+        },
+        {
+          "id": "lowsteady",
+          "text": "Low and steady — taking the first-time set in, calm."
+        },
+        {
+          "id": "background",
+          "text": "On in the background — sound up, hands busy elsewhere."
+        },
+        {
+          "id": "skipit",
+          "text": "Skipping it tonight — the quiet stays, the debut can wait."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261207_q6_v1",
+      "theme": "drake_fortnite_afterglow_hour",
+      "state_target": "desired_state",
+      "prompt": "The record-breaking Fortnite concert is over — the crowd's gone home, the weekend's biggest shared moment is behind us, and the hour ahead stretches out. How do you want it to feel?",
+      "options": [
+        {
+          "id": "keepbuzz",
+          "text": "Keeping the buzz going — replaying the best bits."
+        },
+        {
+          "id": "easystretch",
+          "text": "Easing out — stretching the hour, no rush at all."
+        },
+        {
+          "id": "puttowork",
+          "text": "Putting the energy to work — the night's buzz, spent on something."
+        },
+        {
+          "id": "windingdown",
+          "text": "Winding down — the hour drifts, I'm already halfway gone."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
