@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-07",
+  "territory": "the_pressure",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Akira",
+    "artist": "AGST",
+    "epidemic_track_id": "143244",
+    "duration_seconds": 186.0,
+    "bpm": 85.0,
+    "scene": "Synthwave",
+    "tier": "Tier 1",
+    "plays_in_scene": 66,
+    "search_url": "https://www.epidemicsound.com/search/?term=Akira%20AGST",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJZX9MFKWD1WB7N48WQ8PMEN.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2026-12-07_reel.mp4",
+        "caption_file": "2026-12-07_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_01_field_report_morning.png",
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#MoodQue #pressureMood #EmotionalIntelligence #MindsetShift #LateNightThoughts #pressuretok #aesthetic #mindset #nightaesthetic #pressureenergy #pressureseason #pressurewisdom #moodregulation #pressurejourney #shadowwork #pressurethoughts #emotionalregulation #moodboard #pressurevibes #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "06:00",
+          "image": "slide_01_field_report_morning.png",
+          "caption": "Something in the system is moving slower than the rest of it — find that spot before the day does."
+        },
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "The tightest point isn't the problem; it's the place that shows you exactly where to put your hands."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "You felt where the pressure collected today. That's not failure reading — that's the signal doing its job."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2026-12-07_reel.mp4",
+      "caption_file": "2026-12-07_tiktok_caption.txt"
+    },
+    "pinterest": {
+      "boards": [
+        "Storm Lands — Pressure & Intensity"
+      ],
+      "keywords": [
+        "dealing with pressure",
+        "stress management",
+        "when everything feels urgent",
+        "high stakes days",
+        "channeling frustration"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: The Thread That Held: A Week of Arachne's Loom",
+          "description": "Monday opened under tension — The Pressure claimed nearly the whole day, shifting three times before it settled, the way a loom clatters before the shuttle finds its rhythm. Then Tuesday arrived and something clarified: The Focus rose to 81% and barely wavered, as if the field had decided to weave instead of fray. Wednesday held that thread a little looser but kept it. This is the arc of Arachne — not the hubris part the myths rush toward, but the part before: the quiet, almost stubborn…",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_pressure_capricorn_881"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: The Thread That Held: A Week of Arachne's Loom",
+          "description": "Thursday broke the pattern entirely and gave us The Ethereal, that high, translucent register where attention floats rather than locks. In the myth this is the moment Arachne steps back from the loom and sees the full tapestry for the first time — not thread by thread, but whole. Friday pulled Focus back in, then Saturday came down hard: The Pressure at 91% for 23 hours, four shifts in the field, the shuttle moving fast and not always clean. And Sunday — seven changes, The Static leading at…",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_pressure_capricorn_881"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: The Thread That Held: A Week of Arachne's Loom",
+          "description": "Which part of last week's arc did you ride? Drop your scan below — LIT, STORM, HOLLOW, or STILL.\n\nFor days about stress management, when everything feels urgent, high stakes days, channeling frustration.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_pressure_capricorn_881"
+        },
+        {
+          "image": "slide_03_ques_read.png",
+          "title": "The Thread That Held: A Week of Arachne's Loom",
+          "description": "Monday opened under tension — The Pressure claimed nearly the whole day, shifting three times before it settled, the way a loom clatters before the shuttle finds its rhythm. Then Tuesday arrived and something clarified: The Focus rose to 81% and barely wavered, as if the field had decided to weave instead of fray. Wednesday held that thread a little looser but kept it. This is the arc of Arachne — not the hubris part the myths rush toward, but the part before: the quiet, almost stubborn…",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_pressure_capricorn_881"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "The Thread That Held: A Week of Arachne's Loom",
+          "description": "Thursday broke the pattern entirely and gave us The Ethereal, that high, translucent register where attention floats rather than locks. In the myth this is the moment Arachne steps back from the loom and sees the full tapestry for the first time — not thread by thread, but whole. Friday pulled Focus back in, then Saturday came down hard: The Pressure at 91% for 23 hours, four shifts in the field, the shuttle moving fast and not always clean. And Sunday — seven changes, The Static leading at…",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_pressure_capricorn_881"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "The Thread That Held: A Week of Arachne's Loom",
+          "description": "Which part of last week's arc did you ride? Drop your scan below — LIT, STORM, HOLLOW, or STILL.\n\nFor days about dealing with pressure, stress management, when everything feels urgent, high stakes days.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_pressure_capricorn_881"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2026-12-07_instagram_caption.txt",
+    "2026-12-07_lemon8.txt",
+    "2026-12-07_metadata.json",
+    "2026-12-07_pinterest_caption.txt",
+    "2026-12-07_pinterest_pin_01.txt",
+    "2026-12-07_pinterest_pin_02.txt",
+    "2026-12-07_pinterest_pin_03.txt",
+    "2026-12-07_pinterest_pin_06.txt",
+    "2026-12-07_pinterest_pin_07.txt",
+    "2026-12-07_pinterest_pin_08.txt",
+    "2026-12-07_pinterest_pins.json",
+    "2026-12-07_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_01_field_report_morning.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2026-12-07_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}
