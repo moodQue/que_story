@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-08-daily-v1",
+  "date": "2026-12-09",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261208_q1_v1",
+      "theme": "spiderverse_trailer_first_look",
+      "state_target": "current_state",
+      "prompt": "The new Spider-Verse trailer is out, and it looks stunning — a whole world opening up in one first look. Tonight, that world is pulling at you — which scene sounds most like yours right now?",
+      "options": [
+        {
+          "id": "pulledin",
+          "text": "Pulled straight in — I'm already swinging through it in my head."
+        },
+        {
+          "id": "slowtake",
+          "text": "Taking it in slow — one frame at a time, no rush."
+        },
+        {
+          "id": "sweptalong",
+          "text": "Swept along — the hype's carrying me, I'm just along for it."
+        },
+        {
+          "id": "quiet_hold",
+          "text": "Holding my quiet — the trailer can wait, tonight stays mine."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261208_q2_v1",
+      "theme": "avengers_doomsday_spoiler_free_secret",
+      "state_target": "current_state",
+      "prompt": "The Avengers: Doomsday stars kept it spoiler-free at the fan event — the biggest secret in the room, and nobody's telling. A secret that big hits different depending on where you're standing — where are you tonight?",
+      "options": [
+        {
+          "id": "buzzing",
+          "text": "Buzzing — the secret only makes me want it more."
+        },
+        {
+          "id": "steadycurious",
+          "text": "Steady curious — I'll find out when I find out."
+        },
+        {
+          "id": "guarding",
+          "text": "Guarding my feed — no spoilers getting through tonight."
+        },
+        {
+          "id": "keepingup",
+          "text": "Feeling the pressure — everyone's talking and I'm just trying to keep up."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261208_q3_v1",
+      "theme": "switch2_holiday_sale_countdown",
+      "state_target": "response_tendency",
+      "prompt": "Nintendo announced the holiday deal today — the Switch 2 bundle drops to $499.99 on Sunday, and the hunt starts then. Your quiet evening just met the countdown — how are you sitting with the wait?",
+      "options": [
+        {
+          "id": "jumpin",
+          "text": "Counting down — already planning the Sunday grab."
+        },
+        {
+          "id": "holdsteady",
+          "text": "Holding steady — if it's meant to be, it'll still be there."
+        },
+        {
+          "id": "walkaway",
+          "text": "Walking away — the sale can have the week, I'm keeping tonight."
+        },
+        {
+          "id": "onedge",
+          "text": "On edge — the countdown is already getting under my skin."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261208_q4_v1",
+      "theme": "golden_globes_nominations_watch_party",
+      "state_target": "desired_state",
+      "prompt": "The Golden Globe nominations are in — The Odyssey leading the pack — and tonight's the watch-party table, everyone's picking their favorites. If someone handled the spread tonight, what would you want on it?",
+      "options": [
+        {
+          "id": "bigplate",
+          "text": "A big plate to share — the table's the meeting point."
+        },
+        {
+          "id": "pickat",
+          "text": "Something to pick at — snacks to graze between the big names."
+        },
+        {
+          "id": "toast",
+          "text": "A toast in a glass — virgin or hard, something to raise when the favorites are named."
+        },
+        {
+          "id": "wateronly",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261208_q5_v1",
+      "theme": "taylor_swift_toy_story_surprise_sound",
+      "state_target": "context_only",
+      "prompt": "Taylor Swift surprised the Toy Story 5 Q&A — a familiar voice showing up where nobody expected it. That's the sound of a surprise landing in the room — where are you standing while it plays?",
+      "options": [
+        {
+          "id": "turnup",
+          "text": "Turning it up — the surprise, loud, the room buzzing."
+        },
+        {
+          "id": "takein",
+          "text": "Taking it in easy — the moment, low and steady."
+        },
+        {
+          "id": "background",
+          "text": "On in the background — sound up, hands busy elsewhere."
+        },
+        {
+          "id": "letpass",
+          "text": "Letting it pass — the surprise can wait, the quiet stays."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261208_q6_v1",
+      "theme": "iron_man_ai_report_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "The report's out there — EA's Iron Man may have used generative AI — and the question of what's real is hanging over the hour ahead. How do you want the next hour to feel?",
+      "options": [
+        {
+          "id": "digin",
+          "text": "Chasing the details — my head's already turning it over."
+        },
+        {
+          "id": "settle",
+          "text": "Letting it settle — the question can wait, the hour stays calm."
+        },
+        {
+          "id": "easystretch",
+          "text": "Stretching it out easy — no rush, nothing to solve tonight."
+        },
+        {
+          "id": "stepaway",
+          "text": "Stepping away — the debate can have the hour, I'm winding down."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}

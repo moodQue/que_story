@@ -1,89 +1,89 @@
 {
-  "scan_set_id": "2026-12-07-daily-v1",
+  "scan_set_id": "2026-12-08-daily-v1",
   "date": "2026-12-08",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
-      "id": "muse_20261207_q1_v1",
-      "theme": "gta6_mission_failure_retry",
+      "id": "muse_20261208_q1_v1",
+      "theme": "spiderverse_trailer_first_look",
       "state_target": "current_state",
-      "prompt": "GTA 6's latest lesson is that failure is part of the run — a mission goes sideways, the plan falls apart, and you're standing in the middle of it tonight. Which one's most like your evening right now?",
+      "prompt": "The new Spider-Verse trailer is out, and it looks stunning — a whole world opening up in one first look. Tonight, that world is pulling at you — which scene sounds most like yours right now?",
       "options": [
         {
-          "id": "laughback",
-          "text": "Laughing it off — running it back, straight into the next try."
+          "id": "pulledin",
+          "text": "Pulled straight in — I'm already swinging through it in my head."
         },
         {
-          "id": "regroup",
-          "text": "Regrouping — same plan, calmer this time."
+          "id": "slowtake",
+          "text": "Taking it in slow — one frame at a time, no rush."
         },
         {
-          "id": "stepback",
-          "text": "Stepping back — the run can wait, I'm resetting."
+          "id": "sweptalong",
+          "text": "Swept along — the hype's carrying me, I'm just along for it."
         },
         {
-          "id": "scattered",
-          "text": "Scattered — too much went wrong at once, head spinning."
+          "id": "quiet_hold",
+          "text": "Holding my quiet — the trailer can wait, tonight stays mine."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261207_q2_v1",
-      "theme": "drake_fortnite_record_crowd",
+      "id": "muse_20261208_q2_v1",
+      "theme": "avengers_doomsday_spoiler_free_secret",
       "state_target": "current_state",
-      "prompt": "Drake's Fortnite concert pulled a record-breaking crowd — millions in one virtual room, all at once. A shared moment that big hits different depending on where you're standing — where are you tonight?",
+      "prompt": "The Avengers: Doomsday stars kept it spoiler-free at the fan event — the biggest secret in the room, and nobody's telling. A secret that big hits different depending on where you're standing — where are you tonight?",
       "options": [
         {
-          "id": "frontrow",
-          "text": "Front row — I was in it, and I'm still buzzing."
+          "id": "buzzing",
+          "text": "Buzzing — the secret only makes me want it more."
         },
         {
-          "id": "couchclips",
-          "text": "Catching the clips after — the buzz, from my own couch, easy."
+          "id": "steadycurious",
+          "text": "Steady curious — I'll find out when I find out."
         },
         {
-          "id": "passedby",
-          "text": "It passed me by — the crowd's energy, and I'm running on empty."
+          "id": "guarding",
+          "text": "Guarding my feed — no spoilers getting through tonight."
         },
         {
           "id": "keepingup",
-          "text": "Everyone's talking about it, and I'm just trying to keep up."
+          "text": "Feeling the pressure — everyone's talking and I'm just trying to keep up."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261207_q3_v1",
-      "theme": "college_football_playoff_bowl_night",
+      "id": "muse_20261208_q3_v1",
+      "theme": "switch2_holiday_sale_countdown",
       "state_target": "response_tendency",
-      "prompt": "The College Football Playoff bracket is set and bowl season's about to take over the weekends — everyone's picking their game nights, and your quiet evening just met the biggest night of the season. The night's gone sideways — what do you do?",
+      "prompt": "Nintendo announced the holiday deal today — the Switch 2 bundle drops to $499.99 on Sunday, and the hunt starts then. Your quiet evening just met the countdown — how are you sitting with the wait?",
       "options": [
         {
-          "id": "allin",
-          "text": "All in — the game night takes over, I'm here for it."
+          "id": "jumpin",
+          "text": "Counting down — already planning the Sunday grab."
         },
         {
-          "id": "ownnight",
-          "text": "Holding my own night — my quiet evening stays quiet."
+          "id": "holdsteady",
+          "text": "Holding steady — if it's meant to be, it'll still be there."
         },
         {
-          "id": "carried",
-          "text": "Going along — wherever the crowd goes tonight."
+          "id": "walkaway",
+          "text": "Walking away — the sale can have the week, I'm keeping tonight."
         },
         {
           "id": "onedge",
-          "text": "On edge — the noise is getting under my skin."
+          "text": "On edge — the countdown is already getting under my skin."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261207_q4_v1",
-      "theme": "gta6_session_table_between_runs",
+      "id": "muse_20261208_q4_v1",
+      "theme": "golden_globes_nominations_watch_party",
       "state_target": "desired_state",
-      "prompt": "GTA 6 runs are long — mission after mission, retry after retry, and the session doesn't stop. If someone handled the table between runs tonight, what would you want on it?",
+      "prompt": "The Golden Globe nominations are in — The Odyssey leading the pack — and tonight's the watch-party table, everyone's picking their favorites. If someone handled the spread tonight, what would you want on it?",
       "options": [
         {
           "id": "bigplate",
@@ -91,11 +91,11 @@
         },
         {
           "id": "pickat",
-          "text": "Something to pick at — snacks I can graze between runs."
+          "text": "Something to pick at — snacks to graze between the big names."
         },
         {
-          "id": "steadyplate",
-          "text": "My steady favorite — the same fuel I always reach for on a long night."
+          "id": "toast",
+          "text": "A toast in a glass — virgin or hard, something to raise when the favorites are named."
         },
         {
           "id": "wateronly",
@@ -105,51 +105,51 @@
       "allow_skip": true
     },
     {
-      "id": "muse_20261207_q5_v1",
-      "theme": "don_toliver_snl_debut_sound",
+      "id": "muse_20261208_q5_v1",
+      "theme": "taylor_swift_toy_story_surprise_sound",
       "state_target": "context_only",
-      "prompt": "Don Toliver made his Saturday Night Live debut — first time on that stage, live, no safety net. That's the sound of a debut happening — where are you standing while it plays?",
+      "prompt": "Taylor Swift surprised the Toy Story 5 Q&A — a familiar voice showing up where nobody expected it. That's the sound of a surprise landing in the room — where are you standing while it plays?",
       "options": [
         {
-          "id": "allup",
-          "text": "All the way up — the debut loud, the room buzzing."
+          "id": "turnup",
+          "text": "Turning it up — the surprise, loud, the room buzzing."
         },
         {
-          "id": "lowsteady",
-          "text": "Low and steady — taking the first-time set in, calm."
+          "id": "takein",
+          "text": "Taking it in easy — the moment, low and steady."
         },
         {
           "id": "background",
           "text": "On in the background — sound up, hands busy elsewhere."
         },
         {
-          "id": "skipit",
-          "text": "Skipping it tonight — the quiet stays, the debut can wait."
+          "id": "letpass",
+          "text": "Letting it pass — the surprise can wait, the quiet stays."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261207_q6_v1",
-      "theme": "drake_fortnite_afterglow_hour",
+      "id": "muse_20261208_q6_v1",
+      "theme": "iron_man_ai_report_hour_ahead",
       "state_target": "desired_state",
-      "prompt": "The record-breaking Fortnite concert is over — the crowd's gone home, the weekend's biggest shared moment is behind us, and the hour ahead stretches out. How do you want it to feel?",
+      "prompt": "The report's out there — EA's Iron Man may have used generative AI — and the question of what's real is hanging over the hour ahead. How do you want the next hour to feel?",
       "options": [
         {
-          "id": "keepbuzz",
-          "text": "Keeping the buzz going — replaying the best bits."
+          "id": "digin",
+          "text": "Chasing the details — my head's already turning it over."
+        },
+        {
+          "id": "settle",
+          "text": "Letting it settle — the question can wait, the hour stays calm."
         },
         {
           "id": "easystretch",
-          "text": "Easing out — stretching the hour, no rush at all."
+          "text": "Stretching it out easy — no rush, nothing to solve tonight."
         },
         {
-          "id": "puttowork",
-          "text": "Putting the energy to work — the night's buzz, spent on something."
-        },
-        {
-          "id": "windingdown",
-          "text": "Winding down — the hour drifts, I'm already halfway gone."
+          "id": "stepaway",
+          "text": "Stepping away — the debate can have the hour, I'm winding down."
         }
       ],
       "allow_skip": true
