@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-08",
+  "territory": "the_focus",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Late Night Friends",
+    "artist": "Sugoi",
+    "epidemic_track_id": "141850",
+    "duration_seconds": 154.0,
+    "bpm": 90.0,
+    "scene": "Coffee_Shop",
+    "tier": "Tier 1",
+    "plays_in_scene": 92,
+    "search_url": "https://www.epidemicsound.com/search/?term=Late%20Night%20Friends%20Sugoi",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK0FCNT9PKDSAF49MHJ8W1AB.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2026-12-08_reel.mp4",
+        "caption_file": "2026-12-08_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_01_field_report_morning.png",
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#MoodQue #focusMood #EmotionalIntelligence #MindsetShift #LateNightThoughts #focustok #aesthetic #mindset #nightaesthetic #focusenergy #focusseason #focuswisdom #moodregulation #focusjourney #shadowwork #focusthoughts #emotionalregulation #moodboard #focusvibes #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "06:00",
+          "image": "slide_01_field_report_morning.png",
+          "caption": "The signal is clean this morning — not loud, just clear. Meet it with one small move you can actually finish."
+        },
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "You are not pushing through fog today. The path is visible. Keep your eyes on the next step, not the whole distance."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "What you built today may look small. Small is how things start before they become undeniable."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2026-12-08_reel.mp4",
+      "caption_file": "2026-12-08_tiktok_caption.txt"
+    },
+    "pinterest": {
+      "boards": [
+        "New Moon Intentions",
+        "Still Places — Focus & Calm"
+      ],
+      "keywords": [
+        "new moon ritual",
+        "intention setting",
+        "fresh start",
+        "new moon journal prompts",
+        "monthly reset",
+        "deep focus",
+        "calm mind",
+        "quiet productivity",
+        "flow state",
+        "mindful focus"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: Why Small Gains Feel Invisible Until They Suddenly Don't",
+          "description": "Progress doesn't move in a straight line — it compounds quietly in the background, then surfaces all at once, which is why consistent effort can feel pointless right up until it clearly isn't.\n\nFor days about new moon ritual, intention setting, fresh start, new moon journal prompts.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_focus_capricorn_769"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: Why Small Gains Feel Invisible Until They Suddenly Don't",
+          "description": "The steadiness you're mistaking for stagnation is often the exact condition under which the most meaningful change is building — stillness and accumulation are not opposites.\n\nFor days about new moon journal prompts, monthly reset, deep focus, calm mind.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_focus_capricorn_769"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: Why Small Gains Feel Invisible Until They Suddenly Don't",
+          "description": "Pick one thing you've been doing consistently for the past two weeks and find the smallest measurable difference from where you started — not where you want to be, just the gap between then and now.\n\nFor days about calm mind, quiet productivity, flow state, mindful focus.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_focus_capricorn_769"
+        },
+        {
+          "image": "slide_02_the_arc.png",
+          "title": "Why Small Gains Feel Invisible Until They Suddenly Don't",
+          "description": "The results that show up late aren't late because you did something wrong — they're late because that's when exponential curves become visible to the naked eye.\n\nFor days about mindful focus, new moon ritual, intention setting, fresh start.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_focus_capricorn_769"
+        },
+        {
+          "image": "slide_03_ques_read.png",
+          "title": "Why Small Gains Feel Invisible Until They Suddenly Don't",
+          "description": "If the signal feels quiet and undramatic, that's not a sign to push harder or quit — it may be the sign that the work is finally running deep enough to stick.\n\nFor days about fresh start, new moon journal prompts, monthly reset, deep focus.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_focus_capricorn_769"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "Why Small Gains Feel Invisible Until They Suddenly Don't",
+          "description": "Progress doesn't move in a straight line — it compounds quietly in the background, then surfaces all at once, which is why consistent effort can feel pointless right up until it clearly isn't.\n\nFor days about deep focus, calm mind, quiet productivity, flow state.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_focus_capricorn_769"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "Why Small Gains Feel Invisible Until They Suddenly Don't",
+          "description": "The steadiness you're mistaking for stagnation is often the exact condition under which the most meaningful change is building — stillness and accumulation are not opposites.\n\nFor days about flow state, mindful focus, new moon ritual, intention setting.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_focus_capricorn_769"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2026-12-08_instagram_caption.txt",
+    "2026-12-08_lemon8.txt",
+    "2026-12-08_metadata.json",
+    "2026-12-08_pinterest_caption.txt",
+    "2026-12-08_pinterest_pin_01.txt",
+    "2026-12-08_pinterest_pin_02.txt",
+    "2026-12-08_pinterest_pin_03.txt",
+    "2026-12-08_pinterest_pin_05.txt",
+    "2026-12-08_pinterest_pin_06.txt",
+    "2026-12-08_pinterest_pin_07.txt",
+    "2026-12-08_pinterest_pin_08.txt",
+    "2026-12-08_pinterest_pins.json",
+    "2026-12-08_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_01_field_report_morning.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2026-12-08_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}
