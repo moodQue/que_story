@@ -1,101 +1,101 @@
 {
-  "scan_set_id": "2026-12-08-daily-v1",
+  "scan_set_id": "2026-12-09-daily-v1",
   "date": "2026-12-09",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
-      "id": "muse_20261208_q1_v1",
-      "theme": "spiderverse_trailer_first_look",
+      "id": "muse_20261209_q1_v1",
+      "theme": "avengers_doomsday_hidden_history_tease",
       "state_target": "current_state",
-      "prompt": "The new Spider-Verse trailer is out, and it looks stunning — a whole world opening up in one first look. Tonight, that world is pulling at you — which scene sounds most like yours right now?",
+      "prompt": "Robert Downey Jr. teased the history between Doom, Sue, and Reed in Avengers: Doomsday \u2014 a past that's been hiding under the whole story. Tonight, that hidden history is tugging at you \u2014 which scene sounds most like yours right now?",
       "options": [
         {
           "id": "pulledin",
-          "text": "Pulled straight in — I'm already swinging through it in my head."
+          "text": "Pulled straight in \u2014 I'm already digging into every clue."
         },
         {
           "id": "slowtake",
-          "text": "Taking it in slow — one frame at a time, no rush."
+          "text": "Taking it slow \u2014 letting the tease settle, no rush to solve it."
         },
         {
           "id": "sweptalong",
-          "text": "Swept along — the hype's carrying me, I'm just along for it."
+          "text": "Swept along \u2014 the tease caught me, I'm just riding it."
         },
         {
           "id": "quiet_hold",
-          "text": "Holding my quiet — the trailer can wait, tonight stays mine."
+          "text": "Holding my quiet \u2014 the secret can wait, tonight stays mine."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261208_q2_v1",
-      "theme": "avengers_doomsday_spoiler_free_secret",
+      "id": "muse_20261209_q2_v1",
+      "theme": "star_wars_magic_crossover_two_worlds",
       "state_target": "current_state",
-      "prompt": "The Avengers: Doomsday stars kept it spoiler-free at the fan event — the biggest secret in the room, and nobody's telling. A secret that big hits different depending on where you're standing — where are you tonight?",
+      "prompt": "Star Wars is coming to Magic: The Gathering \u2014 two worlds colliding in one expansion, a whole new table to learn. A crossover that big hits different depending on where you're standing \u2014 where are you tonight?",
       "options": [
         {
-          "id": "buzzing",
-          "text": "Buzzing — the secret only makes me want it more."
+          "id": "allin",
+          "text": "All in \u2014 new cards, new world, I'm already building the deck in my head."
         },
         {
           "id": "steadycurious",
-          "text": "Steady curious — I'll find out when I find out."
+          "text": "Steady curious \u2014 I'll see what lands when it lands."
         },
         {
-          "id": "guarding",
-          "text": "Guarding my feed — no spoilers getting through tonight."
+          "id": "spinning",
+          "text": "A lot to take in \u2014 my head's spinning between two worlds at once."
         },
         {
-          "id": "keepingup",
-          "text": "Feeling the pressure — everyone's talking and I'm just trying to keep up."
+          "id": "sittingout",
+          "text": "Sitting this one out \u2014 tonight's table stays the one I know."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261208_q3_v1",
-      "theme": "switch2_holiday_sale_countdown",
+      "id": "muse_20261209_q3_v1",
+      "theme": "gta6_bulletproof_car_hunt",
       "state_target": "response_tendency",
-      "prompt": "Nintendo announced the holiday deal today — the Switch 2 bundle drops to $499.99 on Sunday, and the hunt starts then. Your quiet evening just met the countdown — how are you sitting with the wait?",
+      "prompt": "The word's out \u2014 bulletproof cars are hidden all over GTA 6, and the hunt's on tonight. Your quiet evening just met the chase \u2014 how are you sitting with it?",
       "options": [
         {
-          "id": "jumpin",
-          "text": "Counting down — already planning the Sunday grab."
+          "id": "outhunting",
+          "text": "Out hunting \u2014 already mapping the city in my head."
         },
         {
           "id": "holdsteady",
-          "text": "Holding steady — if it's meant to be, it'll still be there."
+          "text": "Holding steady \u2014 if a bulletproof ride crosses my path, it crosses my path."
         },
         {
           "id": "walkaway",
-          "text": "Walking away — the sale can have the week, I'm keeping tonight."
+          "text": "Walking away \u2014 the hunt can have the night, I'm keeping mine."
         },
         {
           "id": "onedge",
-          "text": "On edge — the countdown is already getting under my skin."
+          "text": "On edge \u2014 everyone's already found one and I'm still at the start."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261208_q4_v1",
-      "theme": "golden_globes_nominations_watch_party",
+      "id": "muse_20261209_q4_v1",
+      "theme": "super_bowl_anthem_watch_party_table",
       "state_target": "desired_state",
-      "prompt": "The Golden Globe nominations are in — The Odyssey leading the pack — and tonight's the watch-party table, everyone's picking their favorites. If someone handled the spread tonight, what would you want on it?",
+      "prompt": "The news is out \u2014 Mariah Carey will sing the anthem at the Super Bowl, the moment before the biggest night of the year kicks off. The big night's on the calendar, and tonight you're already picturing the table. If someone handled the spread, what would you want on it?",
       "options": [
         {
           "id": "bigplate",
-          "text": "A big plate to share — the table's the meeting point."
+          "text": "A big plate to share \u2014 the table's the meeting point."
         },
         {
           "id": "pickat",
-          "text": "Something to pick at — snacks to graze between the big names."
+          "text": "Something to pick at \u2014 snacks to graze while the night builds."
         },
         {
           "id": "toast",
-          "text": "A toast in a glass — virgin or hard, something to raise when the favorites are named."
+          "text": "A toast in a glass \u2014 virgin or hard, something to raise when the anthem starts."
         },
         {
           "id": "wateronly",
@@ -105,51 +105,51 @@
       "allow_skip": true
     },
     {
-      "id": "muse_20261208_q5_v1",
-      "theme": "taylor_swift_toy_story_surprise_sound",
+      "id": "muse_20261209_q5_v1",
+      "theme": "vevo_shutdown_era_last_song",
       "state_target": "context_only",
-      "prompt": "Taylor Swift surprised the Toy Story 5 Q&A — a familiar voice showing up where nobody expected it. That's the sound of a surprise landing in the room — where are you standing while it plays?",
+      "prompt": "Vevo is shutting down after 17 years \u2014 the home of the music-video era is closing its doors. That's the sound of an era's last song playing out \u2014 where are you standing while it plays?",
       "options": [
         {
+          "id": "savoring",
+          "text": "Savoring it slow \u2014 one more video, taking the era in before it goes."
+        },
+        {
           "id": "turnup",
-          "text": "Turning it up — the surprise, loud, the room buzzing."
+          "text": "Turning it up \u2014 the old hits loud, the room remembering."
         },
         {
           "id": "takein",
-          "text": "Taking it in easy — the moment, low and steady."
-        },
-        {
-          "id": "background",
-          "text": "On in the background — sound up, hands busy elsewhere."
+          "text": "Taking it in easy \u2014 the era closing, low and steady."
         },
         {
           "id": "letpass",
-          "text": "Letting it pass — the surprise can wait, the quiet stays."
+          "text": "Letting it pass \u2014 the era can close, the quiet stays."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261208_q6_v1",
-      "theme": "iron_man_ai_report_hour_ahead",
+      "id": "muse_20261209_q6_v1",
+      "theme": "gta_vi_release_wave_hour_ahead",
       "state_target": "desired_state",
-      "prompt": "The report's out there — EA's Iron Man may have used generative AI — and the question of what's real is hanging over the hour ahead. How do you want the next hour to feel?",
+      "prompt": "GTA VI's release is so big it's bending even the NFL's ratings \u2014 the whole world is playing, or talking about playing. The wave is still rolling into the hour ahead \u2014 how do you want that hour to feel?",
       "options": [
         {
-          "id": "digin",
-          "text": "Chasing the details — my head's already turning it over."
+          "id": "chasing",
+          "text": "Chasing the wave \u2014 my head's already turning over where I'd go first."
         },
         {
           "id": "settle",
-          "text": "Letting it settle — the question can wait, the hour stays calm."
+          "text": "Letting it settle \u2014 the wave can roll on, the hour stays calm."
         },
         {
           "id": "easystretch",
-          "text": "Stretching it out easy — no rush, nothing to solve tonight."
+          "text": "Stretching it out easy \u2014 no rush, nothing to dive into tonight."
         },
         {
           "id": "stepaway",
-          "text": "Stepping away — the debate can have the hour, I'm winding down."
+          "text": "Stepping away \u2014 the release can have the hour, I'm winding down."
         }
       ],
       "allow_skip": true
