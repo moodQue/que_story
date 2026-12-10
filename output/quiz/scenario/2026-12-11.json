@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-10-daily-v1",
+  "date": "2026-12-11",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261210_q1_v1",
+      "theme": "twin_peaks_game_announcement_strange_town_pull",
+      "state_target": "current_state",
+      "prompt": "A Twin Peaks video game is coming \u2014 the announcement dropped yesterday, and that strange little town is opening its doors again. The pull of a place that feels like a dream you can't quite wake from \u2014 which scene sounds most like yours right now?",
+      "options": [
+        {
+          "id": "pulledin",
+          "text": "Pulled straight in \u2014 the town's calling and I'm already stepping through the door."
+        },
+        {
+          "id": "steadypeek",
+          "text": "Steady peek \u2014 curious, but I'll take the strange town one slow street at a time."
+        },
+        {
+          "id": "theories",
+          "text": "Theories racing \u2014 my head's already spinning out what the game could hide."
+        },
+        {
+          "id": "hangingback",
+          "text": "Hanging back \u2014 the eerie pull is real, but tonight I'm keeping my distance."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261210_q2_v1",
+      "theme": "dune_part3_reviews_desert_epic_pull",
+      "state_target": "current_state",
+      "prompt": "The Dune: Part 3 reviews are out \u2014 ten outlets weighing in on the desert epic, and the whole night feels like it's standing at the edge of Arrakis. A story that big hits different depending on where you're standing \u2014 where are you tonight?",
+      "options": [
+        {
+          "id": "buzzing",
+          "text": "Buzzing to dive in \u2014 the desert's calling and I'm ready for the big night."
+        },
+        {
+          "id": "steadyread",
+          "text": "Steady read \u2014 I'll take the reviews in, then decide when the moment's right."
+        },
+        {
+          "id": "weighed",
+          "text": "Weighed down \u2014 a saga that big feels like a lot to carry tonight."
+        },
+        {
+          "id": "spinning",
+          "text": "Spinning between takes \u2014 every review pulls a different way and my head's scattered."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261210_q3_v1",
+      "theme": "avengers_doomsday_spoiler_dodge",
+      "state_target": "response_tendency",
+      "prompt": "The Russos asked everyone yesterday \u2014 pretty please, don't spoil Avengers: Doomsday. But the leaks are already floating around your feed, and the itch to know is right there next to the want to stay clean. Your quiet evening just met the spoiler dodge \u2014 how are you sitting with it?",
+      "options": [
+        {
+          "id": "dodging",
+          "text": "Dodging fast \u2014 scrolling past, eyes down, the secret stays safe with me."
+        },
+        {
+          "id": "onepeek",
+          "text": "One little peek \u2014 just one detail, then I'm out before it spoils anything."
+        },
+        {
+          "id": "cornered",
+          "text": "Cornered by the feed \u2014 spoilers everywhere and I'm dodging them in real time."
+        },
+        {
+          "id": "loggingoff",
+          "text": "Logging off \u2014 the night stays mine, Doomsday can wait until I'm in the seat."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261210_q4_v1",
+      "theme": "scifi_books_opening_chapter_reading_ritual",
+      "state_target": "desired_state",
+      "prompt": "Eight sci-fi books that hook you from the opening chapter \u2014 the kind where the first page pulls you under and the night disappears. If someone handled the ritual tonight, what would you want beside you while the first chapter does its work?",
+      "options": [
+        {
+          "id": "slowtea",
+          "text": "A slow cup of tea \u2014 pages turning, no rush, the first chapter doing its work."
+        },
+        {
+          "id": "cocoa",
+          "text": "Hot cocoa under a blanket \u2014 the book hooks from page one and the night settles in."
+        },
+        {
+          "id": "fizzy",
+          "text": "Something fizzy and fun \u2014 a little sparkle to keep up with a story that grabs you fast."
+        },
+        {
+          "id": "wateronly",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261210_q5_v1",
+      "theme": "sonic_4_trailer_speed_rush_sound",
+      "state_target": "context_only",
+      "prompt": "The Sonic the Hedgehog 4 trailer is out \u2014 eleven details tucked inside it for the sharp-eyed, and the whole thing moves at Sonic speed. That's the sound of a trailer night, fast and bright \u2014 where are you standing while it plays?",
+      "options": [
+        {
+          "id": "onloop",
+          "text": "The trailer on loop, volume up \u2014 speed, rings, and the rush of it all over again."
+        },
+        {
+          "id": "oldtheme",
+          "text": "The old theme humming along \u2014 a familiar tune under a brand-new trailer."
+        },
+        {
+          "id": "quietcatch",
+          "text": "Quiet so I can catch every detail \u2014 eleven of them hiding in there, and I'm counting."
+        },
+        {
+          "id": "groupchat",
+          "text": "The group chat buzzing \u2014 everyone spotting a different detail at the same time."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261210_q6_v1",
+      "theme": "gta6_nft_decision_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "The question's hanging over GTA 6 tonight \u2014 should you buy Eddie's NFT, or hold your coins and let it pass? The itch of a shiny in-game decision, right there in the hour ahead \u2014 how do you want that hour to feel?",
+      "options": [
+        {
+          "id": "turningover",
+          "text": "Still turning it over \u2014 buy Eddie's NFT or hold off, the question keeps buzzing."
+        },
+        {
+          "id": "settled",
+          "text": "Settled \u2014 the decision can sit there, the hour stays calm either way."
+        },
+        {
+          "id": "divein",
+          "text": "Diving in to play \u2014 decision made, the hour's for the game itself."
+        },
+        {
+          "id": "letwait",
+          "text": "Letting it wait \u2014 the shiny thing keeps, tonight winds down easy."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
