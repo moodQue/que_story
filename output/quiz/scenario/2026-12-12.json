@@ -1,0 +1,152 @@
+{
+  "scan_set_id": "2026-12-11-daily-v1",
+  "date": "2026-12-12",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261211_q1_v1",
+      "theme": "game_awards_winners_night_big_reveal_energy",
+      "state_target": "current_state",
+      "prompt": "The Game Awards wrapped last night — the winners list is out, the big night's verdict has landed, and every reveal pulled the room a different way. That electric, everyone-watching-at-once feeling — which scene sounds most like yours right now?",
+      "options": [
+        {
+          "id": "pulledin",
+          "text": "Pulled straight in — the winners, the reveals, I'm locked to the screen tonight."
+        },
+        {
+          "id": "steadywatch",
+          "text": "Steady watch — taking each winner in stride, no rush to call it."
+        },
+        {
+          "id": "headspinning",
+          "text": "Head spinning — every reveal sparks another take and I can't keep up."
+        },
+        {
+          "id": "hangingback",
+          "text": "Hanging back — the big night's loud, and tonight I'm keeping my distance."
+        }
+      ]
+    },
+    {
+      "id": "muse_20261211_q2_v1",
+      "theme": "witcher4_gaga_reveal_surprise_voice_new_world",
+      "state_target": "current_state",
+      "prompt": "Lady Gaga is in The Witcher 4 — a familiar voice turning up in a brand-new world, and the reveal has everyone doing a double take tonight. A surprise like that lands differently depending on where you're standing — where are you tonight?",
+      "options": [
+        {
+          "id": "buzzing",
+          "text": "Buzzing — a wild crossover, and I'm all in on the surprise."
+        },
+        {
+          "id": "steadyread",
+          "text": "Steady read — curious, but I'll hear it in the world before I decide."
+        },
+        {
+          "id": "weighed",
+          "text": "Weighed down — a twist that big feels like a lot to take in tonight."
+        },
+        {
+          "id": "spinning",
+          "text": "Spinning between takes — every reaction pulls a different way."
+        }
+      ]
+    },
+    {
+      "id": "muse_20261211_q3_v1",
+      "theme": "gta6_mattia_help_or_refuse_dilemma",
+      "state_target": "response_tendency",
+      "prompt": "GTA 6 is asking tonight — should you help Mattia, or refuse and let him go? The choice is right there in front of you, and the world doesn't wait while you decide. Your quiet evening just met a fork in the road — how are you sitting with it?",
+      "options": [
+        {
+          "id": "decidingfast",
+          "text": "Deciding fast — eyes on the goal, I pick a side and move."
+        },
+        {
+          "id": "onelittlelook",
+          "text": "One little look — I'll help just enough, then slip away clean."
+        },
+        {
+          "id": "cornered",
+          "text": "Cornered by the choice — every option feels like the wrong one tonight."
+        },
+        {
+          "id": "walkingaway",
+          "text": "Walking away — the night stays mine, Mattia can wait."
+        }
+      ]
+    },
+    {
+      "id": "muse_20261211_q4_v1",
+      "theme": "avengers_controller_unboxing_night_ritual",
+      "state_target": "desired_state",
+      "prompt": "The Avengers: Doomsday Edition Xbox controller is out now — a brand-new controller in hand, the night ahead yours to break it in. If someone handled the ritual tonight, what would you want beside you while the new controller does its work?",
+      "options": [
+        {
+          "id": "fullspread",
+          "text": "The full spread — snacks everywhere, the unboxing night's a feast."
+        },
+        {
+          "id": "slowtea",
+          "text": "A slow cup of tea — no rush, the night settles in around the new gear."
+        },
+        {
+          "id": "fizzy",
+          "text": "Something fizzy and fun — a little sparkle to match the new-controller energy."
+        },
+        {
+          "id": "wateronly",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ]
+    },
+    {
+      "id": "muse_20261211_q5_v1",
+      "theme": "witcher4_gaga_reveal_sound_familiar_voice_new_world",
+      "state_target": "context_only",
+      "prompt": "The Witcher 4 reveal has a sound to it — a familiar voice turning up somewhere brand-new, the first notes of a world you thought you knew. That's the sound of a reveal landing, strange and bright at once — where are you standing while it plays?",
+      "options": [
+        {
+          "id": "volumeup",
+          "text": "Volume up — the reveal on loop, the new world ringing out."
+        },
+        {
+          "id": "oldtheme",
+          "text": "The old theme humming along — a familiar tune under a brand-new voice."
+        },
+        {
+          "id": "quietcatch",
+          "text": "Quiet so I can catch every note — one voice, hiding in there, and I'm listening."
+        },
+        {
+          "id": "groupchat",
+          "text": "The group chat buzzing — everyone hearing the same surprise at the same time."
+        }
+      ]
+    },
+    {
+      "id": "muse_20261211_q6_v1",
+      "theme": "dune_part3_finale_afterglow_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "Dune: Part Three is the finale — 'spicy but scattered,' the verdicts say, and the desert epic is closing its last chapter. The story's ending settles over the hour ahead — how do you want that hour to feel?",
+      "options": [
+        {
+          "id": "turningover",
+          "text": "Still turning it over — the ending keeps buzzing in my head."
+        },
+        {
+          "id": "settled",
+          "text": "Settled — the story can rest, the hour stays calm either way."
+        },
+        {
+          "id": "divingin",
+          "text": "Diving into something new — the finale's done, the hour's mine."
+        },
+        {
+          "id": "letwait",
+          "text": "Letting it wait — the desert keeps, tonight winds down easy."
+        }
+      ]
+    }
+  ]
+}
