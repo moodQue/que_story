@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-11",
+  "territory": "the_focus",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Late Night Friends",
+    "artist": "Sugoi",
+    "epidemic_track_id": "141850",
+    "duration_seconds": 154.0,
+    "bpm": 90.0,
+    "scene": "Coffee_Shop",
+    "tier": "Tier 1",
+    "plays_in_scene": 92,
+    "search_url": "https://www.epidemicsound.com/search/?term=Late%20Night%20Friends%20Sugoi",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK0FCNT9PKDSAF49MHJ8W1AB.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2026-12-11_reel.mp4",
+        "caption_file": "2026-12-11_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#MoodQue #focusMood #EmotionalIntelligence #MindsetShift #LateNightThoughts #focustok #aesthetic #mindset #nightaesthetic #focusenergy #focusseason #focuswisdom #moodregulation #focusjourney #shadowwork #focusthoughts #emotionalregulation #moodboard #focusvibes #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "You don't need more room right now. You need to go deeper into the room you're already in."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "Something shifted in the work today, even if you can't name it yet. That's enough to rest on."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2026-12-11_reel.mp4",
+      "caption_file": "2026-12-11_tiktok_caption.txt"
+    },
+    "pinterest": {
+      "boards": [
+        "New Moon Intentions",
+        "Still Places — Focus & Calm"
+      ],
+      "keywords": [
+        "new moon ritual",
+        "intention setting",
+        "fresh start",
+        "new moon journal prompts",
+        "monthly reset",
+        "deep focus",
+        "calm mind",
+        "quiet productivity",
+        "flow state",
+        "mindful focus"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: Why Narrowing Your Focus Reveals More Than Trying to Take Everything In",
+          "description": "Attention spread thin across too many inputs doesn't gather more — it registers less of everything. Depth comes from closing the aperture, not widening it.\n\nFor days about new moon ritual, intention setting, fresh start, new moon journal prompts.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_focus_capricorn_769"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: Why Narrowing Your Focus Reveals More Than Trying to Take Everything In",
+          "description": "When you give one task or one conversation your full channel — no background noise, no open tabs — you start noticing detail that a broad scan simply moves past.\n\nFor days about new moon journal prompts, monthly reset, deep focus, calm mind.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_focus_capricorn_769"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: Why Narrowing Your Focus Reveals More Than Trying to Take Everything In",
+          "description": "The mind doesn't lose information when you narrow down. It stops rationing what it has and finally pours into what's actually in front of you.\n\nFor days about calm mind, quiet productivity, flow state, mindful focus.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_focus_capricorn_769"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "Why Narrowing Your Focus Reveals More Than Trying to Take Everything In",
+          "description": "Sustained, quiet attention in one direction tends to build on itself. It's not about intensity — it's about how long you stay pointed at the same thing without breaking the beam.\n\nFor days about mindful focus, new moon ritual, intention setting, fresh start.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_focus_capricorn_769"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "Why Narrowing Your Focus Reveals More Than Trying to Take Everything In",
+          "description": "Try it once today: before you start something that matters, close everything else first. Then notice whether what you perceive inside that single thing changes.\n\nFor days about fresh start, new moon journal prompts, monthly reset, deep focus.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_focus_capricorn_769"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2026-12-11_instagram_caption.txt",
+    "2026-12-11_lemon8.txt",
+    "2026-12-11_metadata.json",
+    "2026-12-11_pinterest_caption.txt",
+    "2026-12-11_pinterest_pin_01.txt",
+    "2026-12-11_pinterest_pin_02.txt",
+    "2026-12-11_pinterest_pin_03.txt",
+    "2026-12-11_pinterest_pin_06.txt",
+    "2026-12-11_pinterest_pin_07.txt",
+    "2026-12-11_pinterest_pins.json",
+    "2026-12-11_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2026-12-11_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}
