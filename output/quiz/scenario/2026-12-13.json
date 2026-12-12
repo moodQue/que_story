@@ -1,0 +1,152 @@
+{
+  "scan_set_id": "2026-12-12-daily-v1",
+  "date": "2026-12-13",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261212_q1_v1",
+      "theme": "game_awards_best_ever_aftermath_echo",
+      "state_target": "current_state",
+      "prompt": "The Game Awards verdict is still echoing — 'the best one ever,' the headlines say, and the winners and reveals are still bouncing around tonight. That big-night afterglow, still hanging in the air — which scene sounds most like yours right now?",
+      "options": [
+        {
+          "id": "stillbuzzing",
+          "text": "Still buzzing — replaying the big wins, tonight's got that award-night shine."
+        },
+        {
+          "id": "settledin",
+          "text": "Settled in — happy to let the verdicts land and enjoy the afterglow."
+        },
+        {
+          "id": "clipseverywhere",
+          "text": "Clips everywhere — every reveal sparks another take and my head's full."
+        },
+        {
+          "id": "tunedout",
+          "text": "Tuned out — the big night was loud, and tonight I'm keeping my distance."
+        }
+      ]
+    },
+    {
+      "id": "muse_20261212_q2_v1",
+      "theme": "resident_evil_veronica_fall2027_dread_wait",
+      "state_target": "current_state",
+      "prompt": "Resident Evil: Veronica is coming in fall 2027 — a return to that haunted world, announced and now sitting on the horizon tonight. A scare you can see coming from a year away lands its own way — where are you with it?",
+      "options": [
+        {
+          "id": "thrillready",
+          "text": "Thrill-ready — bring on the dread, I'm already leaning toward the door."
+        },
+        {
+          "id": "patientwait",
+          "text": "Patient wait — fall 2027 is far off, I'll meet it when it gets here."
+        },
+        {
+          "id": "mindracing",
+          "text": "Mind racing — old scares keep replaying while I picture what's coming."
+        },
+        {
+          "id": "parkedit",
+          "text": "Parked it — that much dread can wait, tonight stays scare-free."
+        }
+      ]
+    },
+    {
+      "id": "muse_20261212_q3_v1",
+      "theme": "armored_core_2027_outmatched_mech_dilemma",
+      "state_target": "response_tendency",
+      "prompt": "A brand-new Armored Core was revealed at the Game Awards this week for 2027 — heavy mechs, hard fights, builds that make or break you. Picture your first big fight tonight: your mech is outmatched and sparking. How do you answer?",
+      "options": [
+        {
+          "id": "rebuild",
+          "text": "Back to the garage — rebuild the loadout and come back smarter."
+        },
+        {
+          "id": "chargeanyway",
+          "text": "Charge anyway — outmatched is exactly when it gets fun."
+        },
+        {
+          "id": "buttonmash",
+          "text": "Panic at the controls — every alarm at once and I'm mashing through it."
+        },
+        {
+          "id": "powerdown",
+          "text": "Power down — park the mech, tonight's not the night for that fight."
+        }
+      ]
+    },
+    {
+      "id": "muse_20261212_q4_v1",
+      "theme": "festive_classic_cozy_movie_night_ritual_drink",
+      "state_target": "desired_state",
+      "prompt": "A 20-year-old festive classic is back on screens tonight — the cozy one everyone rewatches when the season turns. If someone handled the ritual drink for your rewatch, what would you want in hand?",
+      "options": [
+        {
+          "id": "hotcocoa",
+          "text": "Hot cocoa, slow and warm — the full cozy-rewatch ritual."
+        },
+        {
+          "id": "fizzytoast",
+          "text": "Something fizzy to toast with — a little sparkle for the classic."
+        },
+        {
+          "id": "quiettea",
+          "text": "A quiet cup of tea — steady, warm, and settled in for the film."
+        },
+        {
+          "id": "wateronly",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ]
+    },
+    {
+      "id": "muse_20261212_q5_v1",
+      "theme": "american_pie_forever_number_one_singalong_sound",
+      "state_target": "context_only",
+      "prompt": "Don McLean's 'American Pie' is being celebrated as forever No. 1 — that long, rolling song still on top after all these years, and the chorus everyone somehow knows tonight. That's the sound of a song that never left — where are you while it plays?",
+      "options": [
+        {
+          "id": "singalong",
+          "text": "Singing along — the chorus hits and everyone's in it together."
+        },
+        {
+          "id": "letitroll",
+          "text": "Letting it roll — verses drifting by, no rush to reach the end."
+        },
+        {
+          "id": "volumeup",
+          "text": "Volume up — a forever No. 1 deserves to ring out tonight."
+        },
+        {
+          "id": "quietcorner",
+          "text": "Quiet corner — everyone else sings, I'm just taking it in."
+        }
+      ]
+    },
+    {
+      "id": "muse_20261212_q6_v1",
+      "theme": "gta6_watson_bay_vehicles_cruise_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "GTA 6's Watson Bay standout vehicles are all mapped out tonight — a whole list of rides waiting in that corner of the world. The hour ahead could feel like rolling into Watson Bay — how do you want it to feel?",
+      "options": [
+        {
+          "id": "cruiseout",
+          "text": "Cruising out — pick a standout ride and see where Watson Bay takes me."
+        },
+        {
+          "id": "studythelist",
+          "text": "Studying the list — every vehicle noted, the hour spent planning the route."
+        },
+        {
+          "id": "showthecrew",
+          "text": "Showing the crew — sending my picks around and comparing favorites."
+        },
+        {
+          "id": "parkedup",
+          "text": "Parked up — engine off, watching the bay, letting the hour drift."
+        }
+      ]
+    }
+  ]
+}
