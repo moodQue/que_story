@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-12",
+  "territory": "the_ethereal",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Butterfly Traces",
+    "artist": "Sight of Wonders",
+    "epidemic_track_id": "100278",
+    "duration_seconds": 226.0,
+    "bpm": 72.0,
+    "scene": "Ocean_Waves",
+    "tier": "Tier 1",
+    "plays_in_scene": 49,
+    "search_url": "https://www.epidemicsound.com/search/?term=Butterfly%20Traces%20Sight%20of%20Wonders",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK28P7Q3Z3N636MG91QZHQZA.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2026-12-12_reel.mp4",
+        "caption_file": "2026-12-12_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_01_field_report_morning.png",
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#MoodQue #etherealMood #EmotionalIntelligence #MindsetShift #LateNightThoughts #etherealtok #aesthetic #mindset #nightaesthetic #etherealenergy #etherealseason #etherealwisdom #moodregulation #etherealjourney #shadowwork #etherealthoughts #emotionalregulation #moodboard #etherealvibes #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "06:00",
+          "image": "slide_01_field_report_morning.png",
+          "caption": "Something in you already knows what to cut. Today, the field is asking you to trust that knowing before the doubt arrives."
+        },
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "What you let go of this morning is making room right now. Feel the difference between empty and clear."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "You removed something today, or you felt the weight of what still needs removing. Either way, the roots have more room now."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2026-12-12_reel.mp4",
+      "caption_file": "2026-12-12_tiktok_caption.txt"
+    },
+    "pinterest": {
+      "boards": [
+        "Waxing Crescent — First Steps",
+        "Still Places — Focus & Calm"
+      ],
+      "keywords": [
+        "taking the first step",
+        "building momentum",
+        "starting something new",
+        "motivation to begin",
+        "deep focus",
+        "calm mind",
+        "quiet productivity",
+        "flow state",
+        "mindful focus"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: Why Removing Something From Your Life Can Be More Powerful Than Adding More",
+          "description": "Growth isn't always about doing more — sometimes the most productive move is identifying what's quietly draining energy that belongs somewhere else.\n\nFor days about taking the first step, building momentum, starting something new, motivation to begin.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_ethereal_capricorn_922"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: Why Removing Something From Your Life Can Be More Powerful Than Adding More",
+          "description": "Think of it like pruning: cutting away what's already finished isn't loss, it's redirection — the living parts get stronger when they're not competing with the spent ones.\n\nFor days about motivation to begin, deep focus, calm mind, quiet productivity.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_ethereal_capricorn_922"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: Why Removing Something From Your Life Can Be More Powerful Than Adding More",
+          "description": "When you feel spread thin, the instinct is to reorganize or push harder. The more useful question is: what one thing, if removed, would let the rest of your effort move cleanly?\n\nFor days about quiet productivity, flow state, mindful focus, taking the first step.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_ethereal_capricorn_922"
+        },
+        {
+          "image": "slide_02_the_arc.png",
+          "title": "Why Removing Something From Your Life Can Be More Powerful Than Adding More",
+          "description": "Subtraction works in attention and habit the same way it works in creative work — the system can't fully invest in what's becoming while it's still feeding what's done.\n\nFor days about taking the first step, building momentum, starting something new, motivation to begin.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_ethereal_capricorn_922"
+        },
+        {
+          "image": "slide_03_ques_read.png",
+          "title": "Why Removing Something From Your Life Can Be More Powerful Than Adding More",
+          "description": "A quieter, more clarified state isn't emptiness. It's the field after a good pruning — less density, stronger signal, room for what's actually next.\n\nFor days about motivation to begin, deep focus, calm mind, quiet productivity.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_ethereal_capricorn_922"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "Why Removing Something From Your Life Can Be More Powerful Than Adding More",
+          "description": "Growth isn't always about doing more — sometimes the most productive move is identifying what's quietly draining energy that belongs somewhere else.\n\nFor days about quiet productivity, flow state, mindful focus, taking the first step.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_ethereal_capricorn_922"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "Why Removing Something From Your Life Can Be More Powerful Than Adding More",
+          "description": "Think of it like pruning: cutting away what's already finished isn't loss, it's redirection — the living parts get stronger when they're not competing with the spent ones.\n\nFor days about taking the first step, building momentum, starting something new, motivation to begin.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-11-30_the_ethereal_capricorn_922"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2026-12-12_instagram_caption.txt",
+    "2026-12-12_lemon8.txt",
+    "2026-12-12_metadata.json",
+    "2026-12-12_pinterest_caption.txt",
+    "2026-12-12_pinterest_pin_01.txt",
+    "2026-12-12_pinterest_pin_02.txt",
+    "2026-12-12_pinterest_pin_03.txt",
+    "2026-12-12_pinterest_pin_05.txt",
+    "2026-12-12_pinterest_pin_06.txt",
+    "2026-12-12_pinterest_pin_07.txt",
+    "2026-12-12_pinterest_pin_08.txt",
+    "2026-12-12_pinterest_pins.json",
+    "2026-12-12_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_01_field_report_morning.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2026-12-12_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}
