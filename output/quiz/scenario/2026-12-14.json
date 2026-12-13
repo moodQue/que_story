@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-13-daily-v1",
+  "date": "2026-12-14",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261213_q1_v1",
+      "theme": "witcher4_books_are_our_bible_roots_scene",
+      "state_target": "current_state",
+      "prompt": "The Witcher 4's narrative director says 'the books are our Bible' — the next game is being built straight from the source tonight. Stepping back into a world with roots that deep, which scene sounds most like yours right now?",
+      "options": [
+        {
+          "id": "deepinlore",
+          "text": "Deep in the lore — tracing every root before the journey even starts."
+        },
+        {
+          "id": "steadyroad",
+          "text": "On the steady road — trusting the books to lead and taking it slow."
+        },
+        {
+          "id": "headfull",
+          "text": "Head full of names — places, prophecies, and timelines all at once."
+        },
+        {
+          "id": "watchingafar",
+          "text": "Watching from afar — that world is rich, and tonight I'm keeping distance."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261213_q2_v1",
+      "theme": "cd_projekt_ciri_distinct_sharper_edge_handover",
+      "state_target": "current_state",
+      "prompt": "CD Projekt Red says Witcher 4's Ciri will be distinct from Geralt — with, in their words, the capacity to be a little bit cruel. A new lead stepping out of a legend's shadow tonight — where are you with that handover?",
+      "options": [
+        {
+          "id": "steppingup",
+          "text": "Stepping up — new lead, sharper edge, I'm ready to see her run it."
+        },
+        {
+          "id": "patientwatch",
+          "text": "Patiently watching — let her prove it in her own time, no rush."
+        },
+        {
+          "id": "mindracing",
+          "text": "Mind racing — picturing every hard choice that sharper edge could make."
+        },
+        {
+          "id": "holdingback",
+          "text": "Holding back — the old shadow still feels safer tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261213_q3_v1",
+      "theme": "avengers_doomsday_favorite_likely_to_die_dilemma",
+      "state_target": "response_tendency",
+      "prompt": "Avengers: Doomsday speculation is ranking the characters most likely to die — and tonight your favorite just landed near the top of that list. The big team-up suddenly has real stakes. How do you answer?",
+      "options": [
+        {
+          "id": "intotheories",
+          "text": "Into the theories — mapping every clue for how they might survive."
+        },
+        {
+          "id": "rallycrew",
+          "text": "Rallying the crew — if they go down, we're watching it together."
+        },
+        {
+          "id": "dodgingspoilers",
+          "text": "Dodging spoilers — every headline feels like a trap tonight."
+        },
+        {
+          "id": "steppingback",
+          "text": "Stepping back — that loss would sting, so I'm keeping some distance."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261213_q4_v1",
+      "theme": "ufc335_fight_night_watch_party_table",
+      "state_target": "desired_state",
+      "prompt": "UFC 335's Oliveira vs. Lopes results landed last night — the kind of card that turned a couch into a watch party. If someone handled the fight-night table, what would you want within reach?",
+      "options": [
+        {
+          "id": "shareplatter",
+          "text": "A shareable platter — passing plates around between rounds."
+        },
+        {
+          "id": "heartyplate",
+          "text": "A hearty main plate — fuel for staying locked in all night."
+        },
+        {
+          "id": "lightbites",
+          "text": "Light bites, steady pace — snacking easy while the card rolls on."
+        },
+        {
+          "id": "justwater",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261213_q5_v1",
+      "theme": "boston_calling_hiatus_2028_quiet_stage_sound",
+      "state_target": "context_only",
+      "prompt": "Boston Calling is extending its hiatus and eyeing a 2028 comeback — a festival stage gone quiet, with a return date far on the horizon tonight. That's the sound of a beloved stage waiting. Where are you while it echoes?",
+      "options": [
+        {
+          "id": "frontrowmemory",
+          "text": "Front-row in memory — hearing old sets with the people who were there."
+        },
+        {
+          "id": "quietfield",
+          "text": "In the quiet field — letting the empty stage breathe for a while."
+        },
+        {
+          "id": "countingdown",
+          "text": "Counting down already — 2028 feels far and my mind keeps jumping ahead."
+        },
+        {
+          "id": "farfromstage",
+          "text": "Far from the stage — a silent festival just makes me want distance."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261213_q6_v1",
+      "theme": "jeremiah_smith_heisman_trophy_night_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "Jeremiah Smith just won the 2026 Heisman Trophy — college football's biggest individual honor, decided on award night and still glowing tonight. The hour ahead could carry some of that trophy-night shine. How do you want it to feel?",
+      "options": [
+        {
+          "id": "shining",
+          "text": "Shining — letting a big win light up the whole hour."
+        },
+        {
+          "id": "sharingit",
+          "text": "Sharing it — sending the moment around and reliving it together."
+        },
+        {
+          "id": "carriedalong",
+          "text": "Carried along — wherever the celebration drifts, I'm drifting with it."
+        },
+        {
+          "id": "lightsdimmed",
+          "text": "Lights dimmed — the ceremony was plenty, now I want quiet."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
