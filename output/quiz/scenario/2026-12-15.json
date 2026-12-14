@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-14-daily-v1",
+  "date": "2026-12-15",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261214_q1_v1",
+      "theme": "gta_online_fake_march2027_date_rumor_wait_scene",
+      "state_target": "current_state",
+      "prompt": "A fake March 2027 date for GTA Online is making the rounds — Rockstar hasn't announced a thing, and the wait goes on tonight. Living in that wait, which scene sounds most like yours right now?",
+      "options": [
+        {
+          "id": "buzzing",
+          "text": "Buzzing already — even the rumor feels close enough to taste."
+        },
+        {
+          "id": "steadywait",
+          "text": "Steady in the wait — plenty of road, and I'm in no hurry."
+        },
+        {
+          "id": "jumpingahead",
+          "text": "Mind jumping ahead — picturing that first night already."
+        },
+        {
+          "id": "keepingdistance",
+          "text": "Keeping distance — a rumor is too far off to feel tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261214_q2_v1",
+      "theme": "avengers_doomsday_cast_didnt_understand_plot",
+      "state_target": "current_state",
+      "prompt": "Ian McKellen and Channing Tatum say they didn't understand Avengers: Doomsday — even the cast is lost in that plot tonight. When a story gets bigger than the people inside it, where are you?",
+      "options": [
+        {
+          "id": "laughingalong",
+          "text": "Laughing along — not knowing is half the fun of it."
+        },
+        {
+          "id": "trackingthreads",
+          "text": "Tracking every thread — I want the whole map in my head."
+        },
+        {
+          "id": "lostintimelines",
+          "text": "Lost in the timelines — too many threads to hold at once."
+        },
+        {
+          "id": "waitingitout",
+          "text": "Waiting it out — I'll step back until it makes sense."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261214_q3_v1",
+      "theme": "eve_online_data_breach_account_dilemma",
+      "state_target": "response_tendency",
+      "prompt": "EVE Online's data breach exposed real names tied to player accounts — tonight that has gamers checking their own logins. If your account was in a breach like that, how do you answer?",
+      "options": [
+        {
+          "id": "lockingdown",
+          "text": "Locking everything down — new passwords, tonight, no waiting."
+        },
+        {
+          "id": "warningcrew",
+          "text": "Warning my crew first — making sure everyone checks theirs."
+        },
+        {
+          "id": "trustbroken",
+          "text": "Trust broken — I'm angry it was ever stored that way."
+        },
+        {
+          "id": "toodrained",
+          "text": "Too drained for it tonight — I'll face the cleanup tomorrow."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261214_q4_v1",
+      "theme": "mick_jagger_springsteen_surprise_club_set_toast",
+      "state_target": "desired_state",
+      "prompt": "Mick Jagger and Bruce Springsteen rocked a small NYC club in a surprise set Saturday night — the kind of night that ends with a toast at a little table. If someone handled your drink tonight, what would you want in hand?",
+      "options": [
+        {
+          "id": "surprisetoast",
+          "text": "Virgin or hard — a Moscow mule for the surprise-set toast."
+        },
+        {
+          "id": "fizzytoshare",
+          "text": "Something fizzy to share — passing the toast around the table."
+        },
+        {
+          "id": "warmtea",
+          "text": "A warm tea, steady in hand while the room still buzzes."
+        },
+        {
+          "id": "justwater",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261214_q5_v1",
+      "theme": "taylor_swift_37th_birthday_eras_sound",
+      "state_target": "desired_state",
+      "prompt": "Taylor Swift turned 37 this weekend, with iconic pictures from every era making the rounds tonight — a birthday look-back you can hear. Which sound of those years matches yours right now?",
+      "options": [
+        {
+          "id": "oldfavorite",
+          "text": "An old favorite, loud — with the people who remember it too."
+        },
+        {
+          "id": "quietversion",
+          "text": "A quiet version — one song slowing the whole night down."
+        },
+        {
+          "id": "era2era",
+          "text": "Jumping era to era — my mind won't sit in one year."
+        },
+        {
+          "id": "wantingsilence",
+          "text": "Wanting silence — all that shine is more than I need tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261214_q6_v1",
+      "theme": "the_witch_hulu_11_years_later_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "11 years later, The Witch — the movie that launched Anya Taylor-Joy — just landed on Hulu, ready for a slow-burn movie night tonight. How do you want the hour ahead to feel?",
+      "options": [
+        {
+          "id": "leaningin",
+          "text": "Leaning in — let the eerie slow burn take the whole hour."
+        },
+        {
+          "id": "candlelitcalm",
+          "text": "Candlelit and calm — the dread can stay on the screen."
+        },
+        {
+          "id": "onedge",
+          "text": "On edge — every creak in the house becomes part of it."
+        },
+        {
+          "id": "blanketlow",
+          "text": "Lights low, blanket up — I may drift before it ends."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
