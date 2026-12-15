@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-15-daily-v1",
+  "date": "2026-12-16",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261215_q1_v1",
+      "theme": "gta6_driving_feels_bad_love_it",
+      "state_target": "current_state",
+      "prompt": "Driving in GTA 6 feels rough, and players are saying they love it anyway tonight. Behind that wheel, which driver sounds most like you right now?",
+      "options": [
+        {
+          "id": "flooringit",
+          "text": "Flooring it — rough edges and all, I'm having a blast."
+        },
+        {
+          "id": "learningfeel",
+          "text": "Learning the feel — every corner teaches me something."
+        },
+        {
+          "id": "fightingwheel",
+          "text": "Fighting the wheel — this handling is testing me tonight."
+        },
+        {
+          "id": "cruisingeasy",
+          "text": "Cruising easy — no destination, just the drive."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261215_q2_v1",
+      "theme": "witcher4_moving_on_from_geralt",
+      "state_target": "current_state",
+      "prompt": "The Witcher 4 devs are talking about moving on from Geralt — a new lead, a new era tonight. When a story you love changes its hero, where are you?",
+      "options": [
+        {
+          "id": "readynewera",
+          "text": "Ready for the new era — show me who's next."
+        },
+        {
+          "id": "trustingdevs",
+          "text": "Trusting the storytellers — they've earned the handoff."
+        },
+        {
+          "id": "missinggeralt",
+          "text": "Missing Geralt already — hard to let that chapter close."
+        },
+        {
+          "id": "needingproof",
+          "text": "Needing proof first — I'll believe it when I play it."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261215_q3_v1",
+      "theme": "kotor_remake_no_genai_only_humans",
+      "state_target": "response_tendency",
+      "prompt": "The KOTOR Remake devs say no GenAI touched it — only humans built this one. When a studio draws that line, how do you answer?",
+      "options": [
+        {
+          "id": "backingthem",
+          "text": "Backing them out loud — telling everyone this is how it's done."
+        },
+        {
+          "id": "dayone",
+          "text": "Day one for me — that earns my money and my time."
+        },
+        {
+          "id": "stillwary",
+          "text": "Still wary — promises like that have broken before."
+        },
+        {
+          "id": "watchingquiet",
+          "text": "Watching quietly — I'll see how it lands first."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261215_q4_v1",
+      "theme": "avengers_doomsday_villain_set_movie_night",
+      "state_target": "desired_state",
+      "prompt": "Everyone's asking who's really the villain of the Avengers: Doomsday set — perfect movie-night debate fuel tonight. What are you reaching for while you argue it?",
+      "options": [
+        {
+          "id": "bigpopcorn",
+          "text": "The big popcorn — this debate deserves a premiere snack."
+        },
+        {
+          "id": "sharednachos",
+          "text": "Shared nachos — passing them around mid-theory."
+        },
+        {
+          "id": "warmdrink",
+          "text": "A warm drink in hand — steady while the theories fly."
+        },
+        {
+          "id": "justwater",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261215_q5_v1",
+      "theme": "pokemon_cards_most_valuable_2026_collection",
+      "state_target": "desired_state",
+      "prompt": "The top 10 most valuable Pokémon cards of 2026 just dropped — collectors are checking their binders tonight. Which collector sounds most like you?",
+      "options": [
+        {
+          "id": "chasinggrail",
+          "text": "Chasing the grail — that one card is calling my name."
+        },
+        {
+          "id": "cataloguing",
+          "text": "Cataloguing what I have — every card in its place."
+        },
+        {
+          "id": "showingcrew",
+          "text": "Showing my crew — half the fun is their faces."
+        },
+        {
+          "id": "justlooking",
+          "text": "Just looking tonight — the art is enough for me."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261215_q6_v1",
+      "theme": "buffett_leaves_millions_for_employees_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "Warren Buffett is leaving millions for his longtime employees — a quiet kind of generosity making rounds tonight. An hour from now, how do you want to feel?",
+      "options": [
+        {
+          "id": "givingback",
+          "text": "Giving something back — even something small, tonight."
+        },
+        {
+          "id": "contentsteady",
+          "text": "Content and steady — grateful for what's already here."
+        },
+        {
+          "id": "buildingfuture",
+          "text": "Building toward my future — one good decision at a time."
+        },
+        {
+          "id": "restingfirst",
+          "text": "Resting first — generosity starts with a full tank."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
