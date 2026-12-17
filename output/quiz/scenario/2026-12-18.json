@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-17-daily-v1",
+  "date": "2026-12-18",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261217_q1_v1",
+      "theme": "lego_marvel_star_wars_collab_vote",
+      "state_target": "current_state",
+      "prompt": "Lego just revealed a Marvel x Star Wars collab vote tonight — two universes, one brick. Which builder sounds most like you right now?",
+      "options": [
+        {
+          "id": "votingloud",
+          "text": "Voting loud — this crossover was made for me."
+        },
+        {
+          "id": "buildingwithcrew",
+          "text": "Building with my crew — bricks are better shared."
+        },
+        {
+          "id": "studyingsets",
+          "text": "Studying the sets first — I pick my build carefully."
+        },
+        {
+          "id": "shelfwatching",
+          "text": "Shelf-watching — I'll enjoy it when it lands."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261217_q2_v1",
+      "theme": "dune_part_three_takes",
+      "state_target": "current_state",
+      "prompt": "Dune: Part Three opens tomorrow, previews tonight — the takes are already spicier than Arrakis. Where does that desert epic land you?",
+      "options": [
+        {
+          "id": "ridingworm",
+          "text": "Riding the worm — I'm in for the full journey."
+        },
+        {
+          "id": "desertstill",
+          "text": "Desert-still — big, slow, and beautiful is my speed."
+        },
+        {
+          "id": "loreoverload",
+          "text": "Lore overload — too many houses to keep straight."
+        },
+        {
+          "id": "protectingbooks",
+          "text": "Protecting the books — the page was enough for me."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261217_q3_v1",
+      "theme": "ea_savvy_games_merger",
+      "state_target": "response_tendency",
+      "prompt": "Electronic Arts was announced yesterday as merging into Saudi Arabia's Savvy Entertainment — a giant studio changing hands. When your games change owners, how do you answer?",
+      "options": [
+        {
+          "id": "watchingclosely",
+          "text": "Watching closely — I'll judge by what ships."
+        },
+        {
+          "id": "tiredofbuyouts",
+          "text": "Tired of buyouts — studios keep getting swallowed."
+        },
+        {
+          "id": "jokingthroughit",
+          "text": "Joking through it — memes first, worry later."
+        },
+        {
+          "id": "backlogbunker",
+          "text": "Backlog bunker — my library already has me covered."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261217_q4_v1",
+      "theme": "cfp_first_round_picks_snack",
+      "state_target": "desired_state",
+      "prompt": "The College Football Playoff first-round picks are in tonight — every game argued over. What's in your hand for kickoff?",
+      "options": [
+        {
+          "id": "fullspread",
+          "text": "A full game-day spread — virgin or hard, we feast."
+        },
+        {
+          "id": "passingplatter",
+          "text": "A platter to pass around — the crew eats together."
+        },
+        {
+          "id": "warmmug",
+          "text": "A warm mug — steady through all four quarters."
+        },
+        {
+          "id": "justwater",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261217_q5_v1",
+      "theme": "kimmel_late_night_extension",
+      "state_target": "desired_state",
+      "prompt": "Jimmy Kimmel just extended his late-night run by another year tonight — the desk stays lit. What's your late-night setup?",
+      "options": [
+        {
+          "id": "couchlaughs",
+          "text": "Couch laughs — someone beside me for the monologue."
+        },
+        {
+          "id": "lowlightdrift",
+          "text": "Low-light drift — half-watching, fully unwinding."
+        },
+        {
+          "id": "clipscatching",
+          "text": "Clips catching — I take the best bits and sleep."
+        },
+        {
+          "id": "lightsoutearly",
+          "text": "Lights out early — late night can keep itself."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261217_q6_v1",
+      "theme": "nvidia_chips_ai_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "A new look at how Nvidia's chips transformed AI is making rounds tonight — the future, rendered faster. An hour from now, how do you want to feel?",
+      "options": [
+        {
+          "id": "buildingwithit",
+          "text": "Building with it — one small thing made tonight."
+        },
+        {
+          "id": "curiousnext",
+          "text": "Curious what's next — show me the strange new thing."
+        },
+        {
+          "id": "humanpace",
+          "text": "Human pace — the machines can hurry without me."
+        },
+        {
+          "id": "screenbreak",
+          "text": "Screen break — my battery needs the hour more."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}

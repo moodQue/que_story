@@ -1,101 +1,101 @@
 {
-  "scan_set_id": "2026-12-16-daily-v1",
+  "scan_set_id": "2026-12-17-daily-v1",
   "date": "2026-12-17",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
-      "id": "muse_20261216_q1_v1",
-      "theme": "gta6_first_ps5_discount",
+      "id": "muse_20261217_q1_v1",
+      "theme": "lego_marvel_star_wars_collab_vote",
       "state_target": "current_state",
-      "prompt": "GTA 6 is $10 off on PS5 at Woot tonight — $69.99, code by email, no box. Which buyer sounds most like you right now?",
+      "prompt": "Lego just revealed a Marvel x Star Wars collab vote tonight — two universes, one brick. Which builder sounds most like you right now?",
       "options": [
         {
-          "id": "grabbingnow",
-          "text": "Grabbing it now — a discount is my starting gun."
+          "id": "votingloud",
+          "text": "Voting loud — this crossover was made for me."
         },
         {
-          "id": "checkingvalue",
-          "text": "Checking the value first — hours per dollar, then I decide."
+          "id": "buildingwithcrew",
+          "text": "Building with my crew — bricks are better shared."
         },
         {
-          "id": "fomocalling",
-          "text": "FOMO calling — everyone else is jumping in tonight."
+          "id": "studyingsets",
+          "text": "Studying the sets first — I pick my build carefully."
         },
         {
-          "id": "waitingdeeper",
-          "text": "Waiting for deeper — my backlog can hold me."
+          "id": "shelfwatching",
+          "text": "Shelf-watching — I'll enjoy it when it lands."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261216_q2_v1",
-      "theme": "narnia_magicians_nephew_trailer",
+      "id": "muse_20261217_q2_v1",
+      "theme": "dune_part_three_takes",
       "state_target": "current_state",
-      "prompt": "The Narnia: The Magician's Nephew trailer is teasing Aslan and Jadis tonight — a childhood world coming back. Where does that land you?",
+      "prompt": "Dune: Part Three opens tomorrow, previews tonight — the takes are already spicier than Arrakis. Where does that desert epic land you?",
       "options": [
         {
-          "id": "throughwardrobe",
-          "text": "Through the wardrobe — I'm ready to go back in."
+          "id": "ridingworm",
+          "text": "Riding the worm — I'm in for the full journey."
         },
         {
-          "id": "warmnostalgia",
-          "text": "Warm nostalgia — some stories just feel like home."
+          "id": "desertstill",
+          "text": "Desert-still — big, slow, and beautiful is my speed."
         },
         {
-          "id": "protectingmemory",
-          "text": "Protecting the memory — the books were enough for me."
+          "id": "loreoverload",
+          "text": "Lore overload — too many houses to keep straight."
         },
         {
-          "id": "anotherreboot",
-          "text": "Another reboot — too many worlds to keep track of."
+          "id": "protectingbooks",
+          "text": "Protecting the books — the page was enough for me."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261216_q3_v1",
-      "theme": "oscar_shortlists_storylines",
+      "id": "muse_20261217_q3_v1",
+      "theme": "ea_savvy_games_merger",
       "state_target": "response_tendency",
-      "prompt": "The Oscar shortlists dropped yesterday — 12 categories, and the storylines are already arguing tonight. When you look at the list, how do you answer?",
+      "prompt": "Electronic Arts was announced yesterday as merging into Saudi Arabia's Savvy Entertainment — a giant studio changing hands. When your games change owners, how do you answer?",
       "options": [
         {
-          "id": "debatingcrew",
-          "text": "Debating with my crew — snubs and surprises, loudly."
+          "id": "watchingclosely",
+          "text": "Watching closely — I'll judge by what ships."
         },
         {
-          "id": "watchlistready",
-          "text": "Watchlist ready — I'll see the ones I missed."
+          "id": "tiredofbuyouts",
+          "text": "Tired of buyouts — studios keep getting swallowed."
         },
         {
-          "id": "sameoldnames",
-          "text": "Same old names — the Academy never surprises me."
+          "id": "jokingthroughit",
+          "text": "Joking through it — memes first, worry later."
         },
         {
-          "id": "skippingnoise",
-          "text": "Skipping the noise — I'll watch what I love anyway."
+          "id": "backlogbunker",
+          "text": "Backlog bunker — my library already has me covered."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261216_q4_v1",
-      "theme": "harry_potter_yule_log_hbo_max",
+      "id": "muse_20261217_q4_v1",
+      "theme": "cfp_first_round_picks_snack",
       "state_target": "desired_state",
-      "prompt": "A Harry Potter Yule Log just hit HBO Max for Christmas — fireplace crackling, castle glowing tonight. What are you sipping in front of it?",
+      "prompt": "The College Football Playoff first-round picks are in tonight — every game argued over. What's in your hand for kickoff?",
       "options": [
         {
-          "id": "butterbeertoast",
-          "text": "A butterbeer-style toast — virgin or hard, full Hogwarts."
+          "id": "fullspread",
+          "text": "A full game-day spread — virgin or hard, we feast."
         },
         {
-          "id": "hotcocoashare",
-          "text": "Hot cocoa to share — mugs passed around the couch."
+          "id": "passingplatter",
+          "text": "A platter to pass around — the crew eats together."
         },
         {
-          "id": "warmtea",
-          "text": "A warm tea — steady while the fire does the work."
+          "id": "warmmug",
+          "text": "A warm mug — steady through all four quarters."
         },
         {
           "id": "justwater",
@@ -105,51 +105,51 @@
       "allow_skip": true
     },
     {
-      "id": "muse_20261216_q5_v1",
-      "theme": "best_tv_episodes_2026_list",
+      "id": "muse_20261217_q5_v1",
+      "theme": "kimmel_late_night_extension",
       "state_target": "desired_state",
-      "prompt": "The 10 best TV episodes of 2026 list is making rounds tonight — a year of television in one ranking. Which viewer sounds most like you?",
+      "prompt": "Jimmy Kimmel just extended his late-night run by another year tonight — the desk stays lit. What's your late-night setup?",
       "options": [
         {
-          "id": "rewatchingbest",
-          "text": "Rewatching the best one tonight — no debate."
+          "id": "couchlaughs",
+          "text": "Couch laughs — someone beside me for the monologue."
         },
         {
-          "id": "takingnotes",
-          "text": "Taking notes — my queue just got longer."
+          "id": "lowlightdrift",
+          "text": "Low-light drift — half-watching, fully unwinding."
         },
         {
-          "id": "sendinglist",
-          "text": "Sending the list to my people — we need to argue this."
+          "id": "clipscatching",
+          "text": "Clips catching — I take the best bits and sleep."
         },
         {
-          "id": "oneepisode",
-          "text": "One episode, slow — that's my whole evening."
+          "id": "lightsoutearly",
+          "text": "Lights out early — late night can keep itself."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261216_q6_v1",
-      "theme": "buffett_will_named_hour_ahead",
+      "id": "muse_20261217_q6_v1",
+      "theme": "nvidia_chips_ai_hour_ahead",
       "state_target": "desired_state",
-      "prompt": "Reports are naming who's in Warren Buffett's will tonight — a lifetime of giving, written down. An hour from now, how do you want to feel?",
+      "prompt": "A new look at how Nvidia's chips transformed AI is making rounds tonight — the future, rendered faster. An hour from now, how do you want to feel?",
       "options": [
         {
-          "id": "tellingpeople",
-          "text": "Telling my people what they mean to me — tonight, not someday."
+          "id": "buildingwithit",
+          "text": "Building with it — one small thing made tonight."
         },
         {
-          "id": "quietgratitude",
-          "text": "Quiet gratitude — enough is a good place to be."
+          "id": "curiousnext",
+          "text": "Curious what's next — show me the strange new thing."
         },
         {
-          "id": "gettingaffairs",
-          "text": "Getting my affairs in order — one small step tonight."
+          "id": "humanpace",
+          "text": "Human pace — the machines can hurry without me."
         },
         {
-          "id": "restingfirst",
-          "text": "Resting first — tomorrow can carry the big thoughts."
+          "id": "screenbreak",
+          "text": "Screen break — my battery needs the hour more."
         }
       ],
       "allow_skip": true
