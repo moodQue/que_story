@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-18-daily-v1",
+  "date": "2026-12-19",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261218_q1_v1",
+      "theme": "dunesday_opening_day",
+      "state_target": "current_state",
+      "prompt": "It's Dunesday — Avengers: Doomsday and Dune: Part Three open the same day, both eyeing a $1 billion debut. Which opening-night viewer sounds most like you?",
+      "options": [
+        {
+          "id": "doublefeature",
+          "text": "Double feature — both, back to back, no regrets."
+        },
+        {
+          "id": "desertfirst",
+          "text": "Desert first — Arrakis gets my opening night."
+        },
+        {
+          "id": "crewdecides",
+          "text": "Crew decides — I'm in for whichever they pick."
+        },
+        {
+          "id": "waitforstreaming",
+          "text": "Waiting for streaming — my couch is my theater."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261218_q2_v1",
+      "theme": "doomsday_reviews_pan",
+      "state_target": "current_state",
+      "prompt": "Avengers: Doomsday reviews are panning Marvel's hyped reunion tonight. Where does that leave your excitement?",
+      "options": [
+        {
+          "id": "seeinganyway",
+          "text": "Seeing it anyway — critics don't run my Friday."
+        },
+        {
+          "id": "expectationsdropping",
+          "text": "Expectations dropping — the hype is deflating fast."
+        },
+        {
+          "id": "waitingwordofmouth",
+          "text": "Waiting on word of mouth — real fans, not reviews."
+        },
+        {
+          "id": "marvelfatigue",
+          "text": "Marvel fatigue — I checked out a while ago."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261218_q3_v1",
+      "theme": "gta6_2027_expectations",
+      "state_target": "response_tendency",
+      "prompt": "Gamers are mapping out what to expect from GTA 6 in 2027 tonight — a whole year of updates imagined. When a game you love plans that far ahead, how do you answer?",
+      "options": [
+        {
+          "id": "planningbuilds",
+          "text": "Planning my builds — I'm in for the long haul."
+        },
+        {
+          "id": "theorizingcrew",
+          "text": "Theorizing with my crew — speculation is half the game."
+        },
+        {
+          "id": "showmedonttell",
+          "text": "Show me, don't tell me — promises are cheap."
+        },
+        {
+          "id": "playingwhatihave",
+          "text": "Playing what I have — the future can wait."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261218_q4_v1",
+      "theme": "dunesday_movie_snacks",
+      "state_target": "desired_state",
+      "prompt": "Dunesday runs long — two epics, one night, tonight. What's in your hand between films?",
+      "options": [
+        {
+          "id": "fullspread",
+          "text": "The full spread — popcorn, candy, the works."
+        },
+        {
+          "id": "sharednachos",
+          "text": "Shared nachos — passed down the row."
+        },
+        {
+          "id": "warmdrink",
+          "text": "A warm drink in hand — steady for the long haul."
+        },
+        {
+          "id": "justwater",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261218_q5_v1",
+      "theme": "nvidia_chips_ai_setup",
+      "state_target": "desired_state",
+      "prompt": "A new look at how Nvidia's chips transformed AI is making rounds tonight — the future, rendered faster. What's your setup while you read it?",
+      "options": [
+        {
+          "id": "desksetup",
+          "text": "Desk setup locked in — screens up, focus on."
+        },
+        {
+          "id": "sendingarticle",
+          "text": "Sending it to my people — we need to talk about this."
+        },
+        {
+          "id": "toofast",
+          "text": "Too fast to follow — it changes every week."
+        },
+        {
+          "id": "backgroundhum",
+          "text": "Background hum — lofi on, world can spin."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261218_q6_v1",
+      "theme": "kimmel_extension_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "Jimmy Kimmel just extended his late-night run by another year — the desk stays lit. An hour from now, how do you want to feel?",
+      "options": [
+        {
+          "id": "laughingwithsomeone",
+          "text": "Laughing with someone — shared jokes land better."
+        },
+        {
+          "id": "windingdown",
+          "text": "Winding down — lights low, day closing soft."
+        },
+        {
+          "id": "stillbuzzing",
+          "text": "Still buzzing — tonight isn't done with me yet."
+        },
+        {
+          "id": "lightsout",
+          "text": "Lights out — sleep is the whole plan."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
