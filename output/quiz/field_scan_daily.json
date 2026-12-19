@@ -1,12 +1,12 @@
 {
   "quiz_id": "field_scan_daily",
-  "quiz_version": "2026.12.18",
+  "quiz_version": "2026.12.19",
   "quiz_type": "field_scan",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "territory": "The Pressure",
   "quadrant": "The Storm Lands",
   "lunar_phase": "First Quarter",
-  "dominant_signal": "disputes",
+  "dominant_signal": "studies",
   "question_count": 1,
   "variant": "C",
   "result_mode": "temporary_reading",
@@ -103,7 +103,7 @@
   },
   "yesterday": {
     "recap": "",
-    "beat": "The field read Still, so Que sat a while and swept the step on his way out. 0 of 5 scans yesterday. At 5 we show the split. Tell Que how you're really starting."
+    "beat": "The field read Storm, so Que found a new way through the wind. 0 of 5 scans yesterday. At 5 we show the split. Tell Que how you're really starting."
   },
   "disclaimer": "This is a daily scan, not your confirmed faction."
 }
