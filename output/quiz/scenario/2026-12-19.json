@@ -1,101 +1,101 @@
 {
-  "scan_set_id": "2026-12-18-daily-v1",
+  "scan_set_id": "2026-12-19-daily-v1",
   "date": "2026-12-19",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
-      "id": "muse_20261218_q1_v1",
-      "theme": "dunesday_opening_day",
+      "id": "muse_20261219_q1_v1",
+      "theme": "harry_potter_first_reactions_countdown",
       "state_target": "current_state",
-      "prompt": "It's Dunesday — Avengers: Doomsday and Dune: Part Three open the same day, both eyeing a $1 billion debut. Which opening-night viewer sounds most like you?",
+      "prompt": "First reactions call HBO's new Harry Potter series excellent — but the first episodes don't land until Christmas Day. Which Hogwarts waiter sounds most like you tonight?",
       "options": [
         {
-          "id": "doublefeature",
-          "text": "Double feature — both, back to back, no regrets."
+          "id": "countingdays",
+          "text": "Counting the days — Christmas can't come fast enough."
         },
         {
-          "id": "desertfirst",
-          "text": "Desert first — Arrakis gets my opening night."
+          "id": "cozyreread",
+          "text": "Cozy re-read mode — back to the book, slow and warm."
         },
         {
-          "id": "crewdecides",
-          "text": "Crew decides — I'm in for whichever they pick."
+          "id": "groupchat",
+          "text": "Group chat buzzing — we're planning the watch party."
         },
         {
-          "id": "waitforstreaming",
-          "text": "Waiting for streaming — my couch is my theater."
+          "id": "remakeskeptic",
+          "text": "Quietly skeptical — did we need this story again?"
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261218_q2_v1",
-      "theme": "doomsday_reviews_pan",
+      "id": "muse_20261219_q2_v1",
+      "theme": "witcher4_in_awe_pick_battles",
       "state_target": "current_state",
-      "prompt": "Avengers: Doomsday reviews are panning Marvel's hyped reunion tonight. Where does that leave your excitement?",
+      "prompt": "The Witcher 4 team says they're in awe of GTA 6 — but picking their battles instead of trying to copy its scale. Where does a giant game world leave you tonight?",
       "options": [
         {
-          "id": "seeinganyway",
-          "text": "Seeing it anyway — critics don't run my Friday."
+          "id": "wanderfree",
+          "text": "Wandering free — let me discover it my own way."
         },
         {
-          "id": "expectationsdropping",
-          "text": "Expectations dropping — the hype is deflating fast."
+          "id": "pickbattles",
+          "text": "Picking my battles — fewer things, done really well."
         },
         {
-          "id": "waitingwordofmouth",
-          "text": "Waiting on word of mouth — real fans, not reviews."
+          "id": "toobig",
+          "text": "A little overwhelmed — these worlds keep growing."
         },
         {
-          "id": "marvelfatigue",
-          "text": "Marvel fatigue — I checked out a while ago."
+          "id": "slowroad",
+          "text": "Slow road energy — one quest, one sunset at a time."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261218_q3_v1",
-      "theme": "gta6_2027_expectations",
+      "id": "muse_20261219_q3_v1",
+      "theme": "tiktok_addictive_scroll_callout",
       "state_target": "response_tendency",
-      "prompt": "Gamers are mapping out what to expect from GTA 6 in 2027 tonight — a whole year of updates imagined. When a game you love plans that far ahead, how do you answer?",
+      "prompt": "TikTok was just fined and told to switch off addictive features like infinite scroll. When the scroll pulls at you tonight, how do you answer?",
       "options": [
         {
-          "id": "planningbuilds",
-          "text": "Planning my builds — I'm in for the long haul."
+          "id": "breaktimer",
+          "text": "Setting a break timer — I decide when it ends."
         },
         {
-          "id": "theorizingcrew",
-          "text": "Theorizing with my crew — speculation is half the game."
+          "id": "onemorevideo",
+          "text": "One more video — somehow it becomes an hour."
         },
         {
-          "id": "showmedonttell",
-          "text": "Show me, don't tell me — promises are cheap."
+          "id": "phonedown",
+          "text": "Phone face-down — the quiet feels better tonight."
         },
         {
-          "id": "playingwhatihave",
-          "text": "Playing what I have — the future can wait."
+          "id": "knowsmetoowell",
+          "text": "Side-eyeing the feed — it knows me too well."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261218_q4_v1",
-      "theme": "dunesday_movie_snacks",
+      "id": "muse_20261219_q4_v1",
+      "theme": "miami_texas_tech_cfp_gameday_table",
       "state_target": "desired_state",
-      "prompt": "Dunesday runs long — two epics, one night, tonight. What's in your hand between films?",
+      "prompt": "Miami hosts Texas Tech in the College Football Playoff tonight — win or go home. What's on your table for kickoff?",
       "options": [
         {
-          "id": "fullspread",
-          "text": "The full spread — popcorn, candy, the works."
+          "id": "loadednachos",
+          "text": "Loaded nachos, virgin or hard — game night done right."
         },
         {
-          "id": "sharednachos",
-          "text": "Shared nachos — passed down the row."
+          "id": "pizzapassed",
+          "text": "Pizza passed around — everybody grabs a slice."
         },
         {
-          "id": "warmdrink",
-          "text": "A warm drink in hand — steady for the long haul."
+          "id": "hotcider",
+          "text": "Hot cider in hand — cozy through all four quarters."
         },
         {
           "id": "justwater",
@@ -105,51 +105,51 @@
       "allow_skip": true
     },
     {
-      "id": "muse_20261218_q5_v1",
-      "theme": "nvidia_chips_ai_setup",
+      "id": "muse_20261219_q5_v1",
+      "theme": "ramayana_epic_home_debut_sound",
       "state_target": "desired_state",
-      "prompt": "A new look at how Nvidia's chips transformed AI is making rounds tonight — the future, rendered faster. What's your setup while you read it?",
+      "prompt": "India's $200 million epic Ramayana just made its digital debut at home in an extended edition. How does a giant film arriving on your screen sound tonight?",
       "options": [
         {
-          "id": "desksetup",
-          "text": "Desk setup locked in — screens up, focus on."
+          "id": "scoreuploud",
+          "text": "Score up loud — let the whole room feel it."
         },
         {
-          "id": "sendingarticle",
-          "text": "Sending it to my people — we need to talk about this."
+          "id": "lowlights",
+          "text": "Lights low, volume soft — let it wash over me."
         },
         {
-          "id": "toofast",
-          "text": "Too fast to follow — it changes every week."
+          "id": "familycouch",
+          "text": "Family on the couch — an epic is better shared."
         },
         {
-          "id": "backgroundhum",
-          "text": "Background hum — lofi on, world can spin."
+          "id": "halftonight",
+          "text": "Half tonight, half tomorrow — it's a long haul."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261218_q6_v1",
-      "theme": "kimmel_extension_hour_ahead",
+      "id": "muse_20261219_q6_v1",
+      "theme": "gta6_pc_mods_wishlist_hour_ahead",
       "state_target": "desired_state",
-      "prompt": "Jimmy Kimmel just extended his late-night run by another year — the desk stays lit. An hour from now, how do you want to feel?",
+      "prompt": "GTA 6 isn't on PC yet, and players are already listing the first mods they want — cheats, camping, wacky physics. An hour from now, how do you want to feel?",
       "options": [
         {
-          "id": "laughingwithsomeone",
-          "text": "Laughing with someone — shared jokes land better."
+          "id": "modlist",
+          "text": "Drafting my mod list — tinkering is half the fun."
         },
         {
-          "id": "windingdown",
-          "text": "Winding down — lights low, day closing soft."
+          "id": "wackyphysics",
+          "text": "Laughing with my crew — bring on the chaos mods."
         },
         {
-          "id": "stillbuzzing",
-          "text": "Still buzzing — tonight isn't done with me yet."
+          "id": "campingmod",
+          "text": "Camping under Leonida stars — slow night, no missions."
         },
         {
-          "id": "lightsout",
-          "text": "Lights out — sleep is the whole plan."
+          "id": "pccanwait",
+          "text": "Lights low, game off — the PC version can wait."
         }
       ],
       "allow_skip": true

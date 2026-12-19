@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-19-daily-v1",
+  "date": "2026-12-20",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261219_q1_v1",
+      "theme": "harry_potter_first_reactions_countdown",
+      "state_target": "current_state",
+      "prompt": "First reactions call HBO's new Harry Potter series excellent — but the first episodes don't land until Christmas Day. Which Hogwarts waiter sounds most like you tonight?",
+      "options": [
+        {
+          "id": "countingdays",
+          "text": "Counting the days — Christmas can't come fast enough."
+        },
+        {
+          "id": "cozyreread",
+          "text": "Cozy re-read mode — back to the book, slow and warm."
+        },
+        {
+          "id": "groupchat",
+          "text": "Group chat buzzing — we're planning the watch party."
+        },
+        {
+          "id": "remakeskeptic",
+          "text": "Quietly skeptical — did we need this story again?"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261219_q2_v1",
+      "theme": "witcher4_in_awe_pick_battles",
+      "state_target": "current_state",
+      "prompt": "The Witcher 4 team says they're in awe of GTA 6 — but picking their battles instead of trying to copy its scale. Where does a giant game world leave you tonight?",
+      "options": [
+        {
+          "id": "wanderfree",
+          "text": "Wandering free — let me discover it my own way."
+        },
+        {
+          "id": "pickbattles",
+          "text": "Picking my battles — fewer things, done really well."
+        },
+        {
+          "id": "toobig",
+          "text": "A little overwhelmed — these worlds keep growing."
+        },
+        {
+          "id": "slowroad",
+          "text": "Slow road energy — one quest, one sunset at a time."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261219_q3_v1",
+      "theme": "tiktok_addictive_scroll_callout",
+      "state_target": "response_tendency",
+      "prompt": "TikTok was just fined and told to switch off addictive features like infinite scroll. When the scroll pulls at you tonight, how do you answer?",
+      "options": [
+        {
+          "id": "breaktimer",
+          "text": "Setting a break timer — I decide when it ends."
+        },
+        {
+          "id": "onemorevideo",
+          "text": "One more video — somehow it becomes an hour."
+        },
+        {
+          "id": "phonedown",
+          "text": "Phone face-down — the quiet feels better tonight."
+        },
+        {
+          "id": "knowsmetoowell",
+          "text": "Side-eyeing the feed — it knows me too well."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261219_q4_v1",
+      "theme": "miami_texas_tech_cfp_gameday_table",
+      "state_target": "desired_state",
+      "prompt": "Miami hosts Texas Tech in the College Football Playoff tonight — win or go home. What's on your table for kickoff?",
+      "options": [
+        {
+          "id": "loadednachos",
+          "text": "Loaded nachos, virgin or hard — game night done right."
+        },
+        {
+          "id": "pizzapassed",
+          "text": "Pizza passed around — everybody grabs a slice."
+        },
+        {
+          "id": "hotcider",
+          "text": "Hot cider in hand — cozy through all four quarters."
+        },
+        {
+          "id": "justwater",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261219_q5_v1",
+      "theme": "ramayana_epic_home_debut_sound",
+      "state_target": "desired_state",
+      "prompt": "India's $200 million epic Ramayana just made its digital debut at home in an extended edition. How does a giant film arriving on your screen sound tonight?",
+      "options": [
+        {
+          "id": "scoreuploud",
+          "text": "Score up loud — let the whole room feel it."
+        },
+        {
+          "id": "lowlights",
+          "text": "Lights low, volume soft — let it wash over me."
+        },
+        {
+          "id": "familycouch",
+          "text": "Family on the couch — an epic is better shared."
+        },
+        {
+          "id": "halftonight",
+          "text": "Half tonight, half tomorrow — it's a long haul."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261219_q6_v1",
+      "theme": "gta6_pc_mods_wishlist_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "GTA 6 isn't on PC yet, and players are already listing the first mods they want — cheats, camping, wacky physics. An hour from now, how do you want to feel?",
+      "options": [
+        {
+          "id": "modlist",
+          "text": "Drafting my mod list — tinkering is half the fun."
+        },
+        {
+          "id": "wackyphysics",
+          "text": "Laughing with my crew — bring on the chaos mods."
+        },
+        {
+          "id": "campingmod",
+          "text": "Camping under Leonida stars — slow night, no missions."
+        },
+        {
+          "id": "pccanwait",
+          "text": "Lights low, game off — the PC version can wait."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
