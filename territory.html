@@ -72,6 +72,7 @@
           <ul class="story-list" id="story-list"></ul>
           <p id="status"></p>
           <div class="btns" style="margin-top:28px;">
+            <a class="btn" id="scene-story" href="signal.html">This month's story</a>
             <a class="btn secondary" href="index.html">Return to Origin</a>
           </div>
         </article>
@@ -88,13 +89,28 @@
       var TERRITORY_LABELS = {
         alignment: "The Alignment",
         flowstate: "The Flowstate",
+        apex: "The Radiance",
+        nova: "The Current",
+        lumen: "The Gathering",
+        ember: "The Pressure",
+        pulse: "The Raw",
+        flux: "The Static",
+        echo: "The Hollow",
+        drift: "The Drift",
+        terra: "The Weight",
+        haven: "The Calm",
+        zenith: "The Focus",
+        veil: "The Ethereal",
+        the_wandering: "The Wandering",
       };
 
       var label = TERRITORY_LABELS[territoryId] || territoryId.charAt(0).toUpperCase() + territoryId.slice(1);
 
-      document.getElementById("territory-eyebrow").textContent = "Territory · " + territoryId.toUpperCase();
+      document.getElementById("territory-eyebrow").textContent = "Territory signal";
       document.getElementById("territory-name").textContent = label;
       document.title = label + " | moodQue";
+
+      document.getElementById("scene-story").href = "signal.html#" + encodeURIComponent(territoryId);
 
       fetch(STORIES_URL)
         .then(function (r) { return r.json(); })
@@ -119,7 +135,8 @@
             var li = document.createElement("li");
             li.innerHTML =
               '<span class="story-title">' + escHtml(s.title) + "</span>" +
-              '<span class="story-blurb">' + escHtml(s.blurb) + "</span>" +
+              // The old template sentence ("In the space of X, under the influence of Y") says nothing.
+              (/^In the space of /.test(s.blurb || "") ? "" : '<span class="story-blurb">' + escHtml(s.blurb) + "</span>") +
               '<span class="story-id">' + escHtml(id) + "</span>";
             list.appendChild(li);
           });

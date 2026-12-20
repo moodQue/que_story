@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Where the Signal Carried Que | moodQue</title>
+  <meta name="description" content="Every month the signal sets Que down somewhere new. One scene and one short story for each territory." />
+  <link rel="stylesheet" href="css/centroids.css">
+  <style>
+    body { background: #0b1017; }
+    .book { width: min(1040px, 100%); margin: 0 auto; padding: 40px 20px 80px; }
+    .cover { margin: 0 0 44px; max-width: 700px; }
+    .cover h1 { font-size: clamp(40px, 8vw, 82px); text-wrap: balance; }
+    .contents { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 22px 0 0; padding: 0; list-style: none; }
+    .contents a { color: var(--accent); font-weight: 700; text-underline-offset: 4px; }
+    a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+    /* One comic page: the picture, with the title box cut into its lower edge. */
+    .story-page { margin: 0 0 64px; scroll-margin-top: 20px; }
+    .panel { border: 5px solid var(--ink); background: #0d1d2c; line-height: 0; }
+    .panel img { width: 100%; height: auto; }
+    .caption {
+      position: relative; display: inline-block; max-width: calc(100% - 32px);
+      margin: -34px 0 0 16px; padding: 12px 18px;
+      background: var(--ink); color: #0b1017; border: 3px solid #000;
+    }
+    .caption .where { font-size: 14px; font-weight: 700; }
+    .caption h2 { margin: 2px 0 0; font-size: clamp(26px, 5vw, 42px); line-height: 1; text-transform: uppercase; text-wrap: balance; }
+    .words { max-width: 66ch; margin: 22px 0 0 16px; }
+    .words p { color: #dbe4ee; font-size: 18px; line-height: 1.7; margin: 0 0 1em; }
+    .words .meaning { color: var(--gold); font-weight: 700; }
+    .words .invite { border-top: 2px solid rgba(244,241,223,.25); padding-top: 14px; }
+    .loading { color: var(--muted); }
+    @media (max-width: 600px) {
+      .book { padding: 24px 12px 56px; }
+      .caption { margin: -20px 0 0 8px; } .words { margin-left: 8px; }
+    }
+    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  </style>
+</head>
+<body>
+  <main class="book">
+    <header class="cover">
+      <div class="eyebrow" id="month">This month</div>
+      <h1>Where the signal carried Que</h1>
+      <p>Que doesn't choose where he goes. The signal sets him down somewhere new each month, and he finds out why as he goes. These are the same scenes you see on the live stream.</p>
+      <ul class="contents" id="contents"></ul>
+    </header>
+    <div id="pages"><p class="loading">Finding the signal…</p></div>
+    <div class="btns">
+      <a class="btn" href="territory-hunt.html">Play the Territory Hunt</a>
+      <a class="btn secondary" href="index.html">Return to Origin</a>
+    </div>
+  </main>
+  <script>
+    // Draws data/scene_stories.json (written by que_engine run_scene_story.py --publish).
+    // ?month=2026-12 opens an earlier month; #the_hollow (or the short id, #echo) jumps to a page.
+    (function () {
+      function el(tag, cls, text) {
+        var n = document.createElement(tag);
+        if (cls) n.className = cls;
+        if (text) n.textContent = text;
+        return n;
+      }
+      fetch("data/scene_stories.json", { cache: "no-cache" })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (data) {
+          var asked = new URLSearchParams(location.search).get("month");
+          var month = data.months[asked] ? asked : data.latest;
+          var parts = month.split("-");
+          document.getElementById("month").textContent =
+            new Date(+parts[0], +parts[1] - 1, 1).toLocaleDateString("en-US", { month: "long", year: "numeric" });
+
+          var pages = document.getElementById("pages"), contents = document.getElementById("contents");
+          pages.textContent = "";
+          data.months[month].forEach(function (s, i) {
+            var page = el("article", "story-page");
+            page.id = s.mis_slug;
+            var panel = el("div", "panel"), img = el("img");
+            img.src = s.image; img.alt = s.alt; img.width = 1280; img.height = 720;
+            if (i > 0) img.loading = "lazy";
+            panel.appendChild(img);
+            var cap = el("div", "caption");
+            cap.appendChild(el("div", "where", s.territory + ", " + s.realm));
+            cap.appendChild(el("h2", "", s.title));
+            var words = el("div", "words");
+            s.story.forEach(function (p) { words.appendChild(el("p", "", p)); });
+            words.appendChild(el("p", "meaning", s.territory_line));
+            words.appendChild(el("p", "invite", "Try this: " + s.invitation));
+            page.append(panel, cap, words);
+            pages.appendChild(page);
+
+            var li = el("li"), a = el("a", "", s.territory);
+            a.href = "#" + s.mis_slug;
+            li.appendChild(a); contents.appendChild(li);
+          });
+          var want = decodeURIComponent(location.hash.slice(1));
+          var hit = data.months[month].find(function (s) { return want && (s.mis_slug === want || s.public_id === want); });
+          if (hit) document.getElementById(hit.mis_slug).scrollIntoView({ behavior: "instant" });
+        })
+        .catch(function () {
+          document.getElementById("pages").textContent = "The stories didn't load. Refresh the page to try again.";
+        });
+    })();
+  </script>
+  <script src="assets/social.js"></script>
+</body>
+</html>

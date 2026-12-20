@@ -1,0 +1,228 @@
+{
+ "months": {
+  "2026-12": [
+   {
+    "territory": "The Current",
+    "mis_slug": "the_current",
+    "public_id": "nova",
+    "realm": "The Lit Realms",
+    "title": "Golden Hour Market",
+    "story": [
+     "The signal carried Que into the middle of a street where everybody was going somewhere, and nobody seemed to mind how long it took.",
+     "The market opens when the big neon arch comes on. It was built in the shape of a sunset, so that closing time would never feel like the end of the day. Drivers pull in off the bridge road, leave their cars in a row with the headlights low, and get out for just a minute. The minute stretches. Friends find friends. Somebody heads up the stairs to look at paintings and comes back with a stranger to introduce.",
+     "At the record stall the turntable was already spinning. The seller leaves it running and walks away, trusting whoever is next to flip the side. A cat keeps watch from the wall.",
+     "That is The Current. It isn't a rush. It is the easy pull of things already moving, and all you have to do is step in.",
+     "Que flipped the record. Then he stood between the cars and let the evening go by on every side of him, until his feet started walking too."
+    ],
+    "territory_line": "The Current is forward motion that feels natural: you step in, and it carries you.",
+    "invitation": "Take one short walk without choosing the whole route first.",
+    "image": "assets/scene_stories/2026-12/city_walk.jpg",
+    "alt": "Que standing between parked retro cars; a turntable playing at a record stall; crates of records; a cat watching from a stone block; a neon arch shaped like a setting sun"
+   },
+   {
+    "territory": "The Gathering",
+    "mis_slug": "the_gathering",
+    "public_id": "lumen",
+    "realm": "The Lit Realms",
+    "title": "The Seed Library",
+    "story": [
+     "The signal carried Que to a quiet room, which surprised him. He had been told this was where everyone gathers.",
+     "Then he looked at the walls. Hundreds of small drawers, floor to ceiling, and no two filled by the same hand. People had been coming here for years, each with a few seeds in a folded packet from a garden somewhere. They left some, and took some home that a stranger had left. Nobody signed anything. The room simply kept filling.",
+     "The tape machine on the counter worked the same way. Visitors had recorded a little of wherever they came from: rain on a tin roof, a kitchen, a gate, somebody humming. The reels turned slowly, and all those places played in one room.",
+     "That is The Gathering. It doesn't always look like a crowd. Sometimes it is what is left on the table when everyone has brought something small.",
+     "Que sat on the stool and listened all the way through. Before he left, he put a maple leaf beside the others, pressed flat, for whoever comes next."
+    ],
+    "territory_line": "The Gathering is the pull that draws people together, one small offering at a time.",
+    "invitation": "Leave something small for someone else to find: a note, a song, a saved seat.",
+    "image": "assets/scene_stories/2026-12/nature.jpg",
+    "alt": "Que on a wooden stool; a wall of small labelled seed drawers; a reel-to-reel player on a round counter; a great round window; red maple branches with a squirrel"
+   },
+   {
+    "territory": "The Radiance",
+    "mis_slug": "the_radiance",
+    "public_id": "apex",
+    "realm": "The Lit Realms",
+    "title": "The Silent Set",
+    "story": [
+     "The storm hit while the signal was still carrying Que, and it set him down in the one dry place for miles: the old turbine hall beside the dam.",
+     "He wasn't the only one sheltering. People had run in from the river road, soaked and strangers to each other, and the water was so loud that nobody could hear a word. Que found a booth with a brass sun on the front, and beside it, crates of headphones the night crews once wore against the noise.",
+     "He passed them out. One by one, small cyan lights came on in the dark.",
+     "Then he played. To anyone watching from the dam it must have looked strange: a hall full of people dancing to nothing but thunder. Inside the headphones, they were all on the same beat.",
+     "That is how The Radiance works. The storm never stopped. Lightning kept splitting the sky over the gates, and the floor stayed wet. But somebody threw their arms wide, somebody else laughed, and the whole room got brighter than the weather.",
+     "When the last song ended, nobody took their headphones off right away."
+    ],
+    "territory_line": "The Radiance is joy at full strength, the kind that gets brighter because it is shared.",
+    "invitation": "Send one song to someone who might need it, and play it at the same time.",
+    "image": "assets/scene_stories/2026-12/edm_workout.jpg",
+    "alt": "Que at the decks in the turbine hall; dancers in glowing cyan headphones; lightning over the dam; water pouring through the dam gates; great copper turbines"
+   },
+   {
+    "territory": "The Pressure",
+    "mis_slug": "the_pressure",
+    "public_id": "ember",
+    "realm": "The Storm Lands",
+    "title": "Engine Warm",
+    "story": [
+     "All night the signal ran ahead of the car as a thin cyan line on the road, and all night Que followed it. Uphill, through the rain, never quite catching up.",
+     "At the overlook the road ran out. The line didn't. It swept across the wet stones, bent toward the wall and stopped at the edge, pointing straight at the tower across the valley.",
+     "So he got out. He left the headlights on and the engine warm, because some part of him was still driving.",
+     "That is The Pressure: the feeling that you should already be there. It carries you a long way. It built the bridges down in that valley, and it lit every early window. It just never tells you when you have arrived.",
+     "A bag lay on the bench, left by somebody else who had stopped here, a small bolt stitched on its flap. A sparrow had settled on the old marker stone as if there were no hurry anywhere.",
+     "Que leaned into the view. The tower was still far off. The sun sat low on the hills. The car could wait for one more minute, and so could he."
+    ],
+    "territory_line": "The Pressure is drive with no exit: the push that carries you far and never says when to stop.",
+    "invitation": "Before the next thing on your list, stop for one minute and notice how far you have come.",
+    "image": "assets/scene_stories/2026-12/synthwave.jpg",
+    "alt": "Que small at the overlook wall; a retro car with its lights on and nobody inside; a glowing cyan line across wet stone; Cyan City tower wearing two rings; a low sun over the hills"
+   },
+   {
+    "territory": "The Raw",
+    "mis_slug": "the_raw",
+    "public_id": "pulse",
+    "realm": "The Storm Lands",
+    "title": "No Roof on the Road",
+    "story": [
+     "The signal broke apart halfway up the mountain, and Que came down with the rain.",
+     "He landed on the old walkway beside the trestle road. The crews who built that road walked here, back when every beam was carried up by hand, and they hung the lanterns so the last one home could see the rail. Below, the waterfalls had doubled. Lightning walked along the ridge.",
+     "One car was still climbing. Its lights vanished behind the spray and came back, again and again, following the glowing arrows around each turn. The driver could have stopped. There was shelter right here. But some nights you need to be out in it, with the wipers losing and the whole sky saying what you haven't said.",
+     "That is The Raw: the feeling before you tidy it up. No roof, no explanation.",
+     "Somebody else had known that too. They had left a soaked jacket on the bench, a bolt stitched on its back, and gone on without it.",
+     "Que didn't wave the car down. He stood where the driver could see a light was on, and stayed until the engine faded over the top."
+    ],
+    "territory_line": "The Raw is feeling without a filter: exposed, loud and honest.",
+    "invitation": "Write down one true sentence about today and leave it exactly as it came out.",
+    "image": "assets/scene_stories/2026-12/thunderstorm.jpg",
+    "alt": "Que under a covered steel walkway; a lone car driving through heavy rain; glowing arrow markers along the road; a road zigzagging on tall trestles; lightning over the mountains"
+   },
+   {
+    "territory": "The Drift",
+    "mis_slug": "the_drift",
+    "public_id": "drift",
+    "realm": "The Hollow Grounds",
+    "title": "The Last Reel",
+    "story": [
+     "The signal was in no hurry that night, and neither was Que. It let him go somewhere past the edge of town, at a drive-in that never officially closed.",
+     "The last film ran years ago. When it ended, the projectionist couldn't decide what to show next, so they threaded the closing shot back through the machine: a sun going down over water. It has been looping ever since. The sun never quite sets. Nobody came to switch it off.",
+     "People still turn up now and then. They park, they listen to the speakers hum, they forget what time they meant to leave. One car stayed so long that the leaves have started treating it as ground.",
+     "That is The Drift. You aren't lost and you aren't late. You are between one thing and the next, and for a while that is a perfectly good place to be.",
+     "Que leaned against the wall beside the ring of warm bulbs. He thought about walking on toward the city, small and blue over the hills. He watched the sun not set instead."
+    ],
+    "territory_line": "The Drift is the soft space between one thing and the next, with no need to rush through it.",
+    "invitation": "Let one song play all the way out without doing anything else.",
+    "image": "assets/scene_stories/2026-12/lofi.jpg",
+    "alt": "Que leaning by a projection room door; a ring of warm bulbs around the door; film reels in an upstairs window; a glowing sunset on a drive-in screen; rows of old speaker posts"
+   },
+   {
+    "territory": "The Hollow",
+    "mis_slug": "the_hollow",
+    "public_id": "echo",
+    "realm": "The Hollow Grounds",
+    "title": "The Last Tram",
+    "story": [
+     "This time the signal carried Que down, past the light, and left him in a tunnel beneath the water.",
+     "Outside the glass was a station. You could still tell. The rails curved in toward the wide stone steps, and one tram waited where it had stopped. Above it hung the great bell that used to call out every departure. People once ran up those steps with bags and flowers, afraid of being late.",
+     "Then the water rose, and the city moved on without its station.",
+     "On a case by the railing Que found a brass token with a tram stamped on it, resting on a scrap of cloth. Somebody had carried it all this way and never spent it. He turned it over once and put it back.",
+     "There was nothing to fix here. The Hollow isn't broken; it is quiet, the way a place gets after something real has ended. With no bell ringing and no tram to catch, there was finally room to ask the question that rushing always drowns out: where to next?",
+     "Que stood at the glass a long while. He didn't need the answer yet."
+    ],
+    "territory_line": "The Hollow is a place for reflection, quiet enough to contemplate your next move.",
+    "invitation": "Take a few quiet minutes before your next decision, with nothing playing.",
+    "image": "assets/scene_stories/2026-12/dark_ambient.jpg",
+    "alt": "Que standing alone at a tunnel railing; a rusted tunnel with tall windows; a drowned stone city; a tram stopped on its tracks; curving rails"
+   },
+   {
+    "territory": "The Weight",
+    "mis_slug": "the_weight",
+    "public_id": "terra",
+    "realm": "The Hollow Grounds",
+    "title": "The Slow Bus",
+    "story": [
+     "The signal set Que down on a bench, in the rain, beside people who had been waiting a while.",
+     "Nobody looked up. One had a travel bag at their feet. One stood under an umbrella, though the shelter had room, as if sitting down would make it harder to get up again. The snow on the roof was turning to water and dripping off the edge, one slow drop after another.",
+     "The bus that stops here is the oldest on the line. It takes the long way, and it has never once been early. People who ride it say that is the point. You carry whatever you are carrying on board, you set it on the seat next to you, and for a few stops you don't have to hold it.",
+     "That is The Weight. Nothing is wrong with you for being slow in it. Heavy things move at their own speed, and they do move.",
+     "Que shifted over to make more room. After a moment, the bag slid an inch his way, out of the wet.",
+     "Then two headlights came around the corner, shining in every puddle at once."
+    ],
+    "territory_line": "The Weight is what you carry while you work through it: heavy, slow and still moving.",
+    "invitation": "Put one thing down for an hour. It can wait on the seat beside you.",
+    "image": "assets/scene_stories/2026-12/rain.jpg",
+    "alt": "Que seated at a glass bus shelter; a person on the bench looking at a phone; a person standing with an umbrella; another umbrella further along; an old bus with its headlights on"
+   },
+   {
+    "territory": "The Calm",
+    "mis_slug": "the_calm",
+    "public_id": "haven",
+    "realm": "The Still Places",
+    "title": "The Lock Keeper's Chair",
+    "story": [
+     "The signal carried Que in out of the snow and closed the door behind him.",
+     "He was in the gatehouse above the canal. All year long the keeper works these levers, lifting boats and lowering boats, up the hill toward the city and back down again. Then the water freezes, the gates close, and for a few weeks nothing on the canal needs to go anywhere. The keeper banks the fire, leaves the chair by the window, and goes home to sleep.",
+     "But the door stays unlocked. That is the custom. Whoever is out in the cold may come in, as long as they add a log before they leave. There was a blanket over the chair and a clean mug on the cabinet, put out for nobody in particular, which meant for him.",
+     "That is The Calm. The work is done for now, the gates are shut, and the warmth doesn't ask you for anything.",
+     "Que sat down and let his hands rest. The needle on the gauge didn't move. Later he put a log on the fire, and turned the mug back over for the next one in."
+    ],
+    "territory_line": "The Calm is settled warmth: the work is done for now, and you are allowed to rest.",
+    "invitation": "Close one door tonight, a tab, a task or a real one, and sit down.",
+    "image": "assets/scene_stories/2026-12/fireplace.jpg",
+    "alt": "Que resting in a leather armchair; a fire in an iron stove; a copper kettle on the stove; a control desk with levers and gauges; closed lock gates on an icy canal"
+   },
+   {
+    "territory": "The Ethereal",
+    "mis_slug": "the_ethereal",
+    "public_id": "veil",
+    "realm": "The Still Places",
+    "title": "Where the Footprints Stop",
+    "story": [
+     "The signal got so light that Que hardly felt it put him down. There was snow under his boots, and after that mostly sky.",
+     "A lamp was burning in the lighthouse, though the sun was already up. The keeper lets it run past dawn on mornings like this one, when the mist makes the sea and the air the same color and a boat could forget which one it belongs to. Across the bay the city looked as if it were floating.",
+     "There were footprints on the path. People walk up from the cottage to watch the waves. They stop right at the rope, every one of them, and the prints go no farther. It isn't that they turned back. For a while they simply weren't thinking about their feet.",
+     "That is The Ethereal. You come loose from the day, gently, and look at it from a little way above.",
+     "Que stopped where the others had stopped. A wave came in, and broke, and went out. He couldn't have told you how many came after it. When he finally looked down, the snow had softened the edges of his own prints."
+    ],
+    "territory_line": "The Ethereal is gentle detachment: the moment you float a little above your own day.",
+    "invitation": "Watch something that repeats, water, snow or traffic, for longer than feels useful.",
+    "image": "assets/scene_stories/2026-12/ocean_waves.jpg",
+    "alt": "Que standing on a snowy path; a stone lighthouse with its lamp lit; a keeper's cottage with a smoking chimney; waves breaking on dark rocks; a low sun over the water"
+   },
+   {
+    "territory": "The Focus",
+    "mis_slug": "the_focus",
+    "public_id": "zenith",
+    "realm": "The Still Places",
+    "title": "Before the Ferry",
+    "story": [
+     "The signal carried Que to the last warm room before the water, and pointed him at a chair.",
+     "This is the ferry cafe. Everyone here is waiting for the same boat, and the boat leaves when the ice lets it. In the first winter people paced. They checked the dock, checked the sky, checked the dock again. Then somebody brought work to do, and somebody brought a letter to finish, and the room learned its trick: when there is nothing you can do about the ice, there is suddenly time for the one thing in front of you.",
+     "So the traveller by the window had a single page open and hadn't looked up in an hour. Two old friends were deep in the kind of talk that needs a whole pot. Behind the counter, one cup was being made as if it were the only cup of the day.",
+     "That is The Focus. The world gets smaller, and the thing you chose gets clear.",
+     "Que had no page and no letter. He wrapped both hands around the cup and gave it his full attention. Outside, the ferry sounded its horn. Nobody moved until they had finished their line."
+    ],
+    "territory_line": "The Focus is the calm that comes when your attention settles on one thing.",
+    "invitation": "Pick one thing and give it your whole attention until your cup is empty.",
+    "image": "assets/scene_stories/2026-12/coffee_house.jpg",
+    "alt": "Que holding a steaming cup at a table; an empty chair across from him; a person working on a tablet by the window; two people talking over coffee; a ferry at the dock"
+   },
+   {
+    "territory": "The Wandering",
+    "mis_slug": "the_wandering",
+    "public_id": "the_wandering",
+    "realm": "The Crossroads",
+    "title": "End of the Line",
+    "story": [
+     "The signal has no favorite road, but every road it takes comes through here sooner or later. This time it left Que on the sofa by the wall, just as the band came back from a break.",
+     "This was the tram depot once, where all the lines met. One of them ran down to a station by the sea, and when the water took that station, the last tram to make it home was parked right there and never moved again. For a while nobody knew what to do with the place. Then a sax player came in out of the rain to practice, and a bassist heard it from the street.",
+     "They have never agreed on a set list. One of them starts walking somewhere, and the others go along to see where it is.",
+     "That is The Wandering. It isn't a place between better places. It is the middle, where every direction is still open.",
+     "Que knew that tram. He had seen its twin under the water, not long ago, waiting below a silent bell. He turned that over for a while. Beyond the wet glass the tall tower stood closer than he had ever seen it, and the drummer started something new."
+    ],
+    "territory_line": "The Wandering is the crossroads: no fixed direction, and every one of them still open.",
+    "invitation": "Say yes to one small detour today, just to see where it goes.",
+    "image": "assets/scene_stories/2026-12/jazz.jpg",
+    "alt": "Que on a worn leather sofa; a saxophonist, a bassist and a drummer on a small stage; an old green tram parked behind the band; listeners at lantern-lit tables; tall station windows running with rain"
+   }
+  ]
+ },
+ "latest": "2026-12"
+}

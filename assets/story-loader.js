@@ -23,8 +23,22 @@
   const params  = new URLSearchParams(window.location.search);
   const storyId = params.get("story");
 
-  // No param → keep static seed content, do nothing
-  if (!storyId) return;
+  // No param: a story/<id>.html page shows this month's scene story for its territory.
+  if (!storyId) {
+    const seed = document.body.dataset.territory;
+    if (seed) sceneStoryFor({ territory: seed, territory_id: seed }).then(function (scene) {
+      const bodyEl = document.querySelector(".episode-body");
+      if (!scene || !bodyEl) return;
+      showScene(bodyEl, scene);
+      const h1 = document.querySelector("h1"), ew = document.querySelector(".eyebrow");
+      if (h1) h1.textContent = scene.title;
+      if (ew) ew.textContent = scene.territory + ", " + scene.realm;
+      const label = document.querySelector(".episode-label");
+      if (label) label.textContent = "Where the signal carried Que";
+      setHero(SITE_ROOT + scene.image);
+    });
+    return;
+  }
 
   async function load() {
     try {
@@ -42,11 +56,13 @@
       // Inject story body.
       //
       // Prefer the weekly mythology story (`story`: an array of paragraphs, the last one
-      // an engagement question), attached by stories_publisher from 2026-09-14. Fall back
-      // to `blurb` -- the Discord teaser template ("In the space of X, under the influence
-      // of Y -- a story occurred") -- which is all this page ever showed before, and all
-      // that older entries have.
+      // an engagement question), attached by stories_publisher from 2026-09-14. Without one,
+      // show this month's scene story for the territory ("where the signal carried Que",
+      // data/scene_stories.json, 2026-12-20). `blurb`, the old Discord teaser template, is
+      // only the last resort.
       const bodyEl = document.querySelector(".episode-body");
+      const hasWeekly = Array.isArray(story.story) && story.story.length;
+      const scene = hasWeekly ? null : await sceneStoryFor(story);
       if (bodyEl && Array.isArray(story.story) && story.story.length) {
         bodyEl.textContent = "";
         story.story.forEach(function (para, i) {
@@ -68,6 +84,10 @@
           meta.textContent = "The week of " + story.story_week.replace(" to ", " → ");
           bodyEl.appendChild(meta);
         }
+      } else if (bodyEl && scene) {
+        showScene(bodyEl, scene);
+        const label = document.querySelector(".episode-label");
+        if (label) label.textContent = scene.title;
       } else if (bodyEl && story.blurb) {
         bodyEl.textContent = story.blurb;
       }
@@ -83,13 +103,14 @@
       // que_engine's publish step copies only review-gate-approved territory images into
       // assets/field_backgrounds/, so the page always shows the same scene the stream and
       // Shorts use. Any problem keeps the page's default image.
-      setChapterScene(story);
+      if (scene) setHero(SITE_ROOT + scene.image);
+      else setChapterScene(story);
 
       // Update eyebrow with territory + emoji
       if (story.territory) {
         const ew = document.querySelector(".eyebrow");
         if (ew) {
-          ew.textContent = story.territory + (story.emoji_hint ? "  " + story.emoji_hint : "");
+          ew.textContent = (scene ? scene.territory : story.territory) + (story.emoji_hint ? "  " + story.emoji_hint : "");
         }
       }
 
@@ -98,6 +119,32 @@
     } catch (err) {
       // Fail silently — static seed content remains visible
       console.warn("[story-loader] Could not load story signal:", err);
+    }
+  }
+
+  // Write a scene story into the page, its "what this territory is" line last.
+  function showScene(bodyEl, scene) {
+    bodyEl.textContent = "";
+    scene.story.concat([scene.territory_line]).forEach(function (para, i) {
+      const p = document.createElement("p");
+      p.textContent = para;
+      if (i === scene.story.length) p.className = "episode-question";
+      bodyEl.appendChild(p);
+    });
+  }
+
+  // This month's scene story for a territory, or null. Older entries use the hunt's short id
+  // ("echo"), newer ones the territory name ("The Hollow"), so both are matched.
+  async function sceneStoryFor(story) {
+    try {
+      const res = await fetch(SITE_ROOT + "data/scene_stories.json", { cache: "no-cache" });
+      if (!res.ok) return null;
+      const data = await res.json();
+      return (data.months[data.latest] || []).find(function (s) {
+        return s.mis_slug === slugFor(story.territory) || s.public_id === story.territory_id;
+      }) || null;
+    } catch (err) {
+      return null;
     }
   }
 
@@ -120,19 +167,24 @@
       const files = index.backgrounds || {};
       const file = files[slugFor(story.territory)] || files[story.territory_id];
       if (!file) return;
-      const url = base + file + "?v=" + encodeURIComponent(index.generated_at || "");
-      // Swap only once the image really loads, so a 404 leaves the page's default art alone.
-      const probe = new Image();
-      probe.onload = function () {
-        hero.style.backgroundImage =
-          "linear-gradient(rgba(7,17,28,.25), rgba(7,17,28,.82)), url('" + url + "')";
-        hero.style.backgroundSize = "cover";
-        hero.style.backgroundPosition = "center";
-      };
-      probe.src = url;
+      setHero(base + file + "?v=" + encodeURIComponent(index.generated_at || ""));
     } catch (err) {
       console.warn("[story-loader] chapter scene unavailable:", err);
     }
+  }
+
+  // Swap the hero only once the image really loads, so a 404 leaves the page's default art alone.
+  function setHero(url) {
+    const hero = document.querySelector(".hero");
+    if (!hero) return;
+    const probe = new Image();
+    probe.onload = function () {
+      hero.style.backgroundImage =
+        "linear-gradient(rgba(7,17,28,.25), rgba(7,17,28,.82)), url('" + url + "')";
+      hero.style.backgroundSize = "cover";
+      hero.style.backgroundPosition = "center";
+    };
+    probe.src = url;
   }
 
   function appendSignalNote(text) {
