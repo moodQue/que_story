@@ -1,101 +1,101 @@
 {
-  "scan_set_id": "2026-12-19-daily-v1",
+  "scan_set_id": "2026-12-20-daily-v1",
   "date": "2026-12-20",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
-      "id": "muse_20261219_q1_v1",
-      "theme": "harry_potter_first_reactions_countdown",
+      "id": "muse_20261220_q1_v1",
+      "theme": "vampire_party_free_last_call",
       "state_target": "current_state",
-      "prompt": "First reactions call HBO's new Harry Potter series excellent — but the first episodes don't land until Christmas Day. Which Hogwarts waiter sounds most like you tonight?",
+      "prompt": "Poncle surprise-dropped Vampire Party — a Mario Party-style rock-throwing arena — and it's free to claim only through tonight. Which last-call player sounds most like you tonight?",
       "options": [
         {
-          "id": "countingdays",
-          "text": "Counting the days — Christmas can't come fast enough."
+          "id": "rallycrew",
+          "text": "Rallying my crew — four players, rocks flying, tonight."
         },
         {
-          "id": "cozyreread",
-          "text": "Cozy re-read mode — back to the book, slow and warm."
+          "id": "claimfast",
+          "text": "Claiming it fast — free is free, chaos can wait."
         },
         {
-          "id": "groupchat",
-          "text": "Group chat buzzing — we're planning the watch party."
+          "id": "solocpu",
+          "text": "Solo against the CPU — cozy chaos, my own pace."
         },
         {
-          "id": "remakeskeptic",
-          "text": "Quietly skeptical — did we need this story again?"
+          "id": "toomuch",
+          "text": "Too much chaos tonight — I'll watch from the couch."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261219_q2_v1",
-      "theme": "witcher4_in_awe_pick_battles",
+      "id": "muse_20261220_q2_v1",
+      "theme": "first_light_sequel_long_wait",
       "state_target": "current_state",
-      "prompt": "The Witcher 4 team says they're in awe of GTA 6 — but picking their battles instead of trying to copy its scale. Where does a giant game world leave you tonight?",
+      "prompt": "A 007 First Light sequel is officially greenlit, seven months after launch — but with no title or date, Bond's next mission is a long wait. Where does that wait leave you tonight?",
       "options": [
         {
-          "id": "wanderfree",
-          "text": "Wandering free — let me discover it my own way."
+          "id": "readyformore",
+          "text": "Ready for more — give me the next mission already."
         },
         {
-          "id": "pickbattles",
-          "text": "Picking my battles — fewer things, done really well."
+          "id": "masterfirst",
+          "text": "Mastering the first game — every gadget, every route."
         },
         {
-          "id": "toobig",
-          "text": "A little overwhelmed — these worlds keep growing."
+          "id": "speculating",
+          "text": "Already speculating — my brain's writing the sequel."
         },
         {
-          "id": "slowroad",
-          "text": "Slow road energy — one quest, one sunset at a time."
+          "id": "sequelfatigue",
+          "text": "Sequel fatigue — let this one breathe a little."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261219_q3_v1",
-      "theme": "tiktok_addictive_scroll_callout",
+      "id": "muse_20261220_q3_v1",
+      "theme": "dune_part_three_break_window",
       "state_target": "response_tendency",
-      "prompt": "TikTok was just fined and told to switch off addictive features like infinite scroll. When the scroll pulls at you tonight, how do you answer?",
+      "prompt": "Dune: Part Three runs two and a half hours, and fans are mapping the safest bathroom-break windows. When the epic won't pause for you tonight, how do you answer?",
       "options": [
         {
-          "id": "breaktimer",
-          "text": "Setting a break timer — I decide when it ends."
+          "id": "planwindow",
+          "text": "Planning my window — out and back, miss nothing."
         },
         {
-          "id": "onemorevideo",
-          "text": "One more video — somehow it becomes an hour."
+          "id": "holdtight",
+          "text": "Holding tight — I refuse to miss a single scene."
         },
         {
-          "id": "phonedown",
-          "text": "Phone face-down — the quiet feels better tonight."
+          "id": "gobefore",
+          "text": "Going before the trailers — aisle seat, zero stress."
         },
         {
-          "id": "knowsmetoowell",
-          "text": "Side-eyeing the feed — it knows me too well."
+          "id": "waitathome",
+          "text": "Waiting for home — my couch has a pause button."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261219_q4_v1",
-      "theme": "miami_texas_tech_cfp_gameday_table",
+      "id": "muse_20261220_q4_v1",
+      "theme": "vampire_party_couch_table",
       "state_target": "desired_state",
-      "prompt": "Miami hosts Texas Tech in the College Football Playoff tonight — win or go home. What's on your table for kickoff?",
+      "prompt": "Vampire Party is a couch game — four players throwing rocks at each other between snack runs. What's on your table between rounds tonight?",
       "options": [
         {
-          "id": "loadednachos",
-          "text": "Loaded nachos, virgin or hard — game night done right."
+          "id": "garlicbread",
+          "text": "Garlic bread, obviously — keep the vampires honest."
         },
         {
-          "id": "pizzapassed",
-          "text": "Pizza passed around — everybody grabs a slice."
+          "id": "popcornbowl",
+          "text": "A big popcorn bowl passed hand to hand."
         },
         {
-          "id": "hotcider",
-          "text": "Hot cider in hand — cozy through all four quarters."
+          "id": "warmcider",
+          "text": "Warm cider in hand — cozy between the chaos."
         },
         {
           "id": "justwater",
@@ -105,51 +105,51 @@
       "allow_skip": true
     },
     {
-      "id": "muse_20261219_q5_v1",
-      "theme": "ramayana_epic_home_debut_sound",
+      "id": "muse_20261220_q5_v1",
+      "theme": "frisco_king_funk_strut",
       "state_target": "desired_state",
-      "prompt": "India's $200 million epic Ramayana just made its digital debut at home in an extended edition. How does a giant film arriving on your screen sound tonight?",
+      "prompt": "Samuel L. Jackson struts into Frisco King to Parliament's 'Give Up the Funk' — the whole show walks to that groove. How does that funk sound in your space tonight?",
       "options": [
         {
-          "id": "scoreuploud",
-          "text": "Score up loud — let the whole room feel it."
+          "id": "funkloud",
+          "text": "Funk up loud — strutting through my own evening."
         },
         {
-          "id": "lowlights",
-          "text": "Lights low, volume soft — let it wash over me."
+          "id": "dancebreak",
+          "text": "A dance break with my people — roof nearly off."
         },
         {
-          "id": "familycouch",
-          "text": "Family on the couch — an epic is better shared."
+          "id": "lowgroove",
+          "text": "Low and smooth — the groove under everything."
         },
         {
-          "id": "halftonight",
-          "text": "Half tonight, half tomorrow — it's a long haul."
+          "id": "quiettonight",
+          "text": "Quiet tonight — even the funk can rest."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261219_q6_v1",
-      "theme": "gta6_pc_mods_wishlist_hour_ahead",
+      "id": "muse_20261220_q6_v1",
+      "theme": "gta6_lummox_vehicle_hunt",
       "state_target": "desired_state",
-      "prompt": "GTA 6 isn't on PC yet, and players are already listing the first mods they want — cheats, camping, wacky physics. An hour from now, how do you want to feel?",
+      "prompt": "Players have mapped 30 standout vehicles hiding around GTA 6's Lummox County — some don't even spawn every visit. An hour from now, how do you want to feel?",
       "options": [
         {
-          "id": "modlist",
-          "text": "Drafting my mod list — tinkering is half the fun."
+          "id": "routemapped",
+          "text": "Route mapped — hunting them down one by one."
         },
         {
-          "id": "wackyphysics",
-          "text": "Laughing with my crew — bring on the chaos mods."
+          "id": "wanderroads",
+          "text": "Wandering county roads — whatever I find, I find."
         },
         {
-          "id": "campingmod",
-          "text": "Camping under Leonida stars — slow night, no missions."
+          "id": "slowcruise",
+          "text": "Slow cruise at sunset — no checklist, just driving."
         },
         {
-          "id": "pccanwait",
-          "text": "Lights low, game off — the PC version can wait."
+          "id": "parkedit",
+          "text": "Parked for the night — 30 cars can wait."
         }
       ],
       "allow_skip": true

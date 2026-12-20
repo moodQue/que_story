@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-20-daily-v1",
+  "date": "2026-12-21",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261220_q1_v1",
+      "theme": "vampire_party_free_last_call",
+      "state_target": "current_state",
+      "prompt": "Poncle surprise-dropped Vampire Party — a Mario Party-style rock-throwing arena — and it's free to claim only through tonight. Which last-call player sounds most like you tonight?",
+      "options": [
+        {
+          "id": "rallycrew",
+          "text": "Rallying my crew — four players, rocks flying, tonight."
+        },
+        {
+          "id": "claimfast",
+          "text": "Claiming it fast — free is free, chaos can wait."
+        },
+        {
+          "id": "solocpu",
+          "text": "Solo against the CPU — cozy chaos, my own pace."
+        },
+        {
+          "id": "toomuch",
+          "text": "Too much chaos tonight — I'll watch from the couch."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261220_q2_v1",
+      "theme": "first_light_sequel_long_wait",
+      "state_target": "current_state",
+      "prompt": "A 007 First Light sequel is officially greenlit, seven months after launch — but with no title or date, Bond's next mission is a long wait. Where does that wait leave you tonight?",
+      "options": [
+        {
+          "id": "readyformore",
+          "text": "Ready for more — give me the next mission already."
+        },
+        {
+          "id": "masterfirst",
+          "text": "Mastering the first game — every gadget, every route."
+        },
+        {
+          "id": "speculating",
+          "text": "Already speculating — my brain's writing the sequel."
+        },
+        {
+          "id": "sequelfatigue",
+          "text": "Sequel fatigue — let this one breathe a little."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261220_q3_v1",
+      "theme": "dune_part_three_break_window",
+      "state_target": "response_tendency",
+      "prompt": "Dune: Part Three runs two and a half hours, and fans are mapping the safest bathroom-break windows. When the epic won't pause for you tonight, how do you answer?",
+      "options": [
+        {
+          "id": "planwindow",
+          "text": "Planning my window — out and back, miss nothing."
+        },
+        {
+          "id": "holdtight",
+          "text": "Holding tight — I refuse to miss a single scene."
+        },
+        {
+          "id": "gobefore",
+          "text": "Going before the trailers — aisle seat, zero stress."
+        },
+        {
+          "id": "waitathome",
+          "text": "Waiting for home — my couch has a pause button."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261220_q4_v1",
+      "theme": "vampire_party_couch_table",
+      "state_target": "desired_state",
+      "prompt": "Vampire Party is a couch game — four players throwing rocks at each other between snack runs. What's on your table between rounds tonight?",
+      "options": [
+        {
+          "id": "garlicbread",
+          "text": "Garlic bread, obviously — keep the vampires honest."
+        },
+        {
+          "id": "popcornbowl",
+          "text": "A big popcorn bowl passed hand to hand."
+        },
+        {
+          "id": "warmcider",
+          "text": "Warm cider in hand — cozy between the chaos."
+        },
+        {
+          "id": "justwater",
+          "text": "Just water, I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261220_q5_v1",
+      "theme": "frisco_king_funk_strut",
+      "state_target": "desired_state",
+      "prompt": "Samuel L. Jackson struts into Frisco King to Parliament's 'Give Up the Funk' — the whole show walks to that groove. How does that funk sound in your space tonight?",
+      "options": [
+        {
+          "id": "funkloud",
+          "text": "Funk up loud — strutting through my own evening."
+        },
+        {
+          "id": "dancebreak",
+          "text": "A dance break with my people — roof nearly off."
+        },
+        {
+          "id": "lowgroove",
+          "text": "Low and smooth — the groove under everything."
+        },
+        {
+          "id": "quiettonight",
+          "text": "Quiet tonight — even the funk can rest."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261220_q6_v1",
+      "theme": "gta6_lummox_vehicle_hunt",
+      "state_target": "desired_state",
+      "prompt": "Players have mapped 30 standout vehicles hiding around GTA 6's Lummox County — some don't even spawn every visit. An hour from now, how do you want to feel?",
+      "options": [
+        {
+          "id": "routemapped",
+          "text": "Route mapped — hunting them down one by one."
+        },
+        {
+          "id": "wanderroads",
+          "text": "Wandering county roads — whatever I find, I find."
+        },
+        {
+          "id": "slowcruise",
+          "text": "Slow cruise at sunset — no checklist, just driving."
+        },
+        {
+          "id": "parkedit",
+          "text": "Parked for the night — 30 cars can wait."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
