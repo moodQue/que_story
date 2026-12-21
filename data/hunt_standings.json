@@ -1,19 +1,19 @@
 {
- "week": 51,
+ "week": 52,
  "year": 2026,
  "realms": [
   {
    "realm": "The Storm Lands",
-   "week": 1,
+   "week": 0,
    "all_time": 10
   },
   {
-   "realm": "The Still Places",
-   "week": 1,
+   "realm": "The Hollow Grounds",
+   "week": 0,
    "all_time": 9
   },
   {
-   "realm": "The Hollow Grounds",
+   "realm": "The Still Places",
    "week": 0,
    "all_time": 9
   },
