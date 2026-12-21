@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-21",
+  "territory": "the_current",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Make Yourself Useful",
+    "artist": "Auxjack",
+    "epidemic_track_id": "145915",
+    "duration_seconds": 162.0,
+    "bpm": 87.0,
+    "scene": "City_Walk",
+    "tier": "Tier 1",
+    "plays_in_scene": 152,
+    "search_url": "https://www.epidemicsound.com/search/?term=Make%20Yourself%20Useful%20Auxjack",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK66STGKSSDX3E9W4NK7GC6N.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2026-12-21_reel.mp4",
+        "caption_file": "2026-12-21_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_01_field_report_morning.png",
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#compass #directionmattersbeforespeed #direction #purpose #decision #moodquenavigation #emotionalintelligence #mindsetreframe #compassstory #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "06:00",
+          "image": "slide_01_field_report_morning.png",
+          "caption": "Before you pick up speed today, get the direction right — the current is moving fast and it will carry whatever you point at it."
+        },
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "You are mid-current now; don't mistake the pull for the destination — feel which way you're actually heading."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "The current ran hard today; before you rest, notice what it moved in you, not just what it moved around you."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2026-12-21_reel.mp4",
+      "caption_file": "2026-12-21_tiktok_caption.txt"
+    },
+    "pinterest": {
+      "boards": [
+        "Waxing Gibbous — Refine",
+        "Lit Realms — Connection & Energy"
+      ],
+      "keywords": [
+        "refining your routine",
+        "almost there motivation",
+        "attention to detail",
+        "adjusting the plan",
+        "social energy",
+        "feeling connected",
+        "high energy days",
+        "community",
+        "extrovert energy"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: The Forge, the Flood, and the Return",
+          "description": "Monday and Tuesday last week opened like Hephaestus at the anvil — The Focus ran long and clean, 77% and 82% of the field locked in, barely a shift either day. That's not accident; that's the particular quiet of a craftsman who has found the rhythm of the hammer. Something was being made. Wednesday cracked the stillness — six mood changes in a single day, Focus slipping to 60% — the forge getting too hot, the material starting to resist. Then Thursday and Friday belonged to The Pressure…",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-14_the_current_pisces_404"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: The Forge, the Flood, and the Return",
+          "description": "Saturday arrived like a rogue current — The Radiance surfaced and briefly led, but only at 46%, the field's most fractured day, four shifts and no clear anchor. That's the moment in the myth where Hephaestus drops the piece into the cooling water and waits, not knowing yet whether the metal will hold or shatter. Sunday answered: Focus returned, quieter than it started the week, 58% and seven mood changes churning underneath — but it returned. Rising into this new week. The thing was finished.…",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-14_the_current_pisces_404"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: The Forge, the Flood, and the Return",
+          "description": "Which part of that arc did you actually ride last week — were you LIT, STORM, HOLLOW, or STILL? Drop your word below, and if this read landed somewhere true for you, pass it on — your one word might be the steadying thing someone else needed to hear today.\n\nFor days about high energy days, community, extrovert energy, refining your routine.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-14_the_current_pisces_404"
+        },
+        {
+          "image": "slide_03_ques_read.png",
+          "title": "The Forge, the Flood, and the Return",
+          "description": "Monday and Tuesday last week opened like Hephaestus at the anvil — The Focus ran long and clean, 77% and 82% of the field locked in, barely a shift either day. That's not accident; that's the particular quiet of a craftsman who has found the rhythm of the hammer. Something was being made. Wednesday cracked the stillness — six mood changes in a single day, Focus slipping to 60% — the forge getting too hot, the material starting to resist. Then Thursday and Friday belonged to The Pressure…",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-14_the_current_pisces_404"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "The Forge, the Flood, and the Return",
+          "description": "Saturday arrived like a rogue current — The Radiance surfaced and briefly led, but only at 46%, the field's most fractured day, four shifts and no clear anchor. That's the moment in the myth where Hephaestus drops the piece into the cooling water and waits, not knowing yet whether the metal will hold or shatter. Sunday answered: Focus returned, quieter than it started the week, 58% and seven mood changes churning underneath — but it returned. Rising into this new week. The thing was finished.…",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-14_the_current_pisces_404"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "The Forge, the Flood, and the Return",
+          "description": "Which part of that arc did you actually ride last week — were you LIT, STORM, HOLLOW, or STILL? Drop your word below, and if this read landed somewhere true for you, pass it on — your one word might be the steadying thing someone else needed to hear today.\n\nFor days about high energy days, community, extrovert energy, refining your routine.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-14_the_current_pisces_404"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2026-12-21_instagram_caption.txt",
+    "2026-12-21_lemon8.txt",
+    "2026-12-21_metadata.json",
+    "2026-12-21_pinterest_caption.txt",
+    "2026-12-21_pinterest_pin_01.txt",
+    "2026-12-21_pinterest_pin_02.txt",
+    "2026-12-21_pinterest_pin_03.txt",
+    "2026-12-21_pinterest_pin_06.txt",
+    "2026-12-21_pinterest_pin_07.txt",
+    "2026-12-21_pinterest_pin_08.txt",
+    "2026-12-21_pinterest_pins.json",
+    "2026-12-21_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_01_field_report_morning.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2026-12-21_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}
