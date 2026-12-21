@@ -1,101 +1,101 @@
 {
-  "scan_set_id": "2026-12-20-daily-v1",
+  "scan_set_id": "2026-12-21-daily-v1",
   "date": "2026-12-21",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
-      "id": "muse_20261220_q1_v1",
-      "theme": "vampire_party_free_last_call",
+      "id": "muse_20261221_q1_v1",
+      "theme": "doomsday_opening_weekend_teamups",
       "state_target": "current_state",
-      "prompt": "Poncle surprise-dropped Vampire Party — a Mario Party-style rock-throwing arena — and it's free to claim only through tonight. Which last-call player sounds most like you tonight?",
+      "prompt": "Avengers: Doomsday opened this weekend, and fans are already ranking its best hero team-ups — spoilers everywhere. Which opening-weekend viewer sounds most like you tonight?",
       "options": [
         {
-          "id": "rallycrew",
-          "text": "Rallying my crew — four players, rocks flying, tonight."
+          "id": "crewassembled",
+          "text": "Crew assembled — we're debating every duo tonight."
         },
         {
-          "id": "claimfast",
-          "text": "Claiming it fast — free is free, chaos can wait."
+          "id": "spoilerdodge",
+          "text": "Spoiler-dodging hard — mute words on, eyes down."
         },
         {
-          "id": "solocpu",
-          "text": "Solo against the CPU — cozy chaos, my own pace."
+          "id": "theoryracing",
+          "text": "Theories racing — my brain won't stop pairing heroes."
         },
         {
-          "id": "toomuch",
-          "text": "Too much chaos tonight — I'll watch from the couch."
+          "id": "waititout",
+          "text": "Waiting it out — crowds and spoilers can both wait."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261220_q2_v1",
-      "theme": "first_light_sequel_long_wait",
+      "id": "muse_20261221_q2_v1",
+      "theme": "halo_first_film_second_chance",
       "state_target": "current_state",
-      "prompt": "A 007 First Light sequel is officially greenlit, seven months after launch — but with no title or date, Bond's next mission is a long wait. Where does that wait leave you tonight?",
+      "prompt": "Halo is finally getting its first-ever feature film — but with no cast or date yet, it's a long road to the big screen. Where does that wait leave you tonight?",
       "options": [
         {
-          "id": "readyformore",
-          "text": "Ready for more — give me the next mission already."
+          "id": "readychief",
+          "text": "Ready, Chief — give me the big-screen mission already."
         },
         {
-          "id": "masterfirst",
-          "text": "Mastering the first game — every gadget, every route."
+          "id": "replaycampaign",
+          "text": "Replaying the campaign — cozy, familiar, my own pace."
         },
         {
-          "id": "speculating",
-          "text": "Already speculating — my brain's writing the sequel."
+          "id": "castingbrain",
+          "text": "Casting it in my head — every actor is a maybe."
         },
         {
-          "id": "sequelfatigue",
-          "text": "Sequel fatigue — let this one breathe a little."
+          "id": "oncebitten",
+          "text": "Once bitten — I'll believe it when cameras roll."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261220_q3_v1",
-      "theme": "dune_part_three_break_window",
+      "id": "muse_20261221_q3_v1",
+      "theme": "niall_cancelled_date_email",
       "state_target": "response_tendency",
-      "prompt": "Dune: Part Three runs two and a half hours, and fans are mapping the safest bathroom-break windows. When the epic won't pause for you tonight, how do you answer?",
+      "prompt": "Niall Horan just cancelled five spring dates on his Dinner Party tour, and fans found out by email. When a night you were counting on falls through, how do you answer tonight?",
       "options": [
         {
-          "id": "planwindow",
-          "text": "Planning my window — out and back, miss nothing."
+          "id": "rebookcity",
+          "text": "Rebooking another city — the plan bends, not breaks."
         },
         {
-          "id": "holdtight",
-          "text": "Holding tight — I refuse to miss a single scene."
+          "id": "dinnerathome",
+          "text": "Dinner party at home — album on, my people around."
         },
         {
-          "id": "gobefore",
-          "text": "Going before the trailers — aisle seat, zero stress."
+          "id": "stillannoyed",
+          "text": "Still annoyed — that email stung more than expected."
         },
         {
-          "id": "waitathome",
-          "text": "Waiting for home — my couch has a pause button."
+          "id": "letitgo",
+          "text": "Letting it go slowly — some nights just aren't ours."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261220_q4_v1",
-      "theme": "vampire_party_couch_table",
+      "id": "muse_20261221_q4_v1",
+      "theme": "whitecaps_first_title_toast",
       "state_target": "desired_state",
-      "prompt": "Vampire Party is a couch game — four players throwing rocks at each other between snack runs. What's on your table between rounds tonight?",
+      "prompt": "The Vancouver Whitecaps just won their first-ever MLS Cup, 1-0, and the city is still celebrating. What's in your hand for a first-title toast tonight?",
       "options": [
         {
-          "id": "garlicbread",
-          "text": "Garlic bread, obviously — keep the vampires honest."
+          "id": "bubblytoast",
+          "text": "Virgin or hard — a bubbly toast to the champions."
         },
         {
-          "id": "popcornbowl",
-          "text": "A big popcorn bowl passed hand to hand."
+          "id": "sharedplatter",
+          "text": "A shared platter passed around the whole table."
         },
         {
           "id": "warmcider",
-          "text": "Warm cider in hand — cozy between the chaos."
+          "text": "Warm cider in hand — cozy after the final whistle."
         },
         {
           "id": "justwater",
@@ -105,51 +105,51 @@
       "allow_skip": true
     },
     {
-      "id": "muse_20261220_q5_v1",
-      "theme": "frisco_king_funk_strut",
+      "id": "muse_20261221_q5_v1",
+      "theme": "scifi_year_end_list_binge",
       "state_target": "desired_state",
-      "prompt": "Samuel L. Jackson struts into Frisco King to Parliament's 'Give Up the Funk' — the whole show walks to that groove. How does that funk sound in your space tonight?",
+      "prompt": "The year-end list of 2026's greatest sci-fi shows just dropped, and everyone's queue just got longer. How does that list sound in your space tonight?",
       "options": [
         {
-          "id": "funkloud",
-          "text": "Funk up loud — strutting through my own evening."
+          "id": "neonloud",
+          "text": "Neon and loud — diving into the top pick tonight."
         },
         {
-          "id": "dancebreak",
-          "text": "A dance break with my people — roof nearly off."
+          "id": "groupdebate",
+          "text": "Group-chat debate — defending my favorite to the end."
         },
         {
-          "id": "lowgroove",
-          "text": "Low and smooth — the groove under everything."
+          "id": "lowrewatch",
+          "text": "Low and cozy — rewatching a beloved episode instead."
         },
         {
-          "id": "quiettonight",
-          "text": "Quiet tonight — even the funk can rest."
+          "id": "queuewins",
+          "text": "Queue wins again — too many shows, lights out early."
         }
       ],
       "allow_skip": true
     },
     {
-      "id": "muse_20261220_q6_v1",
-      "theme": "gta6_lummox_vehicle_hunt",
+      "id": "muse_20261221_q6_v1",
+      "theme": "warcraft_series_azeroth_hour",
       "state_target": "desired_state",
-      "prompt": "Players have mapped 30 standout vehicles hiding around GTA 6's Lummox County — some don't even spawn every visit. An hour from now, how do you want to feel?",
+      "prompt": "Warcraft is coming to TV from the team behind Fallout — Azeroth in the living room, someday. An hour from now, how do you want to feel tonight?",
       "options": [
         {
-          "id": "routemapped",
-          "text": "Route mapped — hunting them down one by one."
+          "id": "questready",
+          "text": "Quest-ready — mapping my route through Azeroth already."
         },
         {
-          "id": "wanderroads",
-          "text": "Wandering county roads — whatever I find, I find."
+          "id": "guildgathered",
+          "text": "Guild gathered — the adventure is better with my people."
         },
         {
-          "id": "slowcruise",
-          "text": "Slow cruise at sunset — no checklist, just driving."
+          "id": "tavernslow",
+          "text": "Tavern-slow — one cozy corner, no quests tonight."
         },
         {
-          "id": "parkedit",
-          "text": "Parked for the night — 30 cars can wait."
+          "id": "loggedoff",
+          "text": "Logged off for the night — Azeroth can wait for me."
         }
       ],
       "allow_skip": true
