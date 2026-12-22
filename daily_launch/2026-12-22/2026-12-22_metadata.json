@@ -1,12 +1,12 @@
 {
-  "package_id": "2026-12-07_daily",
+  "package_id": "2026-12-22_daily",
   "territory": "the_pressure",
   "platforms": {
     "youtube": {
       "video": "ok",
-      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-07\\render\\video\\platforms\\2026-12-07_yt_short.mp4",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-22\\render\\video\\platforms\\2026-12-22_yt_short.mp4",
       "reason": null,
-      "title": "Territory Talk: The Pressure | Bottleneck",
+      "title": "Territory Talk: The Pressure | Stress Window",
       "hashtags": [
         "#MoodQue",
         "#pressureMood",
@@ -37,9 +37,9 @@
     },
     "tiktok": {
       "video": "ok",
-      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-07\\render\\video\\platforms\\2026-12-07_tiktok.mp4",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-22\\render\\video\\platforms\\2026-12-22_tiktok.mp4",
       "reason": null,
-      "title": "Territory Talk: The Pressure | Bottleneck",
+      "title": "Territory Talk: The Pressure | Stress Window",
       "hashtags": [
         "#MoodQue",
         "#pressureMood",
@@ -70,9 +70,9 @@
     },
     "instagram": {
       "video": "ok",
-      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-07\\render\\video\\platforms\\2026-12-07_reel.mp4",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-22\\render\\video\\platforms\\2026-12-22_reel.mp4",
       "reason": null,
-      "title": "Territory Talk: The Pressure | Bottleneck",
+      "title": "Territory Talk: The Pressure | Stress Window",
       "hashtags": [
         "#MoodQue",
         "#pressureMood",
@@ -103,9 +103,9 @@
     },
     "pinterest": {
       "video": "ok",
-      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-07\\render\\video\\platforms\\2026-12-07_pinterest.mp4",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-22\\render\\video\\platforms\\2026-12-22_pinterest.mp4",
       "reason": null,
-      "title": "Territory Talk: The Pressure | Bottleneck",
+      "title": "Territory Talk: The Pressure | Stress Window",
       "hashtags": [
         "#MoodQue",
         "#pressureMood",
