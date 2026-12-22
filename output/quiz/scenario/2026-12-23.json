@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-22-daily-v1",
+  "date": "2026-12-23",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261222_q1_v1",
+      "theme": "snl_rap_duo_reunion_clips",
+      "state_target": "current_state",
+      "prompt": "Timothée Chalamet hosted SNL's Christmas show and Pete Davidson showed up unannounced — their old SoundCloud-rapper duo is back, all grown up, and the clips are everywhere tonight. Which viewer sounds most like you?",
+      "options": [
+        {
+          "id": "quotinglines",
+          "text": "Quoting every line — the duo's back and so am I."
+        },
+        {
+          "id": "cozynostalgia",
+          "text": "Cozy nostalgia — an old favorite, right on time."
+        },
+        {
+          "id": "clipracing",
+          "text": "Down the clip rabbit hole — one sketch becomes five."
+        },
+        {
+          "id": "bitsdone",
+          "text": "That bit's had its run — I'll sit this reunion out."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261222_q2_v1",
+      "theme": "elite_2010s_games_list",
+      "state_target": "current_state",
+      "prompt": "A new list names the 6 elite video games that defined the 2010s — a whole decade of gaming, six spots. Where does that list leave you tonight?",
+      "options": [
+        {
+          "id": "mygamecrowned",
+          "text": "My game made it — decade-defining, called it years ago."
+        },
+        {
+          "id": "replayfavorite",
+          "text": "Reinstalling an old favorite — no list needed."
+        },
+        {
+          "id": "snubbed",
+          "text": "Snubbed again — my pick never makes these lists."
+        },
+        {
+          "id": "backlogguilt",
+          "text": "Backlog guilt — half the list is still unplayed."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261222_q3_v1",
+      "theme": "epic_terms_email",
+      "state_target": "response_tendency",
+      "prompt": "Epic Games just emailed players new terms: from January 21, no training AI on its games — from the company that champions AI everywhere else. Accept to keep playing Fortnite and friends. What's your move tonight?",
+      "options": [
+        {
+          "id": "acceptunread",
+          "text": "Accept unread — I just want to play tonight."
+        },
+        {
+          "id": "readfineprint",
+          "text": "Reading the fine print first — then I decide."
+        },
+        {
+          "id": "eyerollplay",
+          "text": "Eye-roll at the irony — but I'm still logging in."
+        },
+        {
+          "id": "logoff",
+          "text": "Logging off for good — too many strings attached."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261222_q4_v1",
+      "theme": "cfp_quarterfinal_watch_table",
+      "state_target": "desired_state",
+      "prompt": "The College Football Playoff quarterfinals are set — four bowl games across December 30 to New Year's Day. You're planning the holiday watch table tonight. What's on it?",
+      "options": [
+        {
+          "id": "fullspread",
+          "text": "The full spread — bowl day deserves a feast."
+        },
+        {
+          "id": "potluck",
+          "text": "Potluck style — everyone brings their signature dish."
+        },
+        {
+          "id": "cozybowl",
+          "text": "One cozy bowl of something warm — that's plenty."
+        },
+        {
+          "id": "justwater",
+          "text": "Just water — I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261222_q5_v1",
+      "theme": "charli_snl_strings",
+      "state_target": "desired_state",
+      "prompt": "Charli XCX closed out SNL's last show of the year with a string section behind her — club pop gone widescreen and windswept. Which version of that sound do you want tonight?",
+      "options": [
+        {
+          "id": "fullpoprush",
+          "text": "Full pop rush — strings, synths, volume up."
+        },
+        {
+          "id": "stringsonly",
+          "text": "Strings only — the quiet, windswept version."
+        },
+        {
+          "id": "singalong",
+          "text": "Singalong energy — friends, chorus, no holding back."
+        },
+        {
+          "id": "turnitdown",
+          "text": "Turn it down — tonight needs quiet, not a finale."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261222_q6_v1",
+      "theme": "christmas_card_hour",
+      "state_target": "desired_state",
+      "prompt": "The royal family Christmas card just dropped, and holiday cards are landing everywhere — three days to Christmas. How do you want the next hour with the card pile to feel tonight?",
+      "options": [
+        {
+          "id": "writingcards",
+          "text": "Writing my own — a few heartfelt lines each."
+        },
+        {
+          "id": "savoring",
+          "text": "Savoring the ones that arrived — slow and grateful."
+        },
+        {
+          "id": "lastminute",
+          "text": "Last-minute scramble — stamps, addresses, go go go."
+        },
+        {
+          "id": "skipcards",
+          "text": "Skipping cards this year — quiet feels better."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
