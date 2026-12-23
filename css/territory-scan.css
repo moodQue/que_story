@@ -452,3 +452,19 @@ h2 {
   color: var(--muted);
   font-size: 15px;
 }
+
+/* Tagline pair (2026-12-23; words in assets/taglines.js).
+   Invitation sits above the first question; the send-off closes a saved scan. */
+.tagline {
+  margin: 0 0 14px;
+  color: var(--gold);
+  font-size: 16px;
+  letter-spacing: 0.02em;
+}
+
+.tagline-sendoff {
+  margin: 22px 0 0;
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.5;
+}

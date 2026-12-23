@@ -18,6 +18,9 @@
       </header>
 
       <div class="hero-block">
+        <!-- Tagline pair (2026-12-23): invitation at entry, send-off after a saved scan.
+             Wording lives once in assets/taglines.js. -->
+        <p class="tagline" data-tagline="invitation"></p>
         <p class="kicker">Today's Question</p>
         <h1 id="scan-title">Territory Scan</h1>
         <p id="scan-prompt" class="prompt">Loading today's field scan...</p>
@@ -58,6 +61,8 @@
                  placeholder="@yourhandle" maxlength="40" />
           <button id="save-scan" type="button">Log my scan</button>
           <p id="save-state" class="muted" aria-live="polite"></p>
+          <!-- Shown by territory-scan.js only once the scan is logged. -->
+          <p id="save-sendoff" class="tagline tagline-sendoff" data-tagline="sendoff" hidden></p>
         </div>
       </section>
 
@@ -69,6 +74,7 @@
         <div id="sc-shared" class="sc-shared" hidden></div>
 
         <div id="sc-intro" class="hero-block">
+          <p class="tagline" data-tagline="invitation"></p>
           <p class="kicker">Today's Field Scan</p>
           <h1 id="sc-title">Where are you in the field?</h1>
           <p class="prompt">Six quick everyday scenes. About a minute. Pick what's true right now. There are no wrong answers.</p>
@@ -119,6 +125,8 @@
           </div>
           <p id="sc-share-state" class="muted" aria-live="polite"></p>
           <p class="muted">Evening Rebalance: Mon · Wed · Fri, 8–10 PM ET on the moodQue live stream. Votes lock at 7 PM ET.</p>
+          <!-- sc-result only appears after /submit succeeds (or for today's saved reading). -->
+          <p class="tagline tagline-sendoff" data-tagline="sendoff"></p>
         </div>
       </section>
 
@@ -129,6 +137,7 @@
     </section>
   </main>
 
+  <script src="assets/taglines.js"></script>
   <script src="assets/territory-scan.js"></script>
   <script src="assets/daily-scan.js" data-scan-api="https://web-production-ed9ad.up.railway.app/api/v1/scan"></script>
 </body>

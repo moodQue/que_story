@@ -53,6 +53,14 @@
       white-space: pre-line;
     }
 
+    /* moodQue tagline under the name (2026-12-23; words in assets/taglines.js). */
+    .origin-tagline {
+      margin: -6px 0 18px;
+      color: var(--gold);
+      font-size: clamp(16px, 2.6vw, 20px);
+      letter-spacing: .02em;
+    }
+
     .origin-signal {
       margin-top: 28px;
       color: var(--gold);
@@ -118,6 +126,7 @@
         <article class="origin-card">
           <div class="eyebrow">The Wandering Mood Djinn</div>
           <h1>Que</h1>
+          <p class="origin-tagline" data-tagline="invitation"></p>
           <p class="origin-body">Before playlists, before algorithms, before the endless scroll, there was rhythm.
 
 Not music. Not yet. Something older.
@@ -136,5 +145,6 @@ If the right song ever found you at the perfect moment, you may have already cro
       </div>
     </section>
   </main>
+  <script src="assets/taglines.js"></script>
 </body>
 </html>

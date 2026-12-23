@@ -189,11 +189,21 @@ async function saveScan() {
     localStorage.setItem(alreadyLoggedKey(scanDate), "1");
     saveState.textContent = "Scan logged. Come back tonight and tell us if the field matched.";
     handleInput.disabled = true;
+    showSendoff();
   } catch (error) {
     saveButton.disabled = false;
     saveState.textContent = "Your reading is shown above, but the scan could not be logged.";
     console.error(error);
   }
+}
+
+/** This function is for revealing the send-off tagline once a scan is actually logged.
+ *  The words come from assets/taglines.js (data-tagline="sendoff"); never on failure. */
+function showSendoff() {
+  const el = document.getElementById("save-sendoff");
+  if (!el) return;
+  if (!el.textContent && window.MOODQUE_TAGLINES) el.textContent = window.MOODQUE_TAGLINES.sendoff;
+  el.hidden = false;
 }
 
 /** Yesterday's scan recap + Que's daily beat (aggregate only, written by MIS core/daily_scan_recap.py). */
@@ -294,6 +304,7 @@ function renderQuiz(scan) {
   if (localStorage.getItem(alreadyLoggedKey(todayKey()))) {
     saveButton.disabled = true;
     saveState.textContent = "You've already logged today's scan. See you tomorrow.";
+    showSendoff();
   }
   saveButton.addEventListener("click", saveScan);
 }
