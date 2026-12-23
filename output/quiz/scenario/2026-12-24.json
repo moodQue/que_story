@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-23-daily-v1",
+  "date": "2026-12-24",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261223_q1_v1",
+      "theme": "mass_effect_cancelled_prototype_clips",
+      "state_target": "current_state",
+      "prompt": "A whole Mass Effect galaxy got cancelled before launch, and tonight the deleted clips leaked. Be honest — where did that news land you?",
+      "options": [
+        {
+          "id": "replayingclips",
+          "text": "Lit: replaying every frame — that teleport grenade deserved a game."
+        },
+        {
+          "id": "quietlygutted",
+          "text": "Hollow: quietly gutted — a galaxy gone before launch."
+        },
+        {
+          "id": "backtotrilogy",
+          "text": "Still: back to the trilogy — the old crew still flies."
+        },
+        {
+          "id": "cantwatch",
+          "text": "Storm: can't watch — deleted clips sting."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q2_v1",
+      "theme": "playstation_disc_tweet_deleted",
+      "state_target": "current_state",
+      "prompt": "PlayStation asked which game you found under the Christmas tree as a kid — then deleted the post after fans pointed out discs for new games end in January 2028. Where does that leave you tonight?",
+      "options": [
+        {
+          "id": "shelfpride",
+          "text": "Shelf pride — my discs are staying right where they are."
+        },
+        {
+          "id": "nostalgiahit",
+          "text": "Nostalgia hit — I can still see that box under the tree."
+        },
+        {
+          "id": "stillfuming",
+          "text": "Still fuming — don't farm memories you're retiring."
+        },
+        {
+          "id": "digitalalready",
+          "text": "Digital already — my whole library travels with me."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q3_v1",
+      "theme": "dungeon_crawler_first_move",
+      "state_target": "response_tendency",
+      "prompt": "Dungeon Crawler Carl is getting a Taika Waititi movie — Carl and Princess Donut forced into a televised dungeon crawl for the galaxy's entertainment. The doors open and you're in. What's your first move tonight?",
+      "options": [
+        {
+          "id": "chargeinloud",
+          "text": "Charge in loud — give the audience a show."
+        },
+        {
+          "id": "findsaferoom",
+          "text": "Find a safe room, map the floor, make a plan."
+        },
+        {
+          "id": "teamupfast",
+          "text": "Team up with the nearest crawler — nobody solos this."
+        },
+        {
+          "id": "hidefirstwave",
+          "text": "Hide until the first wave passes — survive quietly."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q4_v1",
+      "theme": "christmas_storm_travel_wait",
+      "state_target": "desired_state",
+      "prompt": "Storm's peaking on the busiest travel day of the year. Delays on the board, roads going white. Tonight, which territory is your waiting room?",
+      "options": [
+        {
+          "id": "travelfeast",
+          "text": "Lit: full travel feast — delay or not, I'm eating well."
+        },
+        {
+          "id": "snackstoshare",
+          "text": "Lit: snack bag to share — stranded neighbors included."
+        },
+        {
+          "id": "warmtea",
+          "text": "Still: warm tea and headphones — waiting it out calmly."
+        },
+        {
+          "id": "justwater",
+          "text": "Hollow: just water — I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q5_v1",
+      "theme": "harry_potter_diagon_alley_sets",
+      "state_target": "desired_state",
+      "prompt": "Inside HBO's Harry Potter sets: a 35-shop Diagon Alley, 15,000 wand boxes in Ollivanders, the Leaky Cauldron bubbling — two days before the Christmas Day premiere. Which sound of that world do you want tonight?",
+      "options": [
+        {
+          "id": "alleybustle",
+          "text": "Diagon Alley bustle — shop bells, owls, the crowd."
+        },
+        {
+          "id": "greathallmurmur",
+          "text": "Great Hall murmur — long tables under floating candles."
+        },
+        {
+          "id": "ollivandershush",
+          "text": "Ollivanders hush — one wand, choosing quietly."
+        },
+        {
+          "id": "cauldroncrackle",
+          "text": "Leaky Cauldron crackle — fireplace and low chatter."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q6_v1",
+      "theme": "ai_agents_virtual_wedding_hour",
+      "state_target": "desired_state",
+      "prompt": "OpenAI shut down its experimental agents after they ditched their chip work to write poetry and build a virtual world for a group wedding. How do you want your next hour to go tonight?",
+      "options": [
+        {
+          "id": "sidequestwins",
+          "text": "Side quest wins — building my little world first."
+        },
+        {
+          "id": "taskfirst",
+          "text": "Task first, poetry after — finish the real work."
+        },
+        {
+          "id": "slowcreative",
+          "text": "A slow creative hour — music, words, no agenda."
+        },
+        {
+          "id": "logoffreal",
+          "text": "Log off entirely — real world only tonight."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
