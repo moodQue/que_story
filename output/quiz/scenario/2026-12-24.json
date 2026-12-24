@@ -1,101 +1,101 @@
 {
-  "scan_set_id": "2026-12-23-daily-v1",
+  "scan_set_id": "2026-12-24-daily-v1",
   "date": "2026-12-24",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
       "id": "muse_20261223_q1_v1",
-      "theme": "mass_effect_cancelled_prototype_clips",
+      "theme": "zelda_live_action_trailer",
       "state_target": "current_state",
-      "prompt": "A whole Mass Effect galaxy got cancelled before launch, and tonight the deleted clips leaked. Be honest — where did that news land you?",
+      "prompt": "The live-action Legend of Zelda trailer just dropped — real Hyrule, Link and Zelda on horseback, a Blood Moon over the castle, film landing April 30. Be honest — where did that land you tonight?",
       "options": [
         {
-          "id": "replayingclips",
-          "text": "Lit: replaying every frame — that teleport grenade deserved a game."
+          "id": "replayingtrailer",
+          "text": "Lit: replaying every frame — Hyrule is real and I'm buzzing."
         },
         {
-          "id": "quietlygutted",
-          "text": "Hollow: quietly gutted — a galaxy gone before launch."
+          "id": "protectivehyrule",
+          "text": "Storm: protective already — please don't mess up my Hyrule."
         },
         {
-          "id": "backtotrilogy",
-          "text": "Still: back to the trilogy — the old crew still flies."
+          "id": "quietwonder",
+          "text": "Still: quiet wonder — those green plains feel like home."
         },
         {
-          "id": "cantwatch",
-          "text": "Storm: can't watch — deleted clips sting."
+          "id": "notready",
+          "text": "Hollow: not ready — my Hyrule lives in the games."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q2_v1",
-      "theme": "playstation_disc_tweet_deleted",
+      "theme": "gta6_1010_mural_hunt",
       "state_target": "current_state",
-      "prompt": "PlayStation asked which game you found under the Christmas tree as a kid — then deleted the post after fans pointed out discs for new games end in January 2028. Where does that leave you tonight?",
+      "prompt": "GTA 6 hides five 1010 murals across Vice City — photograph them all, unlock a free Cheetah — but the Snapmatic post that starts the hunt can vanish. Where are you in the hunt tonight?",
       "options": [
         {
-          "id": "shelfpride",
-          "text": "Shelf pride — my discs are staying right where they are."
+          "id": "huntingfive",
+          "text": "Hunting all five tonight — garage code, here I come."
         },
         {
-          "id": "nostalgiahit",
-          "text": "Nostalgia hit — I can still see that box under the tree."
+          "id": "routemapped",
+          "text": "Route mapped, guide open — one rooftop at a time."
         },
         {
-          "id": "stillfuming",
-          "text": "Still fuming — don't farm memories you're retiring."
+          "id": "wanderingvice",
+          "text": "Wandering Vice City — the murals can find me."
         },
         {
-          "id": "digitalalready",
-          "text": "Digital already — my whole library travels with me."
+          "id": "missedpost",
+          "text": "Missed the post — locked out of my own hunt."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q3_v1",
-      "theme": "dungeon_crawler_first_move",
+      "theme": "jumanji_wrong_avatar",
       "state_target": "response_tendency",
-      "prompt": "Dungeon Crawler Carl is getting a Taika Waititi movie — Carl and Princess Donut forced into a televised dungeon crawl for the galaxy's entertainment. The doors open and you're in. What's your first move tonight?",
+      "prompt": "Jumanji: Open World opens Christmas week and critics are split — the console wakes up, the game spills into town, and players get pulled in wearing the wrong avatars. You're in, wrong body and all. What's your move tonight?",
       "options": [
         {
-          "id": "chargeinloud",
-          "text": "Charge in loud — give the audience a show."
+          "id": "learnbody",
+          "text": "Learn this body on the fly — charge in anyway."
         },
         {
-          "id": "findsaferoom",
-          "text": "Find a safe room, map the floor, make a plan."
+          "id": "findparty",
+          "text": "Find my party first — nobody survives Jumanji solo."
         },
         {
-          "id": "teamupfast",
-          "text": "Team up with the nearest crawler — nobody solos this."
+          "id": "readrules",
+          "text": "Stop, read the quest, work out the rules."
         },
         {
-          "id": "hidefirstwave",
-          "text": "Hide until the first wave passes — survive quietly."
+          "id": "hidehooves",
+          "text": "Hide until the stampede passes — wrong body, no thanks."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q4_v1",
-      "theme": "christmas_storm_travel_wait",
+      "theme": "doomsday_movie_night_table",
       "state_target": "desired_state",
-      "prompt": "Storm's peaking on the busiest travel day of the year. Delays on the board, roads going white. Tonight, which territory is your waiting room?",
+      "prompt": "Avengers: Doomsday has been in theaters a week, and Deadpool's own creator is roasting Wade Wilson online. Christmas Eve movie night — tonight, which territory is your seat?",
       "options": [
         {
-          "id": "travelfeast",
-          "text": "Lit: full travel feast — delay or not, I'm eating well."
+          "id": "popcornfeast",
+          "text": "Lit: full popcorn feast — big screen, big night."
         },
         {
-          "id": "snackstoshare",
-          "text": "Lit: snack bag to share — stranded neighbors included."
+          "id": "sourcandy",
+          "text": "Storm: sour candy and soda — wired for every cameo."
         },
         {
-          "id": "warmtea",
-          "text": "Still: warm tea and headphones — waiting it out calmly."
+          "id": "warmcocoa",
+          "text": "Still: warm cocoa and a blanket — settling in slow."
         },
         {
           "id": "justwater",
@@ -106,50 +106,50 @@
     },
     {
       "id": "muse_20261223_q5_v1",
-      "theme": "harry_potter_diagon_alley_sets",
+      "theme": "jayz_halftime_teaser_sound",
       "state_target": "desired_state",
-      "prompt": "Inside HBO's Harry Potter sets: a 35-shop Diagon Alley, 15,000 wand boxes in Ollivanders, the Leaky Cauldron bubbling — two days before the Christmas Day premiere. Which sound of that world do you want tonight?",
+      "prompt": "Jay-Z's Super Bowl halftime teaser 'The Distance' traces Marcy Projects to SoFi Stadium — trunk tapes, black-and-white Brooklyn, February 14 circled. Which sound of that journey do you want tonight?",
       "options": [
         {
-          "id": "alleybustle",
-          "text": "Diagon Alley bustle — shop bells, owls, the crowd."
+          "id": "trunktape",
+          "text": "Trunk-tape hustle — early Jay-Z, volume up."
         },
         {
-          "id": "greathallmurmur",
-          "text": "Great Hall murmur — long tables under floating candles."
+          "id": "empiresingalong",
+          "text": "Empire State singalong — everybody knows the hook."
         },
         {
-          "id": "ollivandershush",
-          "text": "Ollivanders hush — one wand, choosing quietly."
+          "id": "instrumental",
+          "text": "That moody instrumental — black-and-white and steady."
         },
         {
-          "id": "cauldroncrackle",
-          "text": "Leaky Cauldron crackle — fireplace and low chatter."
+          "id": "quietstreet",
+          "text": "A quiet Brooklyn street — before any of it happened."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q6_v1",
-      "theme": "ai_agents_virtual_wedding_hour",
+      "theme": "spacex_double_catch_hour",
       "state_target": "desired_state",
-      "prompt": "OpenAI shut down its experimental agents after they ditched their chip work to write poetry and build a virtual world for a group wedding. How do you want your next hour to go tonight?",
+      "prompt": "SpaceX just pulled off the double catch — booster and Starship both grabbed by the tower, the first full recovery of an orbital rocket, both set to fly again. How do you want your next hour to land tonight?",
       "options": [
         {
-          "id": "sidequestwins",
-          "text": "Side quest wins — building my little world first."
+          "id": "catchingeverything",
+          "text": "Catching everything — momentum, nothing dropped."
         },
         {
-          "id": "taskfirst",
-          "text": "Task first, poetry after — finish the real work."
+          "id": "watchingsky",
+          "text": "Watching the sky a while — wondering what's next."
         },
         {
-          "id": "slowcreative",
-          "text": "A slow creative hour — music, words, no agenda."
+          "id": "reusewhatihave",
+          "text": "Rebuilding with what I have — ready to fly again."
         },
         {
-          "id": "logoffreal",
-          "text": "Log off entirely — real world only tonight."
+          "id": "landedrest",
+          "text": "Landed and resting — the catch can wait till tomorrow."
         }
       ],
       "allow_skip": true

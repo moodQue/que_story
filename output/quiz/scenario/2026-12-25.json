@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-24-daily-v1",
+  "date": "2026-12-25",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261223_q1_v1",
+      "theme": "zelda_live_action_trailer",
+      "state_target": "current_state",
+      "prompt": "The live-action Legend of Zelda trailer just dropped — real Hyrule, Link and Zelda on horseback, a Blood Moon over the castle, film landing April 30. Be honest — where did that land you tonight?",
+      "options": [
+        {
+          "id": "replayingtrailer",
+          "text": "Lit: replaying every frame — Hyrule is real and I'm buzzing."
+        },
+        {
+          "id": "protectivehyrule",
+          "text": "Storm: protective already — please don't mess up my Hyrule."
+        },
+        {
+          "id": "quietwonder",
+          "text": "Still: quiet wonder — those green plains feel like home."
+        },
+        {
+          "id": "notready",
+          "text": "Hollow: not ready — my Hyrule lives in the games."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q2_v1",
+      "theme": "gta6_1010_mural_hunt",
+      "state_target": "current_state",
+      "prompt": "GTA 6 hides five 1010 murals across Vice City — photograph them all, unlock a free Cheetah — but the Snapmatic post that starts the hunt can vanish. Where are you in the hunt tonight?",
+      "options": [
+        {
+          "id": "huntingfive",
+          "text": "Hunting all five tonight — garage code, here I come."
+        },
+        {
+          "id": "routemapped",
+          "text": "Route mapped, guide open — one rooftop at a time."
+        },
+        {
+          "id": "wanderingvice",
+          "text": "Wandering Vice City — the murals can find me."
+        },
+        {
+          "id": "missedpost",
+          "text": "Missed the post — locked out of my own hunt."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q3_v1",
+      "theme": "jumanji_wrong_avatar",
+      "state_target": "response_tendency",
+      "prompt": "Jumanji: Open World opens Christmas week and critics are split — the console wakes up, the game spills into town, and players get pulled in wearing the wrong avatars. You're in, wrong body and all. What's your move tonight?",
+      "options": [
+        {
+          "id": "learnbody",
+          "text": "Learn this body on the fly — charge in anyway."
+        },
+        {
+          "id": "findparty",
+          "text": "Find my party first — nobody survives Jumanji solo."
+        },
+        {
+          "id": "readrules",
+          "text": "Stop, read the quest, work out the rules."
+        },
+        {
+          "id": "hidehooves",
+          "text": "Hide until the stampede passes — wrong body, no thanks."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q4_v1",
+      "theme": "doomsday_movie_night_table",
+      "state_target": "desired_state",
+      "prompt": "Avengers: Doomsday has been in theaters a week, and Deadpool's own creator is roasting Wade Wilson online. Christmas Eve movie night — tonight, which territory is your seat?",
+      "options": [
+        {
+          "id": "popcornfeast",
+          "text": "Lit: full popcorn feast — big screen, big night."
+        },
+        {
+          "id": "sourcandy",
+          "text": "Storm: sour candy and soda — wired for every cameo."
+        },
+        {
+          "id": "warmcocoa",
+          "text": "Still: warm cocoa and a blanket — settling in slow."
+        },
+        {
+          "id": "justwater",
+          "text": "Hollow: just water — I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q5_v1",
+      "theme": "jayz_halftime_teaser_sound",
+      "state_target": "desired_state",
+      "prompt": "Jay-Z's Super Bowl halftime teaser 'The Distance' traces Marcy Projects to SoFi Stadium — trunk tapes, black-and-white Brooklyn, February 14 circled. Which sound of that journey do you want tonight?",
+      "options": [
+        {
+          "id": "trunktape",
+          "text": "Trunk-tape hustle — early Jay-Z, volume up."
+        },
+        {
+          "id": "empiresingalong",
+          "text": "Empire State singalong — everybody knows the hook."
+        },
+        {
+          "id": "instrumental",
+          "text": "That moody instrumental — black-and-white and steady."
+        },
+        {
+          "id": "quietstreet",
+          "text": "A quiet Brooklyn street — before any of it happened."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q6_v1",
+      "theme": "spacex_double_catch_hour",
+      "state_target": "desired_state",
+      "prompt": "SpaceX just pulled off the double catch — booster and Starship both grabbed by the tower, the first full recovery of an orbital rocket, both set to fly again. How do you want your next hour to land tonight?",
+      "options": [
+        {
+          "id": "catchingeverything",
+          "text": "Catching everything — momentum, nothing dropped."
+        },
+        {
+          "id": "watchingsky",
+          "text": "Watching the sky a while — wondering what's next."
+        },
+        {
+          "id": "reusewhatihave",
+          "text": "Rebuilding with what I have — ready to fly again."
+        },
+        {
+          "id": "landedrest",
+          "text": "Landed and resting — the catch can wait till tomorrow."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
