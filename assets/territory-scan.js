@@ -46,6 +46,8 @@ const networkAliases = {
   tt: "tiktok",    tiktok: "tiktok",
   dc: "discord",   discord: "discord",
   x: "x", tw: "x",
+  // Facebook added 2026-12-24 for the daily carrier post (MIS exporters/facebook.py, src=fb).
+  fb: "facebook",  facebook: "facebook",
 };
 
 const FIRST_TOUCH_KEY = "moodque_first_touch";
@@ -76,6 +78,7 @@ function resolveNetwork() {
   if (ref.includes("threads")) return "threads";
   if (ref.includes("tiktok")) return "tiktok";
   if (ref.includes("discord")) return "discord";
+  if (ref.includes("facebook") || ref.includes("fb.com")) return "facebook";
 
   return "direct";
 }
