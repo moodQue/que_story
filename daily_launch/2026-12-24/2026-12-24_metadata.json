@@ -1,0 +1,112 @@
+{
+  "package_id": "2026-12-24_daily",
+  "territory": "the_raw",
+  "platforms": {
+    "youtube": {
+      "video": "ok",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-24\\render\\video\\platforms\\2026-12-24_yt_short.mp4",
+      "reason": null,
+      "title": "Territory Talk: The Raw | Cathedral Building",
+      "hashtags": [
+        "#cathedralbuilding",
+        "#someworkisdesignedtooutlastitsbuilders",
+        "#history",
+        "#legacy",
+        "#patience",
+        "#moodquearchitecture",
+        "#emotionalintelligence",
+        "#mindsetreframe",
+        "#cathedralbuildingstory",
+        "#bloomscrolling",
+        "#shorts",
+        "#moodQue",
+        "#QueTheMoodDjinn",
+        "#ambient",
+        "#lofi"
+      ]
+    },
+    "tiktok": {
+      "video": "ok",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-24\\render\\video\\platforms\\2026-12-24_tiktok.mp4",
+      "reason": null,
+      "title": "Territory Talk: The Raw | Cathedral Building",
+      "hashtags": [
+        "#cathedralbuilding",
+        "#someworkisdesignedtooutlastitsbuilders",
+        "#history",
+        "#legacy",
+        "#patience",
+        "#moodquearchitecture",
+        "#emotionalintelligence",
+        "#mindsetreframe",
+        "#cathedralbuildingstory",
+        "#bloomscrolling",
+        "#moodQue",
+        "#QueTheMoodDjinn",
+        "#ambientvibes",
+        "#lofi",
+        "#cinematic"
+      ]
+    },
+    "instagram": {
+      "video": "ok",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-24\\render\\video\\platforms\\2026-12-24_reel.mp4",
+      "reason": null,
+      "title": "Territory Talk: The Raw | Cathedral Building",
+      "hashtags": [
+        "#cathedralbuilding",
+        "#someworkisdesignedtooutlastitsbuilders",
+        "#history",
+        "#legacy",
+        "#patience",
+        "#moodquearchitecture",
+        "#emotionalintelligence",
+        "#mindsetreframe",
+        "#cathedralbuildingstory",
+        "#bloomscrolling",
+        "#moodQue",
+        "#QueTheMoodDjinn",
+        "#reels",
+        "#ambientart",
+        "#lofivibes"
+      ]
+    },
+    "pinterest": {
+      "video": "ok",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-24\\render\\video\\platforms\\2026-12-24_pinterest.mp4",
+      "reason": null,
+      "title": "Territory Talk: The Raw | Cathedral Building",
+      "hashtags": [
+        "#cathedralbuilding",
+        "#someworkisdesignedtooutlastitsbuilders",
+        "#history",
+        "#legacy",
+        "#patience",
+        "#moodquearchitecture",
+        "#emotionalintelligence",
+        "#mindsetreframe",
+        "#cathedralbuildingstory",
+        "#bloomscrolling",
+        "#moodQue",
+        "#QueTheMoodDjinn",
+        "#moodboard",
+        "#ambient"
+      ]
+    }
+  },
+  "note": "Credentials are NOT stored here. Publishing is a separate opt-in step.",
+  "music": {
+    "title": "Octa Gone",
+    "artist": "By Lotus",
+    "epidemic_track_id": "64916",
+    "duration_seconds": 236.0,
+    "bpm": 87.0,
+    "scene": "Thunderstorm",
+    "tier": "Tier 1",
+    "plays_in_scene": 34,
+    "search_url": "https://www.epidemicsound.com/search/?term=Octa%20Gone%20By%20Lotus",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK3QAWE0QEFW1XMQEW0E9HZ3.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  }
+}

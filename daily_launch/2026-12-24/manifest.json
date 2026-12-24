@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-24",
+  "territory": "the_raw",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Octa Gone",
+    "artist": "By Lotus",
+    "epidemic_track_id": "64916",
+    "duration_seconds": 236.0,
+    "bpm": 87.0,
+    "scene": "Thunderstorm",
+    "tier": "Tier 1",
+    "plays_in_scene": 34,
+    "search_url": "https://www.epidemicsound.com/search/?term=Octa%20Gone%20By%20Lotus",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK3QAWE0QEFW1XMQEW0E9HZ3.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2026-12-24_reel.mp4",
+        "caption_file": "2026-12-24_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_01_field_report_morning.png",
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#cathedralbuilding #someworkisdesignedtooutlastitsbuilders #history #legacy #patience #moodquearchitecture #emotionalintelligence #mindsetreframe #cathedralbuildingstory #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "06:00",
+          "image": "slide_01_field_report_morning.png",
+          "caption": "Something in you is building for more than today — let that be the reason you start before you feel ready."
+        },
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "The work that matters most is rarely the work that shows the fastest — keep laying the stone anyway."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "You put weight into something today that won't pay back immediately. That's not a loss. That's a foundation."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2026-12-24_reel.mp4",
+      "caption_file": "2026-12-24_tiktok_caption.txt"
+    },
+    "facebook": {
+      "caption_file": "2026-12-24_facebook_caption.txt",
+      "image": "slide_01_field_report_morning.png"
+    },
+    "pinterest": {
+      "boards": [
+        "Full Moon Clarity",
+        "Storm Lands — Pressure & Intensity"
+      ],
+      "keywords": [
+        "full moon ritual",
+        "full moon energy",
+        "emotional release",
+        "clarity practice",
+        "what the full moon means",
+        "dealing with pressure",
+        "stress management",
+        "when everything feels urgent",
+        "high stakes days",
+        "channeling frustration"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: How to Keep Caring About Work You May Never See Finished",
+          "description": "When personal reward is removed from the equation, what's left is craft — and that's usually where the best work lives.\n\nFor days about full moon ritual, full moon energy, emotional release, clarity practice.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_raw_aries_102"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: How to Keep Caring About Work You May Never See Finished",
+          "description": "Cathedral thinking means your choices today are load-bearing for something you won't be around to see completed. That changes how you show up for the next step.\n\nFor days about clarity practice, what the full moon means, dealing with pressure, stress management.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_raw_aries_102"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: How to Keep Caring About Work You May Never See Finished",
+          "description": "Ask yourself: if you knew you'd never see the result, would you still care how well you did this part? Your honest answer tells you what's actually driving you.\n\nFor days about stress management, when everything feels urgent, high stakes days, channeling frustration.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_raw_aries_102"
+        },
+        {
+          "image": "slide_02_the_arc.png",
+          "title": "How to Keep Caring About Work You May Never See Finished",
+          "description": "The moments when effort costs something real are exactly when this kind of commitment either takes root or gets abandoned — not later, right now.\n\nFor days about channeling frustration, full moon ritual, full moon energy, emotional release.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_raw_aries_102"
+        },
+        {
+          "image": "slide_03_ques_read.png",
+          "title": "How to Keep Caring About Work You May Never See Finished",
+          "description": "Building for something larger than your own timeline isn't selflessness for its own sake — it tends to produce steadier focus and longer engagement than chasing immediate return.\n\nFor days about emotional release, clarity practice, what the full moon means, dealing with pressure.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_raw_aries_102"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "How to Keep Caring About Work You May Never See Finished",
+          "description": "When personal reward is removed from the equation, what's left is craft — and that's usually where the best work lives.\n\nFor days about dealing with pressure, stress management, when everything feels urgent, high stakes days.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_raw_aries_102"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "How to Keep Caring About Work You May Never See Finished",
+          "description": "Cathedral thinking means your choices today are load-bearing for something you won't be around to see completed. That changes how you show up for the next step.\n\nFor days about high stakes days, channeling frustration, full moon ritual, full moon energy.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_raw_aries_102"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2026-12-24_facebook_caption.txt",
+    "2026-12-24_instagram_caption.txt",
+    "2026-12-24_lemon8.txt",
+    "2026-12-24_metadata.json",
+    "2026-12-24_pinterest_caption.txt",
+    "2026-12-24_pinterest_pin_01.txt",
+    "2026-12-24_pinterest_pin_02.txt",
+    "2026-12-24_pinterest_pin_03.txt",
+    "2026-12-24_pinterest_pin_05.txt",
+    "2026-12-24_pinterest_pin_06.txt",
+    "2026-12-24_pinterest_pin_07.txt",
+    "2026-12-24_pinterest_pin_08.txt",
+    "2026-12-24_pinterest_pins.json",
+    "2026-12-24_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_01_field_report_morning.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2026-12-24_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}
