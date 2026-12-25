@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-25",
+  "territory": "the_gathering",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Shapeshifter",
+    "artist": "Martin Klem",
+    "epidemic_track_id": "486",
+    "duration_seconds": 99.0,
+    "bpm": 90.0,
+    "scene": "Nature",
+    "tier": "Tier 1",
+    "plays_in_scene": 104,
+    "search_url": "https://www.epidemicsound.com/search/?term=Shapeshifter%20Martin%20Klem",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJDD18RGEMFSHP69EGA8B320.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2026-12-25_reel.mp4",
+        "caption_file": "2026-12-25_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_01_field_report_morning.png",
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#MoodQue #gatheringMood #EmotionalIntelligence #MindsetShift #LateNightThoughts #gatheringtok #aesthetic #mindset #nightaesthetic #gatheringenergy #gatheringseason #gatheringwisdom #moodregulation #gatheringjourney #shadowwork #gatheringthoughts #emotionalregulation #moodboard #gatheringvibes #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "06:00",
+          "image": "slide_01_field_report_morning.png",
+          "caption": "Something is gathering today — not noise, but signal. Let it collect before you move."
+        },
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "The work is real and the ground under it is steadier than it feels right now. Keep your hands in it."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "You brought more into the room today than you left with. That's how a gathering works."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2026-12-25_reel.mp4",
+      "caption_file": "2026-12-25_tiktok_caption.txt"
+    },
+    "facebook": {
+      "caption_file": "2026-12-25_facebook_caption.txt",
+      "image": "slide_01_field_report_morning.png"
+    },
+    "pinterest": {
+      "boards": [
+        "Full Moon Clarity",
+        "Lit Realms — Connection & Energy"
+      ],
+      "keywords": [
+        "full moon ritual",
+        "full moon energy",
+        "emotional release",
+        "clarity practice",
+        "what the full moon means",
+        "social energy",
+        "feeling connected",
+        "high energy days",
+        "community",
+        "extrovert energy"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: Why the Slow Phase After Intense Focus Is Not Wasted Time",
+          "description": "Every cycle has a consolidation phase — the quiet stretch where what you built actually gets absorbed. Skipping it doesn't save time; it empties the tank before the next climb.\n\nFor days about full moon ritual, full moon energy, emotional release, clarity practice.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_gathering_aries_918"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: Why the Slow Phase After Intense Focus Is Not Wasted Time",
+          "description": "Low points in a cycle are running a background process: clearing what was spent, settling what was stirred, laying ground for what comes next. That work is real even when it's invisible.\n\nFor days about clarity practice, what the full moon means, social energy, feeling connected.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_gathering_aries_918"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: Why the Slow Phase After Intense Focus Is Not Wasted Time",
+          "description": "When you label a slower period as failure or stagnation, you miss the signal it's sending — that the system is doing maintenance, not stopping.\n\nFor days about feeling connected, high energy days, community, extrovert energy.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_gathering_aries_918"
+        },
+        {
+          "image": "slide_03_ques_read.png",
+          "title": "Why the Slow Phase After Intense Focus Is Not Wasted Time",
+          "description": "The depth you feel at a genuine peak is proportional to how fully you moved through the phases before it, including the fallow ones most people try to rush past.\n\nFor days about extrovert energy, full moon ritual, full moon energy, emotional release.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_gathering_aries_918"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "Why the Slow Phase After Intense Focus Is Not Wasted Time",
+          "description": "Next time you hit a slower stretch after a period of intense output, ask what actually got processed or settled during that pause — before you decide it was lost time.\n\nFor days about emotional release, clarity practice, what the full moon means, social energy.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_gathering_aries_918"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "Why the Slow Phase After Intense Focus Is Not Wasted Time",
+          "description": "Every cycle has a consolidation phase — the quiet stretch where what you built actually gets absorbed. Skipping it doesn't save time; it empties the tank before the next climb.\n\nFor days about social energy, feeling connected, high energy days, community.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_gathering_aries_918"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2026-12-25_facebook_caption.txt",
+    "2026-12-25_instagram_caption.txt",
+    "2026-12-25_lemon8.txt",
+    "2026-12-25_metadata.json",
+    "2026-12-25_pinterest_caption.txt",
+    "2026-12-25_pinterest_pin_01.txt",
+    "2026-12-25_pinterest_pin_02.txt",
+    "2026-12-25_pinterest_pin_03.txt",
+    "2026-12-25_pinterest_pin_06.txt",
+    "2026-12-25_pinterest_pin_07.txt",
+    "2026-12-25_pinterest_pin_08.txt",
+    "2026-12-25_pinterest_pins.json",
+    "2026-12-25_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_01_field_report_morning.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2026-12-25_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}
