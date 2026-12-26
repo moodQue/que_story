@@ -1,101 +1,101 @@
 {
-  "scan_set_id": "2026-12-25-daily-v1",
+  "scan_set_id": "2026-12-26-daily-v1",
   "date": "2026-12-26",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
       "id": "muse_20261223_q1_v1",
-      "theme": "silksong_steelslayer_reveal",
+      "theme": "harry_potter_movies_ranked",
       "state_target": "current_state",
-      "prompt": "Team Cherry closed the year by revealing Steelslayer, a second free Silksong expansion for 2027 — sleeping blades waking, assassin Sharpe's squad descending on Pharloom. Be honest — where did that reveal land you tonight?",
+      "prompt": "Every Harry Potter movie just got ranked again — and someone put your favorite way too low. Be honest — where did that list land you tonight?",
       "options": [
         {
-          "id": "bladesup",
-          "text": "Lit: blades up — new bosses, I'm already sharpening."
+          "id": "rewatchrun",
+          "text": "Lit: rewatch run — starting my top pick tonight, list be damned."
         },
         {
-          "id": "bossdread",
-          "text": "Storm: boss dread — those assassins will wall me."
+          "id": "rankrage",
+          "text": "Storm: rank rage — I'm still arguing with that order in my head."
         },
         {
-          "id": "quietreturn",
-          "text": "Still: quiet return — Pharloom's bells still feel like home."
+          "id": "cozyreturn",
+          "text": "Still: cozy return — one comfort film, blanket, no debate needed."
         },
         {
-          "id": "stillresting",
-          "text": "Hollow: not tonight — I'm still resting from the last climb."
+          "id": "marathonempty",
+          "text": "Hollow: marathon-empty — I love them, but I can't face eight films tonight."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q2_v1",
-      "theme": "top10_games_2026_list",
+      "theme": "video_game_vampires_ranked",
       "state_target": "current_state",
-      "prompt": "Giant Bomb's Top 10 Games of 2026 just landed, with 007 First Light at No. 1 — and a year of games you meant to finish staring back. Where are you with your 2026 list tonight?",
+      "prompt": "The best video game vampires of 2026 just got ranked — all that elegant menace in one list. Which vampire energy is actually yours tonight?",
       "options": [
         {
-          "id": "backlogsprint",
-          "text": "Backlog sprint — that list just became my queue."
+          "id": "hunting",
+          "text": "⚡ Out hunting — new boss, new build, I'm already loading in."
         },
         {
-          "id": "defendingnumberone",
-          "text": "My No. 1 made it — defending it in every thread."
+          "id": "thirsty",
+          "text": "🌩️ Thirsty and restless — one more run, even though I should sleep."
         },
         {
-          "id": "slowreplay",
-          "text": "Slow replay — one beloved world, no ranking needed."
+          "id": "patient",
+          "text": "🌿 Patient predator — slow, precise, waiting for the perfect opening."
         },
         {
-          "id": "listfatigue",
-          "text": "List fatigue — ten more games I never finished."
+          "id": "crypt",
+          "text": "🌑 Back to the crypt — lights low, world out, recharge in the dark."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q3_v1",
-      "theme": "christmas_eve_spacewalk_stuck_connector",
+      "theme": "home_alone_reunion_36_years",
       "state_target": "response_tendency",
-      "prompt": "Menon and Kutryk spent Christmas Eve outside the station swapping a failed cooling pump — six hours out, and one stuck connector wouldn't budge, so the repair waits for the next spacewalk. The urgent fix is half-done and tonight is yours. What's your move?",
+      "prompt": "The Home Alone stars just reunited for a McCallister family video, 36 years later — the whole loud house back together. Tonight the house fills up and your one quiet corner gets claimed. What do you do?",
       "options": [
         {
-          "id": "backoutthere",
-          "text": "Back out there — finish it before I can relax."
+          "id": "joinnoise",
+          "text": "⚡ Join the noise — if the whole family's here, I'm in the middle of it."
         },
         {
-          "id": "plannextattempt",
-          "text": "Plan the next attempt — tools ready, connector mapped."
+          "id": "settraps",
+          "text": "🌩️ Set gentle traps — reclaim my corner, nobody crosses without asking."
         },
         {
-          "id": "callthecrew",
-          "text": "Call the crew in — nobody wrestles a stuck bolt solo."
+          "id": "slipaway",
+          "text": "🌿 Slip away easy — a walk, some air, back when it settles."
         },
         {
-          "id": "insideresting",
-          "text": "Inside, resting — the station holds tonight without me."
+          "id": "hideout",
+          "text": "🌑 Full hideout — door closed, snacks stashed, see everyone tomorrow."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q4_v1",
-      "theme": "eggers_werwulf_christmas_opening",
+      "theme": "christmas_day_leftovers_aftermath",
       "state_target": "desired_state",
-      "prompt": "Robert Eggers' films just got ranked — The Witch on top — and his new werewolf film Werwulf opens Christmas Day. Tonight, which territory is your movie seat?",
+      "prompt": "Christmas Day is done — the games are played, the table's cleared, and the fridge is full of leftovers. Tonight, which territory is your leftover plate?",
       "options": [
         {
-          "id": "popcornfeast",
-          "text": "Lit: full popcorn feast — big screen, werewolf night."
+          "id": "fullplate",
+          "text": "Lit: full leftover plate — a little of everything, round two."
         },
         {
-          "id": "blackcoffee",
-          "text": "Storm: black coffee, no sugar — staying sharp for the moonrise."
+          "id": "strongcoffee",
+          "text": "Storm: strong coffee, no sugar — powering through the cleanup pile."
         },
         {
-          "id": "spicedtea",
-          "text": "Still: spiced tea, low lights — letting the dread settle slow."
+          "id": "pieandtea",
+          "text": "Still: pie and warm tea — slow slice, lights low, day winding down."
         },
         {
           "id": "justwater",
@@ -106,50 +106,50 @@
     },
     {
       "id": "muse_20261223_q5_v1",
-      "theme": "travis_scott_gta6_video_premiere",
+      "theme": "best_tv_shows_ranked_theme_songs",
       "state_target": "desired_state",
-      "prompt": "Travis Scott's GTA 6 video just premiered — Lucia's actor Manni L. Perez live-action on Miami streets, Vice City bleeding into the real city. Which sound of that premiere is in your head tonight?",
+      "prompt": "A new list ranks the 20 best TV shows of the 20th century — decades of theme songs in your head at once. Tonight, what's the sound of that list in your room?",
       "options": [
         {
-          "id": "bassmiami",
-          "text": "Bass through Miami streets — Lucia's back, volume up."
+          "id": "singalong",
+          "text": "⚡ Theme-song singalong — I know every word and I'm not shy about it."
         },
         {
-          "id": "neoncruise",
-          "text": "Neon-night cruise — windows down, city humming."
+          "id": "channelsurf",
+          "text": "🌩️ Channel-surfing mind — five classics calling, can't settle on one."
         },
         {
-          "id": "teaserhush",
-          "text": "That teaser hush — one line, then the beat drops."
+          "id": "oneclassic",
+          "text": "🌿 One classic episode, low volume — familiar voices, easy night."
         },
         {
-          "id": "quietreplay",
-          "text": "Quiet after the premiere — replaying it in my head."
+          "id": "mutedstatic",
+          "text": "🌑 Muted static — screen glow only, my ears need the quiet."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q6_v1",
-      "theme": "books_classics_in_10_years",
+      "theme": "santa_norad_tracker_aftermath",
       "state_target": "desired_state",
-      "prompt": "A new list names the 2026 books that could be classics in ten years — a wolf's revenge tale, first contact, desert poems. How do you want the next hour with a future classic to feel tonight?",
+      "prompt": "NORAD tracked Santa's whole Christmas Eve flight — and now the sleigh's done, the radar's quiet. How do you want the next hour to feel tonight?",
       "options": [
         {
-          "id": "firstchapter",
-          "text": "First chapter, full send — ten years starts now."
+          "id": "nextadventure",
+          "text": "⚡ Already plotting — next trip, next project, energy still up."
         },
         {
-          "id": "annotatingmargins",
-          "text": "Annotating margins — this one's getting underlined."
+          "id": "lightslow",
+          "text": "🌿 Lights low and steady — tree glow, calm hour, no rush anywhere."
         },
         {
-          "id": "slowpages",
-          "text": "Slow pages, low light — no rush to finish."
+          "id": "covers",
+          "text": "🌑 Covers over my head — the magic's delivered, I'm checking out."
         },
         {
-          "id": "bookclosed",
-          "text": "Book closed, lights low — dreaming on it instead."
+          "id": "wrappingscatter",
+          "text": "🌩️ Wrapping-paper scatter — my brain's still sorting the beautiful mess."
         }
       ],
       "allow_skip": true

@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-26-daily-v1",
+  "date": "2026-12-27",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261223_q1_v1",
+      "theme": "harry_potter_movies_ranked",
+      "state_target": "current_state",
+      "prompt": "Every Harry Potter movie just got ranked again — and someone put your favorite way too low. Be honest — where did that list land you tonight?",
+      "options": [
+        {
+          "id": "rewatchrun",
+          "text": "Lit: rewatch run — starting my top pick tonight, list be damned."
+        },
+        {
+          "id": "rankrage",
+          "text": "Storm: rank rage — I'm still arguing with that order in my head."
+        },
+        {
+          "id": "cozyreturn",
+          "text": "Still: cozy return — one comfort film, blanket, no debate needed."
+        },
+        {
+          "id": "marathonempty",
+          "text": "Hollow: marathon-empty — I love them, but I can't face eight films tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q2_v1",
+      "theme": "video_game_vampires_ranked",
+      "state_target": "current_state",
+      "prompt": "The best video game vampires of 2026 just got ranked — all that elegant menace in one list. Which vampire energy is actually yours tonight?",
+      "options": [
+        {
+          "id": "hunting",
+          "text": "⚡ Out hunting — new boss, new build, I'm already loading in."
+        },
+        {
+          "id": "thirsty",
+          "text": "🌩️ Thirsty and restless — one more run, even though I should sleep."
+        },
+        {
+          "id": "patient",
+          "text": "🌿 Patient predator — slow, precise, waiting for the perfect opening."
+        },
+        {
+          "id": "crypt",
+          "text": "🌑 Back to the crypt — lights low, world out, recharge in the dark."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q3_v1",
+      "theme": "home_alone_reunion_36_years",
+      "state_target": "response_tendency",
+      "prompt": "The Home Alone stars just reunited for a McCallister family video, 36 years later — the whole loud house back together. Tonight the house fills up and your one quiet corner gets claimed. What do you do?",
+      "options": [
+        {
+          "id": "joinnoise",
+          "text": "⚡ Join the noise — if the whole family's here, I'm in the middle of it."
+        },
+        {
+          "id": "settraps",
+          "text": "🌩️ Set gentle traps — reclaim my corner, nobody crosses without asking."
+        },
+        {
+          "id": "slipaway",
+          "text": "🌿 Slip away easy — a walk, some air, back when it settles."
+        },
+        {
+          "id": "hideout",
+          "text": "🌑 Full hideout — door closed, snacks stashed, see everyone tomorrow."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q4_v1",
+      "theme": "christmas_day_leftovers_aftermath",
+      "state_target": "desired_state",
+      "prompt": "Christmas Day is done — the games are played, the table's cleared, and the fridge is full of leftovers. Tonight, which territory is your leftover plate?",
+      "options": [
+        {
+          "id": "fullplate",
+          "text": "Lit: full leftover plate — a little of everything, round two."
+        },
+        {
+          "id": "strongcoffee",
+          "text": "Storm: strong coffee, no sugar — powering through the cleanup pile."
+        },
+        {
+          "id": "pieandtea",
+          "text": "Still: pie and warm tea — slow slice, lights low, day winding down."
+        },
+        {
+          "id": "justwater",
+          "text": "Hollow: just water — I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q5_v1",
+      "theme": "best_tv_shows_ranked_theme_songs",
+      "state_target": "desired_state",
+      "prompt": "A new list ranks the 20 best TV shows of the 20th century — decades of theme songs in your head at once. Tonight, what's the sound of that list in your room?",
+      "options": [
+        {
+          "id": "singalong",
+          "text": "⚡ Theme-song singalong — I know every word and I'm not shy about it."
+        },
+        {
+          "id": "channelsurf",
+          "text": "🌩️ Channel-surfing mind — five classics calling, can't settle on one."
+        },
+        {
+          "id": "oneclassic",
+          "text": "🌿 One classic episode, low volume — familiar voices, easy night."
+        },
+        {
+          "id": "mutedstatic",
+          "text": "🌑 Muted static — screen glow only, my ears need the quiet."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q6_v1",
+      "theme": "santa_norad_tracker_aftermath",
+      "state_target": "desired_state",
+      "prompt": "NORAD tracked Santa's whole Christmas Eve flight — and now the sleigh's done, the radar's quiet. How do you want the next hour to feel tonight?",
+      "options": [
+        {
+          "id": "nextadventure",
+          "text": "⚡ Already plotting — next trip, next project, energy still up."
+        },
+        {
+          "id": "lightslow",
+          "text": "🌿 Lights low and steady — tree glow, calm hour, no rush anywhere."
+        },
+        {
+          "id": "covers",
+          "text": "🌑 Covers over my head — the magic's delivered, I'm checking out."
+        },
+        {
+          "id": "wrappingscatter",
+          "text": "🌩️ Wrapping-paper scatter — my brain's still sorting the beautiful mess."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
