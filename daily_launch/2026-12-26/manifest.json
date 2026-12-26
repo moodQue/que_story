@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-26",
+  "territory": "the_current",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Make Yourself Useful",
+    "artist": "Auxjack",
+    "epidemic_track_id": "145915",
+    "duration_seconds": 162.0,
+    "bpm": 87.0,
+    "scene": "City_Walk",
+    "tier": "Tier 1",
+    "plays_in_scene": 156,
+    "search_url": "https://www.epidemicsound.com/search/?term=Make%20Yourself%20Useful%20Auxjack",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK66STGKSSDX3E9W4NK7GC6N.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2026-12-26_reel.mp4",
+        "caption_file": "2026-12-26_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_01_field_report_morning.png",
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#seasonalforest #everyphaseservesthelargercycle #ecology #cycles #balance #moodqueecology #emotionalintelligence #mindsetreframe #seasonalforeststory #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "06:00",
+          "image": "slide_01_field_report_morning.png",
+          "caption": "The current is running fast today — don't fight it, don't chase it. Step in and let the momentum carry the work."
+        },
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "You've felt the pull all day. That's not pressure — that's the frequency telling you something here is alive and worth the effort."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "The day moved through you like water through roots. What it carried in, it also carried forward. Let that be enough."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2026-12-26_reel.mp4",
+      "caption_file": "2026-12-26_tiktok_caption.txt"
+    },
+    "facebook": {
+      "caption_file": "2026-12-26_facebook_caption.txt",
+      "image": "slide_01_field_report_morning.png"
+    },
+    "pinterest": {
+      "boards": [
+        "Full Moon Clarity",
+        "Lit Realms — Connection & Energy"
+      ],
+      "keywords": [
+        "full moon ritual",
+        "full moon energy",
+        "emotional release",
+        "clarity practice",
+        "what the full moon means",
+        "social energy",
+        "feeling connected",
+        "high energy days",
+        "community",
+        "extrovert energy"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: Why the Uncomfortable Phases of a Cycle Are Actually Doing the Most Work",
+          "description": "Every cycle has a compression phase — the stretch where nothing seems to move is often where the next surge is being stored.\n\nFor days about full moon ritual, full moon energy, emotional release, clarity practice.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_current_aries_015"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: Why the Uncomfortable Phases of a Cycle Are Actually Doing the Most Work",
+          "description": "Naming which phase you're actually in (building, releasing, resting, or surging) changes what the moment is asking of you.\n\nFor days about clarity practice, what the full moon means, social energy, feeling connected.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_current_aries_015"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: Why the Uncomfortable Phases of a Cycle Are Actually Doing the Most Work",
+          "description": "A plateau isn't a failure of the process. In natural systems — forests, tides, collective energy — dormancy is load-bearing.\n\nFor days about feeling connected, high energy days, community, extrovert energy.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_current_aries_015"
+        },
+        {
+          "image": "slide_02_the_arc.png",
+          "title": "Why the Uncomfortable Phases of a Cycle Are Actually Doing the Most Work",
+          "description": "The pattern isn't linear growth interrupted by setbacks. It's compression and release, over and over, at every scale.\n\nFor days about extrovert energy, full moon ritual, full moon energy, emotional release.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_current_aries_015"
+        },
+        {
+          "image": "slide_03_ques_read.png",
+          "title": "Why the Uncomfortable Phases of a Cycle Are Actually Doing the Most Work",
+          "description": "If you feel like you're in a holding pattern, try one small physical reset — a walk, a full breath — and ask: what is this phase making room for?\n\nFor days about emotional release, clarity practice, what the full moon means, social energy.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_current_aries_015"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "Why the Uncomfortable Phases of a Cycle Are Actually Doing the Most Work",
+          "description": "Every cycle has a compression phase — the stretch where nothing seems to move is often where the next surge is being stored.\n\nFor days about social energy, feeling connected, high energy days, community.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_current_aries_015"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "Why the Uncomfortable Phases of a Cycle Are Actually Doing the Most Work",
+          "description": "Naming which phase you're actually in (building, releasing, resting, or surging) changes what the moment is asking of you.\n\nFor days about community, extrovert energy, full moon ritual, full moon energy.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_current_aries_015"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2026-12-26_facebook_caption.txt",
+    "2026-12-26_instagram_caption.txt",
+    "2026-12-26_lemon8.txt",
+    "2026-12-26_metadata.json",
+    "2026-12-26_pinterest_caption.txt",
+    "2026-12-26_pinterest_pin_01.txt",
+    "2026-12-26_pinterest_pin_02.txt",
+    "2026-12-26_pinterest_pin_03.txt",
+    "2026-12-26_pinterest_pin_05.txt",
+    "2026-12-26_pinterest_pin_06.txt",
+    "2026-12-26_pinterest_pin_07.txt",
+    "2026-12-26_pinterest_pin_08.txt",
+    "2026-12-26_pinterest_pins.json",
+    "2026-12-26_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_01_field_report_morning.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2026-12-26_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}
