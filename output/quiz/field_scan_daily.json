@@ -1,12 +1,12 @@
 {
   "quiz_id": "field_scan_daily",
-  "quiz_version": "2026.12.26",
+  "quiz_version": "2026.12.27",
   "quiz_type": "field_scan",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "territory": "The Current",
   "quadrant": "The Lit Realms",
-  "lunar_phase": "Full Moon",
-  "dominant_signal": "creation",
+  "lunar_phase": "Waning Gibbous",
+  "dominant_signal": "physical_activity",
   "question_count": 1,
   "variant": "C",
   "result_mode": "temporary_reading",
@@ -103,7 +103,7 @@
   },
   "yesterday": {
     "recap": "",
-    "beat": "The field read Hollow, so Que slowed down and left a lantern lit. 0 of 5 scans yesterday. At 5 we show the split. Tell Que how you're really starting."
+    "beat": "The field read Lit, so Que kept moving and left a little light behind. 0 of 5 scans yesterday. At 5 we show the split. Tell Que how you're really starting."
   },
   "disclaimer": "This is a daily scan, not your confirmed faction."
 }
