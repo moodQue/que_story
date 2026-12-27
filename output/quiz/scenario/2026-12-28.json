@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-27-daily-v1",
+  "date": "2026-12-28",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261223_q1_v1",
+      "theme": "harry_potter_series_premiere_wait",
+      "state_target": "current_state",
+      "prompt": "The new Harry Potter series premiered Christmas Day — two episodes, a whole new cast at Hogwarts, and episode 3 doesn't land until January 3. Be honest — where did that premiere land you tonight?",
+      "options": [
+        {
+          "id": "lettershere",
+          "text": "Lit: letter's here — new Hogwarts, I'm already counting to episode 3."
+        },
+        {
+          "id": "newfaces",
+          "text": "Storm: new faces, old feelings — I'm comparing every scene to the films."
+        },
+        {
+          "id": "commonroom",
+          "text": "Still: common-room cozy — one episode, blanket, letting it be new."
+        },
+        {
+          "id": "platformempty",
+          "text": "Hollow: platform empty — I want to care, but I'm too wrung out tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q2_v1",
+      "theme": "bond_games_goldeneye_vs_first_light",
+      "state_target": "current_state",
+      "prompt": "The best James Bond games just got ranked — GoldenEye 007 still No. 1, with 2026's 007 First Light right behind it at No. 2. Which Bond energy is actually yours tonight?",
+      "options": [
+        {
+          "id": "splitscreen",
+          "text": "⚡ Split-screen ready — GoldenEye rules, controllers out, rematch tonight."
+        },
+        {
+          "id": "rankingbuzz",
+          "text": "🌩️ Ranking buzz — First Light at No. 2 has my brain arguing both sides."
+        },
+        {
+          "id": "slowstealth",
+          "text": "🌿 Slow stealth — one clean mission, no alarms, no rush."
+        },
+        {
+          "id": "offgrid",
+          "text": "🌑 Off the grid — gadgets down, I'm disappearing for the night."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q3_v1",
+      "theme": "doomsday_death_not_permanent_theories",
+      "state_target": "response_tendency",
+      "prompt": "Avengers: Doomsday has been in theaters since December 18 — and Marvel keeps teasing that one death may not be permanent, while the directors call them 'pretty dead.' A theory thread is one click away tonight. What do you do?",
+      "options": [
+        {
+          "id": "clicktheory",
+          "text": "⚡ Click the theory — I need to know if they're really gone."
+        },
+        {
+          "id": "muteeverything",
+          "text": "🌩️ Mute everything — one spoiler and my whole night's ruined."
+        },
+        {
+          "id": "waititout",
+          "text": "🌿 Wait it out — I'll see it first, theories can keep."
+        },
+        {
+          "id": "logoff",
+          "text": "🌑 Log off entirely — the multiverse can wait until tomorrow."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q4_v1",
+      "theme": "prime_video_westerns_campfire",
+      "state_target": "desired_state",
+      "prompt": "Prime Video's western shelf is stacked tonight — Hell or High Water, Once Upon a Time in the West, Unforgiven. Tonight, which territory is your campfire plate?",
+      "options": [
+        {
+          "id": "campfireplate",
+          "text": "Lit: full campfire plate — beans, cornbread, second helping under the stars."
+        },
+        {
+          "id": "blackcoffee",
+          "text": "Storm: black coffee, no sugar — strong enough to ride out at dawn."
+        },
+        {
+          "id": "warmcider",
+          "text": "Still: warm cider by the fire — slow sip, frontier quiet."
+        },
+        {
+          "id": "justwater",
+          "text": "Hollow: just water from the canteen — I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q5_v1",
+      "theme": "prime_weekend_movies_sound",
+      "state_target": "desired_state",
+      "prompt": "The final weekend of 2026 has its Prime Video list — Elf, Oh. What. Fun., and Rocky. Tonight, what's the sound of that list in your room?",
+      "options": [
+        {
+          "id": "rockystairs",
+          "text": "⚡ Rocky stairs energy — training-montage brass, I'm up and moving."
+        },
+        {
+          "id": "channelflip",
+          "text": "🌩️ Channel-flip static — Elf cheer, family chaos, can't pick a lane."
+        },
+        {
+          "id": "holidaystrings",
+          "text": "🌿 Soft holiday strings — Oh. What. Fun. warmth, volume low."
+        },
+        {
+          "id": "creditsilence",
+          "text": "🌑 Credits in silence — screen glow only, ears done for tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q6_v1",
+      "theme": "secret_wars_year_long_wait",
+      "state_target": "desired_state",
+      "prompt": "Avengers: Secret Wars is dated December 17, 2027 — almost a full year after Doomsday, with filming starting in January. How do you want the next hour of that long wait to feel tonight?",
+      "options": [
+        {
+          "id": "countdownstarted",
+          "text": "⚡ Countdown started — theory board up, the year-long hunt begins tonight."
+        },
+        {
+          "id": "rumordrowning",
+          "text": "🌩️ Almost a year?? — my brain's already drowning in cast rumors."
+        },
+        {
+          "id": "onechapter",
+          "text": "🌿 One chapter at a time — I'll check back when filming starts."
+        },
+        {
+          "id": "wakeme",
+          "text": "🌑 Wake me next December — I'm sleeping through the wait."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
