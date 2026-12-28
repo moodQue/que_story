@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-28-daily-v1",
+  "date": "2026-12-29",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261223_q1_v1",
+      "theme": "noreaster_travel_home_storm_watch",
+      "state_target": "current_state",
+      "prompt": "A nor'easter could snarl the trip home after Christmas — millions heading back, forecast shifting by the hour. Be honest — where did that storm watch land you tonight?",
+      "options": [
+        {
+          "id": "beatingstorm",
+          "text": "Lit: already rerouted — bags packed, beating the snow home."
+        },
+        {
+          "id": "refreshingforecast",
+          "text": "Storm: refreshing the forecast — every update moves my plans."
+        },
+        {
+          "id": "stayingput",
+          "text": "Still: staying put cozy — storm outside, nowhere I need to be."
+        },
+        {
+          "id": "travelworn",
+          "text": "Hollow: travel-worn — I just want my own bed and quiet."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q2_v1",
+      "theme": "harry_potter_streaming_crowd",
+      "state_target": "current_state",
+      "prompt": "The Harry Potter series just had a very big 24 hours streaming in the UK — everyone's watching at once. Where are you in that crowd tonight?",
+      "options": [
+        {
+          "id": "bingeingcrowd",
+          "text": "⚡ Bingeing with the crowd — episodes down, already theorizing."
+        },
+        {
+          "id": "dodgingspoilers",
+          "text": "🌩️ Dodging spoilers — muting threads until I catch up."
+        },
+        {
+          "id": "pacingweekly",
+          "text": "🌿 Pacing it weekly — one visit to Hogwarts at a time."
+        },
+        {
+          "id": "watchingoutside",
+          "text": "🌑 Watching from outside — happy for everyone, too tired to start."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q3_v1",
+      "theme": "sopranos_finale_clue_theory",
+      "state_target": "response_tendency",
+      "prompt": "19 years later, a new read says The Sopranos finale still hides a clue about Meadow's fate most fans never noticed. The theory's right in front of you tonight — what do you do?",
+      "options": [
+        {
+          "id": "clickrewatch",
+          "text": "⚡ Click and rewatch — the ending finally cracked tonight."
+        },
+        {
+          "id": "arguingcut",
+          "text": "🌩️ Arguing the cut to black — 19 years and I'm still not over it."
+        },
+        {
+          "id": "leavemystery",
+          "text": "🌿 Leave the mystery — some endings stay open."
+        },
+        {
+          "id": "tooheavy",
+          "text": "🌑 Too heavy to revisit — that world stays closed tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q4_v1",
+      "theme": "best_podcasts_listening_mug",
+      "state_target": "desired_state",
+      "prompt": "The 10 Best New Podcasts of 2026 list just landed — a whole year of new voices waiting in your queue. Tonight, which territory is your listening mug?",
+      "options": [
+        {
+          "id": "snackplate",
+          "text": "Lit: full snack plate and a big coffee — marathon listening session."
+        },
+        {
+          "id": "extrashot",
+          "text": "Storm: iced coffee, extra shot — sampling every new show tonight."
+        },
+        {
+          "id": "warmtea",
+          "text": "Still: warm tea, low lights — one episode, slow unwind."
+        },
+        {
+          "id": "justwater",
+          "text": "Hollow: just water — I don't need anything else tonight."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q5_v1",
+      "theme": "doja_cat_girljunk_vault_drop",
+      "state_target": "desired_state",
+      "prompt": "Doja Cat just dropped the surprise 'Girljunk Mixtape' — leaks and unreleased tracks straight out of the vault. What's the sound of that vault opening in your room tonight?",
+      "options": [
+        {
+          "id": "vaultblown",
+          "text": "⚡ Vault doors blown — unreleased tracks loud, first-listen party."
+        },
+        {
+          "id": "huntingleaks",
+          "text": "🌩️ Hunting the leaks — comparing versions, brain won't settle."
+        },
+        {
+          "id": "slowfirstlisten",
+          "text": "🌿 Slow first listen — one unreleased track at a time."
+        },
+        {
+          "id": "savingit",
+          "text": "🌑 Silence after the drop — saving it for when I can really hear it."
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q6_v1",
+      "theme": "neuromancer_month_out_countdown",
+      "state_target": "desired_state",
+      "prompt": "Apple TV's Neuromancer debuts in about a month — a whole new sci-fi world on the horizon. How do you want the next hour of that countdown to feel tonight?",
+      "options": [
+        {
+          "id": "jackinginearly",
+          "text": "⚡ Jacking in early — building my sci-fi queue tonight."
+        },
+        {
+          "id": "signalstatic",
+          "text": "🌩️ Signal static — a month of waiting has my brain buzzing."
+        },
+        {
+          "id": "lowglowstandby",
+          "text": "🌿 Low-glow standby — saving my energy for premiere week."
+        },
+        {
+          "id": "offlinetonight",
+          "text": "🌑 Offline tonight — the future can wait until morning."
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}

@@ -1,155 +1,155 @@
 {
-  "scan_set_id": "2026-12-27-daily-v1",
+  "scan_set_id": "2026-12-28-daily-v1",
   "date": "2026-12-28",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
       "id": "muse_20261223_q1_v1",
-      "theme": "harry_potter_series_premiere_wait",
+      "theme": "noreaster_travel_home_storm_watch",
       "state_target": "current_state",
-      "prompt": "The new Harry Potter series premiered Christmas Day — two episodes, a whole new cast at Hogwarts, and episode 3 doesn't land until January 3. Be honest — where did that premiere land you tonight?",
+      "prompt": "A nor'easter could snarl the trip home after Christmas — millions heading back, forecast shifting by the hour. Be honest — where did that storm watch land you tonight?",
       "options": [
         {
-          "id": "lettershere",
-          "text": "Lit: letter's here — new Hogwarts, I'm already counting to episode 3."
+          "id": "beatingstorm",
+          "text": "Lit: already rerouted — bags packed, beating the snow home."
         },
         {
-          "id": "newfaces",
-          "text": "Storm: new faces, old feelings — I'm comparing every scene to the films."
+          "id": "refreshingforecast",
+          "text": "Storm: refreshing the forecast — every update moves my plans."
         },
         {
-          "id": "commonroom",
-          "text": "Still: common-room cozy — one episode, blanket, letting it be new."
+          "id": "stayingput",
+          "text": "Still: staying put cozy — storm outside, nowhere I need to be."
         },
         {
-          "id": "platformempty",
-          "text": "Hollow: platform empty — I want to care, but I'm too wrung out tonight."
+          "id": "travelworn",
+          "text": "Hollow: travel-worn — I just want my own bed and quiet."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q2_v1",
-      "theme": "bond_games_goldeneye_vs_first_light",
+      "theme": "harry_potter_streaming_crowd",
       "state_target": "current_state",
-      "prompt": "The best James Bond games just got ranked — GoldenEye 007 still No. 1, with 2026's 007 First Light right behind it at No. 2. Which Bond energy is actually yours tonight?",
+      "prompt": "The Harry Potter series just had a very big 24 hours streaming in the UK — everyone's watching at once. Where are you in that crowd tonight?",
       "options": [
         {
-          "id": "splitscreen",
-          "text": "⚡ Split-screen ready — GoldenEye rules, controllers out, rematch tonight."
+          "id": "bingeingcrowd",
+          "text": "⚡ Bingeing with the crowd — episodes down, already theorizing."
         },
         {
-          "id": "rankingbuzz",
-          "text": "🌩️ Ranking buzz — First Light at No. 2 has my brain arguing both sides."
+          "id": "dodgingspoilers",
+          "text": "🌩️ Dodging spoilers — muting threads until I catch up."
         },
         {
-          "id": "slowstealth",
-          "text": "🌿 Slow stealth — one clean mission, no alarms, no rush."
+          "id": "pacingweekly",
+          "text": "🌿 Pacing it weekly — one visit to Hogwarts at a time."
         },
         {
-          "id": "offgrid",
-          "text": "🌑 Off the grid — gadgets down, I'm disappearing for the night."
+          "id": "watchingoutside",
+          "text": "🌑 Watching from outside — happy for everyone, too tired to start."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q3_v1",
-      "theme": "doomsday_death_not_permanent_theories",
+      "theme": "sopranos_finale_clue_theory",
       "state_target": "response_tendency",
-      "prompt": "Avengers: Doomsday has been in theaters since December 18 — and Marvel keeps teasing that one death may not be permanent, while the directors call them 'pretty dead.' A theory thread is one click away tonight. What do you do?",
+      "prompt": "19 years later, a new read says The Sopranos finale still hides a clue about Meadow's fate most fans never noticed. The theory's right in front of you tonight — what do you do?",
       "options": [
         {
-          "id": "clicktheory",
-          "text": "⚡ Click the theory — I need to know if they're really gone."
+          "id": "clickrewatch",
+          "text": "⚡ Click and rewatch — the ending finally cracked tonight."
         },
         {
-          "id": "muteeverything",
-          "text": "🌩️ Mute everything — one spoiler and my whole night's ruined."
+          "id": "arguingcut",
+          "text": "🌩️ Arguing the cut to black — 19 years and I'm still not over it."
         },
         {
-          "id": "waititout",
-          "text": "🌿 Wait it out — I'll see it first, theories can keep."
+          "id": "leavemystery",
+          "text": "🌿 Leave the mystery — some endings stay open."
         },
         {
-          "id": "logoff",
-          "text": "🌑 Log off entirely — the multiverse can wait until tomorrow."
+          "id": "tooheavy",
+          "text": "🌑 Too heavy to revisit — that world stays closed tonight."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q4_v1",
-      "theme": "prime_video_westerns_campfire",
+      "theme": "best_podcasts_listening_mug",
       "state_target": "desired_state",
-      "prompt": "Prime Video's western shelf is stacked tonight — Hell or High Water, Once Upon a Time in the West, Unforgiven. Tonight, which territory is your campfire plate?",
+      "prompt": "The 10 Best New Podcasts of 2026 list just landed — a whole year of new voices waiting in your queue. Tonight, which territory is your listening mug?",
       "options": [
         {
-          "id": "campfireplate",
-          "text": "Lit: full campfire plate — beans, cornbread, second helping under the stars."
+          "id": "snackplate",
+          "text": "Lit: full snack plate and a big coffee — marathon listening session."
         },
         {
-          "id": "blackcoffee",
-          "text": "Storm: black coffee, no sugar — strong enough to ride out at dawn."
+          "id": "extrashot",
+          "text": "Storm: iced coffee, extra shot — sampling every new show tonight."
         },
         {
-          "id": "warmcider",
-          "text": "Still: warm cider by the fire — slow sip, frontier quiet."
+          "id": "warmtea",
+          "text": "Still: warm tea, low lights — one episode, slow unwind."
         },
         {
           "id": "justwater",
-          "text": "Hollow: just water from the canteen — I don't need anything else tonight."
+          "text": "Hollow: just water — I don't need anything else tonight."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q5_v1",
-      "theme": "prime_weekend_movies_sound",
+      "theme": "doja_cat_girljunk_vault_drop",
       "state_target": "desired_state",
-      "prompt": "The final weekend of 2026 has its Prime Video list — Elf, Oh. What. Fun., and Rocky. Tonight, what's the sound of that list in your room?",
+      "prompt": "Doja Cat just dropped the surprise 'Girljunk Mixtape' — leaks and unreleased tracks straight out of the vault. What's the sound of that vault opening in your room tonight?",
       "options": [
         {
-          "id": "rockystairs",
-          "text": "⚡ Rocky stairs energy — training-montage brass, I'm up and moving."
+          "id": "vaultblown",
+          "text": "⚡ Vault doors blown — unreleased tracks loud, first-listen party."
         },
         {
-          "id": "channelflip",
-          "text": "🌩️ Channel-flip static — Elf cheer, family chaos, can't pick a lane."
+          "id": "huntingleaks",
+          "text": "🌩️ Hunting the leaks — comparing versions, brain won't settle."
         },
         {
-          "id": "holidaystrings",
-          "text": "🌿 Soft holiday strings — Oh. What. Fun. warmth, volume low."
+          "id": "slowfirstlisten",
+          "text": "🌿 Slow first listen — one unreleased track at a time."
         },
         {
-          "id": "creditsilence",
-          "text": "🌑 Credits in silence — screen glow only, ears done for tonight."
+          "id": "savingit",
+          "text": "🌑 Silence after the drop — saving it for when I can really hear it."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q6_v1",
-      "theme": "secret_wars_year_long_wait",
+      "theme": "neuromancer_month_out_countdown",
       "state_target": "desired_state",
-      "prompt": "Avengers: Secret Wars is dated December 17, 2027 — almost a full year after Doomsday, with filming starting in January. How do you want the next hour of that long wait to feel tonight?",
+      "prompt": "Apple TV's Neuromancer debuts in about a month — a whole new sci-fi world on the horizon. How do you want the next hour of that countdown to feel tonight?",
       "options": [
         {
-          "id": "countdownstarted",
-          "text": "⚡ Countdown started — theory board up, the year-long hunt begins tonight."
+          "id": "jackinginearly",
+          "text": "⚡ Jacking in early — building my sci-fi queue tonight."
         },
         {
-          "id": "rumordrowning",
-          "text": "🌩️ Almost a year?? — my brain's already drowning in cast rumors."
+          "id": "signalstatic",
+          "text": "🌩️ Signal static — a month of waiting has my brain buzzing."
         },
         {
-          "id": "onechapter",
-          "text": "🌿 One chapter at a time — I'll check back when filming starts."
+          "id": "lowglowstandby",
+          "text": "🌿 Low-glow standby — saving my energy for premiere week."
         },
         {
-          "id": "wakeme",
-          "text": "🌑 Wake me next December — I'm sleeping through the wait."
+          "id": "offlinetonight",
+          "text": "🌑 Offline tonight — the future can wait until morning."
         }
       ],
       "allow_skip": true
