@@ -1,101 +1,101 @@
 {
-  "scan_set_id": "2026-12-28-daily-v1",
+  "scan_set_id": "2026-12-29-daily-v1",
   "date": "2026-12-29",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
       "id": "muse_20261223_q1_v1",
-      "theme": "noreaster_travel_home_storm_watch",
+      "theme": "gta6_spring_breakers_free_stream",
       "state_target": "current_state",
-      "prompt": "A nor'easter could snarl the trip home after Christmas — millions heading back, forecast shifting by the hour. Be honest — where did that storm watch land you tonight?",
+      "prompt": "Polygon says A24's Spring Breakers is basically GTA 6 without a controller — neon Florida chaos, and it's free to stream tonight. Be honest — where did that land you tonight?",
       "options": [
         {
-          "id": "beatingstorm",
-          "text": "Lit: already rerouted — bags packed, beating the snow home."
+          "id": "pressingplay",
+          "text": "Lit: pressing play tonight — neon Florida, I'm already in Vice City."
         },
         {
-          "id": "refreshingforecast",
-          "text": "Storm: refreshing the forecast — every update moves my plans."
+          "id": "comparingframes",
+          "text": "Storm: comparing every frame — is this really the GTA 6 blueprint?"
         },
         {
-          "id": "stayingput",
-          "text": "Still: staying put cozy — storm outside, nowhere I need to be."
+          "id": "neonsoak",
+          "text": "Still: slow neon soak — no controller, just letting Florida glow."
         },
         {
-          "id": "travelworn",
-          "text": "Hollow: travel-worn — I just want my own bed and quiet."
+          "id": "toowrungout",
+          "text": "Hollow: too wrung out for Florida chaos — that world can wait tonight."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q2_v1",
-      "theme": "harry_potter_streaming_crowd",
+      "theme": "jumanji_record_christmas_crowd",
       "state_target": "current_state",
-      "prompt": "The Harry Potter series just had a very big 24 hours streaming in the UK — everyone's watching at once. Where are you in that crowd tonight?",
+      "prompt": "Jumanji: Open World just broke a 17-year-old Christmas Day box office record — the game breaks out of the console and the crowds showed up. Where are you in that crowd tonight?",
       "options": [
         {
-          "id": "bingeingcrowd",
-          "text": "⚡ Bingeing with the crowd — episodes down, already theorizing."
+          "id": "frontrow",
+          "text": "⚡ Front row, popcorn up — record-breaking adventure, I'm in."
         },
         {
-          "id": "dodgingspoilers",
-          "text": "🌩️ Dodging spoilers — muting threads until I catch up."
+          "id": "dodgingcrowds",
+          "text": "🌩️ Dodging crowds and spoilers — my brain's already overstimulated."
         },
         {
-          "id": "pacingweekly",
-          "text": "🌿 Pacing it weekly — one visit to Hogwarts at a time."
+          "id": "quietmatinee",
+          "text": "🌿 Waiting for a quiet matinee — same adventure, calmer room."
         },
         {
-          "id": "watchingoutside",
-          "text": "🌑 Watching from outside — happy for everyone, too tired to start."
+          "id": "tooloud",
+          "text": "🌑 Too loud for tonight — the jungle can roar without me."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q3_v1",
-      "theme": "sopranos_finale_clue_theory",
+      "theme": "nfc_north_two_horse_race",
       "state_target": "response_tendency",
-      "prompt": "19 years later, a new read says The Sopranos finale still hides a clue about Meadow's fate most fans never noticed. The theory's right in front of you tonight — what do you do?",
+      "prompt": "The NFC North is down to two teams — Bears and Lions, with their Chicago showdown next week likely deciding the crown. A two-horse race that tight tonight — what do you do?",
       "options": [
         {
-          "id": "clickrewatch",
-          "text": "⚡ Click and rewatch — the ending finally cracked tonight."
+          "id": "pickaside",
+          "text": "⚡ Pick a side loud — two horses left, I'm riding one."
         },
         {
-          "id": "arguingcut",
-          "text": "🌩️ Arguing the cut to black — 19 years and I'm still not over it."
+          "id": "runningscenarios",
+          "text": "🌩️ Running every scenario — tiebreakers spinning in my head."
         },
         {
-          "id": "leavemystery",
-          "text": "🌿 Leave the mystery — some endings stay open."
+          "id": "waitforkickoff",
+          "text": "🌿 Wait for kickoff — the race will settle itself."
         },
         {
-          "id": "tooheavy",
-          "text": "🌑 Too heavy to revisit — that world stays closed tonight."
+          "id": "tuneout",
+          "text": "🌑 Tune out till the playoffs — wake me when it's decided."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q4_v1",
-      "theme": "best_podcasts_listening_mug",
+      "theme": "sitcom_crossover_couch_table",
       "state_target": "desired_state",
-      "prompt": "The 10 Best New Podcasts of 2026 list just landed — a whole year of new voices waiting in your queue. Tonight, which territory is your listening mug?",
+      "prompt": "The 10 Best Sitcom Crossovers list just landed — Abbott Elementary meets It's Always Sunny at No. 1, two worlds colliding on one couch. Tonight, which territory is your crossover couch table?",
       "options": [
         {
-          "id": "snackplate",
-          "text": "Lit: full snack plate and a big coffee — marathon listening session."
+          "id": "fullspread",
+          "text": "Lit: full snack spread — enough for both shows' whole casts."
         },
         {
           "id": "extrashot",
-          "text": "Storm: iced coffee, extra shot — sampling every new show tonight."
+          "text": "Storm: iced coffee, extra shot — staying up for both episodes."
         },
         {
           "id": "warmtea",
-          "text": "Still: warm tea, low lights — one episode, slow unwind."
+          "text": "Still: warm tea, low lights — one crossover, slow laugh unwind."
         },
         {
           "id": "justwater",
@@ -106,50 +106,50 @@
     },
     {
       "id": "muse_20261223_q5_v1",
-      "theme": "doja_cat_girljunk_vault_drop",
+      "theme": "bing_crosby_69_year_comeback",
       "state_target": "desired_state",
-      "prompt": "Doja Cat just dropped the surprise 'Girljunk Mixtape' — leaks and unreleased tracks straight out of the vault. What's the sound of that vault opening in your room tonight?",
+      "prompt": "Bing Crosby's Ultimate Christmas just hit No. 1 — his first chart-topper since 1958, a 69-year comeback. What's the sound of that return in your room tonight?",
       "options": [
         {
-          "id": "vaultblown",
-          "text": "⚡ Vault doors blown — unreleased tracks loud, first-listen party."
+          "id": "whitechristmasloud",
+          "text": "⚡ White Christmas loud — singing along like it's 1958 again."
         },
         {
-          "id": "huntingleaks",
-          "text": "🌩️ Hunting the leaks — comparing versions, brain won't settle."
+          "id": "huntingversions",
+          "text": "🌩️ Hunting every version — comparing crooners, brain won't settle."
         },
         {
-          "id": "slowfirstlisten",
-          "text": "🌿 Slow first listen — one unreleased track at a time."
+          "id": "lowglowcroon",
+          "text": "🌿 Low-glow croon — one classic at a time, volume soft."
         },
         {
           "id": "savingit",
-          "text": "🌑 Silence after the drop — saving it for when I can really hear it."
+          "text": "🌑 Silence after the chart news — saving Bing for a quieter night."
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q6_v1",
-      "theme": "neuromancer_month_out_countdown",
+      "theme": "jumanji_game_loose_hour_ahead",
       "state_target": "desired_state",
-      "prompt": "Apple TV's Neuromancer debuts in about a month — a whole new sci-fi world on the horizon. How do you want the next hour of that countdown to feel tonight?",
+      "prompt": "In Jumanji: Open World the game breaks free of the console and turns the real world into the board. How do you want the next hour of that loose-game energy to feel tonight?",
       "options": [
         {
-          "id": "jackinginearly",
-          "text": "⚡ Jacking in early — building my sci-fi queue tonight."
+          "id": "rollthedice",
+          "text": "⚡ Roll the dice — next hour's an adventure, bring it on."
         },
         {
-          "id": "signalstatic",
-          "text": "🌩️ Signal static — a month of waiting has my brain buzzing."
+          "id": "boardmoving",
+          "text": "🌩️ The board's moving without me — brain racing to keep up."
         },
         {
-          "id": "lowglowstandby",
-          "text": "🌿 Low-glow standby — saving my energy for premiere week."
+          "id": "onelevel",
+          "text": "🌿 One level at a time — steady moves, no panic."
         },
         {
-          "id": "offlinetonight",
-          "text": "🌑 Offline tonight — the future can wait until morning."
+          "id": "pausebutton",
+          "text": "🌑 Hit pause — the game can wait until morning."
         }
       ],
       "allow_skip": true
