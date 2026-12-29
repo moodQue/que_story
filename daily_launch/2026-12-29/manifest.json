@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-29",
+  "territory": "the_raw",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Signals of Time",
+    "artist": "Hampus Naeselius",
+    "epidemic_track_id": "143162",
+    "duration_seconds": 176.0,
+    "bpm": 90.0,
+    "scene": "Thunderstorm",
+    "tier": "Tier 1",
+    "plays_in_scene": 31,
+    "search_url": "https://www.epidemicsound.com/search/?term=Signals%20of%20Time%20Hampus%20Naeselius",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KJRKX6B8VKSCNTBARC8NGN9Q.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2026-12-29_reel.mp4",
+        "caption_file": "2026-12-29_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_01_field_report_morning.png",
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#mycelium #hiddenconnectionssustainvisiblelife #ecology #network #connection #moodqueecology #emotionalintelligence #mindsetreframe #myceliumstory #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "06:00",
+          "image": "slide_01_field_report_morning.png",
+          "caption": "Something underneath is already working — trust the connection you can't see yet, and let today's effort feed it."
+        },
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "The work feels exposed right now, edges showing — that's not weakness, that's the signal doing its job."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "What moved today moved because something unseen held it. Let that be enough to rest on tonight."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2026-12-29_reel.mp4",
+      "caption_file": "2026-12-29_tiktok_caption.txt"
+    },
+    "facebook": {
+      "caption_file": "2026-12-29_facebook_caption.txt",
+      "image": "slide_01_field_report_morning.png"
+    },
+    "pinterest": {
+      "boards": [
+        "Waning Gibbous — Share",
+        "Storm Lands — Pressure & Intensity"
+      ],
+      "keywords": [
+        "gratitude practice",
+        "sharing what you learned",
+        "teaching others",
+        "giving back",
+        "dealing with pressure",
+        "stress management",
+        "when everything feels urgent",
+        "high stakes days",
+        "channeling frustration"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: How to Find the Hidden Support Systems Holding Your Life Together",
+          "description": "The things keeping you stable right now are usually not the things getting your attention — a quiet habit, a steady person, a small routine you barely notice is doing real load-bearing work.\n\nFor days about gratitude practice, sharing what you learned, teaching others, giving back.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_raw_aries_102"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: How to Find the Hidden Support Systems Holding Your Life Together",
+          "description": "When something feels like it's holding together against the odds, that's rarely luck — it's a sign that a hidden structure exists and deserves to be named.\n\nFor days about giving back, dealing with pressure, stress management, when everything feels urgent.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_raw_aries_102"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: How to Find the Hidden Support Systems Holding Your Life Together",
+          "description": "Intense or stripped-down periods have a strange usefulness: they pull away the noise and make visible what was always running underneath, threads you couldn't see when everything felt smooth.\n\nFor days about when everything feels urgent, high stakes days, channeling frustration, gratitude practice.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_raw_aries_102"
+        },
+        {
+          "image": "slide_02_the_arc.png",
+          "title": "How to Find the Hidden Support Systems Holding Your Life Together",
+          "description": "What looks like isolated struggle on the surface is often being quietly absorbed by connections operating below it — identifying even one of those threads changes how you relate to the difficulty.\n\nFor days about gratitude practice, sharing what you learned, teaching others, giving back.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_raw_aries_102"
+        },
+        {
+          "image": "slide_03_ques_read.png",
+          "title": "How to Find the Hidden Support Systems Holding Your Life Together",
+          "description": "The next time you feel steadier than the circumstances seem to warrant, go looking for the source — naming the support doesn't diminish it, it makes it something you can protect.\n\nFor days about giving back, dealing with pressure, stress management, when everything feels urgent.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_raw_aries_102"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "How to Find the Hidden Support Systems Holding Your Life Together",
+          "description": "The things keeping you stable right now are usually not the things getting your attention — a quiet habit, a steady person, a small routine you barely notice is doing real load-bearing work.\n\nFor days about when everything feels urgent, high stakes days, channeling frustration, gratitude practice.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_raw_aries_102"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "How to Find the Hidden Support Systems Holding Your Life Together",
+          "description": "When something feels like it's holding together against the odds, that's rarely luck — it's a sign that a hidden structure exists and deserves to be named.\n\nFor days about gratitude practice, sharing what you learned, teaching others, giving back.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_raw_aries_102"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2026-12-29_facebook_caption.txt",
+    "2026-12-29_instagram_caption.txt",
+    "2026-12-29_lemon8.txt",
+    "2026-12-29_metadata.json",
+    "2026-12-29_pinterest_caption.txt",
+    "2026-12-29_pinterest_pin_01.txt",
+    "2026-12-29_pinterest_pin_02.txt",
+    "2026-12-29_pinterest_pin_03.txt",
+    "2026-12-29_pinterest_pin_05.txt",
+    "2026-12-29_pinterest_pin_06.txt",
+    "2026-12-29_pinterest_pin_07.txt",
+    "2026-12-29_pinterest_pin_08.txt",
+    "2026-12-29_pinterest_pins.json",
+    "2026-12-29_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_01_field_report_morning.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2026-12-29_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}
