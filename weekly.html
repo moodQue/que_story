@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>This Week's Chapter | moodQue</title>
+  <meta name="description" content="The myth mapped onto the week the field just lived through. A new chapter every Monday." />
+  <link rel="stylesheet" href="css/centroids.css">
+  <style>
+    .hero {
+      position: relative;
+      background-image:
+        linear-gradient(rgba(7,17,28,.25), rgba(7,17,28,.82)),
+        url('assets/centroids/the-calm-night.png');
+      overflow: hidden;
+    }
+    .content { position: relative; z-index: 3; max-width: 680px; }
+    .episode-label {
+      font-size: 12px;
+      letter-spacing: 3px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .episode-body p { margin: 0 0 1em; }
+    .episode-body .episode-question { font-style: italic; opacity: 0.92; }
+    .episode-body .episode-meta { font-size: 0.8em; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.55; margin-top: 1.4em; }
+    .episode-body {
+      white-space: pre-line;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.8;
+      margin: 16px 0 28px;
+    }
+    .chapter-nav {
+      display: flex; justify-content: space-between; gap: 12px;
+      margin-top: 10px; font-size: 13px; letter-spacing: .04em;
+    }
+    .chapter-nav a { color: var(--accent); font-weight: 700; }
+    .chapter-nav .spacer { flex: 1; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="frame">
+      <div class="hero">
+        <div class="pose-wrap">
+          <img class="pose" src="assets/poses/que_calm.png" alt="Que, reflecting on the week" />
+        </div>
+        <div class="content">
+          <div class="eyebrow" id="week-label">This week's chapter</div>
+          <h1 id="chapter-title">Signal incoming</h1>
+          <div class="episode-label" id="episode-label">The Field's Chapter</div>
+          <div class="episode-body" id="episode-body">Que is calibrating.</div>
+          <div class="chapter-nav" id="chapter-nav" style="display:none;">
+            <a id="prev-chapter" href="#">&larr; Previous chapter</a>
+            <span class="spacer"></span>
+            <a id="next-chapter" href="#">Next chapter &rarr;</a>
+          </div>
+          <div class="btns">
+            <a class="btn" id="scan-cta" href="territory-scan.html">Where did you land? Take the scan</a>
+            <a class="btn secondary" href="https://hoo.be/moodque" target="_blank" rel="noopener">Join The Field</a>
+            <a class="btn secondary" href="index.html">Return to Origin</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+    // The stable rotating URL for "this week's chapter" (config/destinations.yaml
+    // story_weekly). Reads the durable archive (data/weekly_chapters.json) + the latest
+    // pointer (data/latest_weekly.json) -- both written only on a successful,
+    // validated publish by que_engine's core/stories_publisher.py, so a failed or
+    // missing weekly build simply leaves this page showing the last real chapter.
+    //
+    // ?week=YYYY-MM-DD opens that specific chapter directly -- the permanent per-chapter
+    // link (e.g. weekly.html?week=2026-12-14), alongside this same rotating URL.
+    (function () {
+      function render(chapters, weekStart) {
+        var chapter = chapters[weekStart];
+        if (!chapter) return false;
+
+        document.getElementById("chapter-title").textContent = chapter.title || "This week's chapter";
+        document.title = (chapter.title || "This week's chapter") + " | moodQue";
+        document.getElementById("week-label").textContent =
+          "The week of " + chapter.week_start + " → " + chapter.week_end;
+
+        var bodyEl = document.getElementById("episode-body");
+        bodyEl.textContent = "";
+        (chapter.paragraphs || []).forEach(function (para, i, arr) {
+          var p = document.createElement("p");
+          p.textContent = para;
+          if (i === arr.length - 1 && arr.length > 1) p.className = "episode-question";
+          bodyEl.appendChild(p);
+        });
+
+        // Prev/next across the archive, sorted by week_start.
+        var weeks = Object.keys(chapters).sort();
+        var idx = weeks.indexOf(weekStart);
+        var nav = document.getElementById("chapter-nav");
+        var prevA = document.getElementById("prev-chapter");
+        var nextA = document.getElementById("next-chapter");
+        var hasPrev = idx > 0, hasNext = idx >= 0 && idx < weeks.length - 1;
+        if (hasPrev) { prevA.href = "weekly.html?week=" + weeks[idx - 1]; prevA.style.display = ""; }
+        else { prevA.style.display = "none"; }
+        if (hasNext) { nextA.href = "weekly.html?week=" + weeks[idx + 1]; nextA.style.display = ""; }
+        else { nextA.style.display = "none"; }
+        if (hasPrev || hasNext) nav.style.display = "flex";
+        return true;
+      }
+
+      Promise.all([
+        fetch("data/weekly_chapters.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : {}; }),
+        fetch("data/latest_weekly.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : {}; }),
+      ]).then(function (results) {
+        var chapters = results[0] || {};
+        var latest = results[1] || {};
+        var asked = new URLSearchParams(location.search).get("week");
+        var weekStart = (asked && chapters[asked]) ? asked : latest.week_start;
+        if (!weekStart || !render(chapters, weekStart)) {
+          document.getElementById("episode-body").textContent =
+            "No chapter has published yet. Check back after Monday's build.";
+        }
+      }).catch(function (err) {
+        console.warn("[weekly] could not load the chapter archive:", err);
+      });
+    })();
+  </script>
+  <script src="assets/social.js"></script>
+</body>
+</html>

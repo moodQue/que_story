@@ -53,35 +53,41 @@
         return;
       }
 
+      // The weekly mythology chapter lives in its own durable file
+      // (data/weekly_chapters.json), looked up by the issue's own date rather than by
+      // fields bolted onto the stories.json entry. It used to be the latter, which meant
+      // any later, unrelated rebuild of stories.json (every rebuild is a full rewrite from
+      // the discord exports) silently erased it -- including for chapters that had already
+      // published correctly. Looking it up here means a rebuild can never touch it again.
+      const chapter = await weeklyChapterFor(storyId);
+
       // Inject story body.
       //
-      // Prefer the weekly mythology story (`story`: an array of paragraphs, the last one
-      // an engagement question), attached by stories_publisher from 2026-09-14. Without one,
-      // show this month's scene story for the territory ("where the signal carried Que",
-      // data/scene_stories.json, 2026-12-20). `blurb`, the old Discord teaser template, is
-      // only the last resort.
+      // Prefer the weekly mythology chapter. Without one, show this month's scene story
+      // for the territory ("where the signal carried Que", data/scene_stories.json,
+      // 2026-12-20). `blurb`, the old Discord teaser template, is only the last resort.
       const bodyEl = document.querySelector(".episode-body");
-      const hasWeekly = Array.isArray(story.story) && story.story.length;
+      const hasWeekly = !!chapter;
       const scene = hasWeekly ? null : await sceneStoryFor(story);
-      if (bodyEl && Array.isArray(story.story) && story.story.length) {
+      if (bodyEl && chapter) {
         bodyEl.textContent = "";
-        story.story.forEach(function (para, i) {
+        chapter.paragraphs.forEach(function (para, i) {
           const p = document.createElement("p");
           p.textContent = para;
           // The closing question is the ask; let it read as one.
-          if (i === story.story.length - 1 && story.story.length > 1) {
+          if (i === chapter.paragraphs.length - 1 && chapter.paragraphs.length > 1) {
             p.className = "episode-question";
           }
           bodyEl.appendChild(p);
         });
-        if (story.story_title) {
+        if (chapter.title) {
           const label = document.querySelector(".episode-label");
-          if (label) label.textContent = story.story_title;
+          if (label) label.textContent = chapter.title;
         }
-        if (story.story_week) {
+        if (chapter.week_start && chapter.week_end) {
           const meta = document.createElement("p");
           meta.className = "episode-meta";
-          meta.textContent = "The week of " + story.story_week.replace(" to ", " → ");
+          meta.textContent = "The week of " + chapter.week_start + " → " + chapter.week_end;
           bodyEl.appendChild(meta);
         }
       } else if (bodyEl && scene) {
@@ -131,6 +137,32 @@
       if (i === scene.story.length) p.className = "episode-question";
       bodyEl.appendChild(p);
     });
+  }
+
+  // The weekly chapter current on this issue's own date, or null. A chapter NARRATES
+  // week_start..week_end (the week that just closed) but is PUBLISHED the Monday after
+  // (week_end + 1) and stays current for that following calendar week, until the next
+  // chapter supersedes it the Monday after that -- so its display window is
+  // [week_end + 1 day, week_end + 7 days], not the week it describes.
+  async function weeklyChapterFor(storyId) {
+    const m = storyId.match(/^(\d{4}-\d{2}-\d{2})/);
+    if (!m) return null;
+    try {
+      const issue = new Date(m[1] + "T00:00:00Z");
+      const res = await fetch(SITE_ROOT + "data/weekly_chapters.json", { cache: "no-cache" });
+      if (!res.ok) return null;
+      const chapters = await res.json();
+      return Object.values(chapters).find(function (c) {
+        if (!c.week_end) return false;
+        const end = new Date(c.week_end + "T00:00:00Z");
+        if (isNaN(end)) return false;
+        const start = new Date(end); start.setUTCDate(start.getUTCDate() + 1);
+        const stop = new Date(end); stop.setUTCDate(stop.getUTCDate() + 7);
+        return issue >= start && issue <= stop;
+      }) || null;
+    } catch (err) {
+      return null;
+    }
   }
 
   // This month's scene story for a territory, or null. Older entries use the hunt's short id
