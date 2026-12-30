@@ -1,12 +1,12 @@
 {
-  "package_id": "2026-12-15_daily",
+  "package_id": "2026-12-30_daily",
   "territory": "the_focus",
   "platforms": {
     "youtube": {
       "video": "ok",
-      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-15\\render\\video\\platforms\\2026-12-15_yt_short.mp4",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-30\\render\\video\\platforms\\2026-12-30_yt_short.mp4",
       "reason": null,
-      "title": "Territory Talk: The Focus | Kintsugi",
+      "title": "Territory Talk: The Focus | Reframing",
       "hashtags": [
         "#MoodQue",
         "#focusMood",
@@ -37,9 +37,9 @@
     },
     "tiktok": {
       "video": "ok",
-      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-15\\render\\video\\platforms\\2026-12-15_tiktok.mp4",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-30\\render\\video\\platforms\\2026-12-30_tiktok.mp4",
       "reason": null,
-      "title": "Territory Talk: The Focus | Kintsugi",
+      "title": "Territory Talk: The Focus | Reframing",
       "hashtags": [
         "#MoodQue",
         "#focusMood",
@@ -70,9 +70,9 @@
     },
     "instagram": {
       "video": "ok",
-      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-15\\render\\video\\platforms\\2026-12-15_reel.mp4",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-30\\render\\video\\platforms\\2026-12-30_reel.mp4",
       "reason": null,
-      "title": "Territory Talk: The Focus | Kintsugi",
+      "title": "Territory Talk: The Focus | Reframing",
       "hashtags": [
         "#MoodQue",
         "#focusMood",
@@ -103,9 +103,9 @@
     },
     "pinterest": {
       "video": "ok",
-      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-15\\render\\video\\platforms\\2026-12-15_pinterest.mp4",
+      "video_path": "C:\\Users\\jrbns\\moodQue_mood_intelligence_system\\output\\mood_packages\\2026-12-30\\render\\video\\platforms\\2026-12-30_pinterest.mp4",
       "reason": null,
-      "title": "Territory Talk: The Focus | Kintsugi",
+      "title": "Territory Talk: The Focus | Reframing",
       "hashtags": [
         "#MoodQue",
         "#focusMood",
@@ -142,7 +142,7 @@
     "bpm": 90.0,
     "scene": "Coffee_Shop",
     "tier": "Tier 1",
-    "plays_in_scene": 93,
+    "plays_in_scene": 95,
     "search_url": "https://www.epidemicsound.com/search/?term=Late%20Night%20Friends%20Sugoi",
     "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK0FCNT9PKDSAF49MHJ8W1AB.mp3",
     "baked_into_video": false,

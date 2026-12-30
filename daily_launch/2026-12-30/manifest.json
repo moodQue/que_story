@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-30",
+  "territory": "the_focus",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Late Night Friends",
+    "artist": "Sugoi",
+    "epidemic_track_id": "141850",
+    "duration_seconds": 154.0,
+    "bpm": 90.0,
+    "scene": "Coffee_Shop",
+    "tier": "Tier 1",
+    "plays_in_scene": 95,
+    "search_url": "https://www.epidemicsound.com/search/?term=Late%20Night%20Friends%20Sugoi",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK0FCNT9PKDSAF49MHJ8W1AB.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2026-12-30_reel.mp4",
+        "caption_file": "2026-12-30_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_01_field_report_morning.png",
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#MoodQue #focusMood #EmotionalIntelligence #MindsetShift #LateNightThoughts #focustok #aesthetic #mindset #nightaesthetic #focusenergy #focusseason #focuswisdom #moodregulation #focusjourney #shadowwork #focusthoughts #emotionalregulation #moodboard #focusvibes #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "06:00",
+          "image": "slide_01_field_report_morning.png",
+          "caption": "One small shift in how you're seeing this — not a bigger push, just a different angle — and the whole day opens differently."
+        },
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "The work isn't stuck. The frame around it is. Adjust the frame; the path was there the whole time."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "You saw something new today. That's not nothing. Let the last-quarter moon take what you're done carrying."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2026-12-30_reel.mp4",
+      "caption_file": "2026-12-30_tiktok_caption.txt"
+    },
+    "facebook": {
+      "caption_file": "2026-12-30_facebook_caption.txt",
+      "image": "slide_01_field_report_morning.png"
+    },
+    "pinterest": {
+      "boards": [
+        "Still Places — Focus & Calm"
+      ],
+      "keywords": [
+        "deep focus",
+        "calm mind",
+        "quiet productivity",
+        "flow state",
+        "mindful focus"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: How Reframing a Problem Actually Expands Your Options (Not Just Your Mindset)",
+          "description": "The frame you use to describe a problem also sets its edges — and edges are where your choices either exist or disappear entirely.\n\nFor days about deep focus, calm mind, quiet productivity, flow state.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_focus_aries_406"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: How Reframing a Problem Actually Expands Your Options (Not Just Your Mindset)",
+          "description": "Reframing isn't optimism in disguise; it's a practical tool that makes options visible that were always there but outside your current view.\n\nFor days about flow state, mindful focus, deep focus, calm mind.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_focus_aries_406"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: How Reframing a Problem Actually Expands Your Options (Not Just Your Mindset)",
+          "description": "Try this: write down the sentence you've been using to define what's stuck, then rewrite it with a completely different subject and see if a different move appears.\n\nFor days about calm mind, quiet productivity, flow state, mindful focus.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_focus_aries_406"
+        },
+        {
+          "image": "slide_03_ques_read.png",
+          "title": "How Reframing a Problem Actually Expands Your Options (Not Just Your Mindset)",
+          "description": "Clarity tends to arrive after a stretch of fast-moving pressure — that concentrated quiet is exactly when you can finally see the frame you've been standing inside.\n\nFor days about mindful focus, deep focus, calm mind, quiet productivity.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_focus_aries_406"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "How Reframing a Problem Actually Expands Your Options (Not Just Your Mindset)",
+          "description": "You can't step out of a frame you haven't noticed yet. Naming it is the whole first move.\n\nFor days about quiet productivity, flow state, mindful focus, deep focus.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_focus_aries_406"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "How Reframing a Problem Actually Expands Your Options (Not Just Your Mindset)",
+          "description": "The frame you use to describe a problem also sets its edges — and edges are where your choices either exist or disappear entirely.\n\nFor days about deep focus, calm mind, quiet productivity, flow state.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-21_the_focus_aries_406"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2026-12-30_facebook_caption.txt",
+    "2026-12-30_instagram_caption.txt",
+    "2026-12-30_lemon8.txt",
+    "2026-12-30_metadata.json",
+    "2026-12-30_pinterest_caption.txt",
+    "2026-12-30_pinterest_pin_01.txt",
+    "2026-12-30_pinterest_pin_02.txt",
+    "2026-12-30_pinterest_pin_03.txt",
+    "2026-12-30_pinterest_pin_06.txt",
+    "2026-12-30_pinterest_pin_07.txt",
+    "2026-12-30_pinterest_pin_08.txt",
+    "2026-12-30_pinterest_pins.json",
+    "2026-12-30_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_01_field_report_morning.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2026-12-30_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}
