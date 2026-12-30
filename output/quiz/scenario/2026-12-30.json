@@ -1,155 +1,155 @@
 {
-  "scan_set_id": "2026-12-29-daily-v1",
+  "scan_set_id": "2026-12-30-daily-v1",
   "date": "2026-12-30",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
       "id": "muse_20261223_q1_v1",
-      "theme": "gta6_spring_breakers_free_stream",
+      "theme": "weird_week_between_holidays",
       "state_target": "current_state",
-      "prompt": "Polygon says A24's Spring Breakers is basically GTA 6 without a controller — neon Florida chaos, and it's free to stream tonight. Be honest — where did that land you tonight?",
+      "prompt": "It's that weird week between Christmas and New Year's where nobody knows what day it is. Tonight, which one are you?",
       "options": [
         {
-          "id": "pressingplay",
-          "text": "Lit: pressing play tonight — neon Florida, I'm already in Vice City."
+          "id": "holidaymode",
+          "text": "🛋️ Still in holiday mode — pajamas by 7, no regrets"
         },
         {
-          "id": "comparingframes",
-          "text": "Storm: comparing every frame — is this really the GTA 6 blueprint?"
+          "id": "reallife",
+          "text": "📅 Back to real life already — alarms, lists, the whole thing"
         },
         {
-          "id": "neonsoak",
-          "text": "Still: slow neon soak — no controller, just letting Florida glow."
+          "id": "countdown",
+          "text": "🎆 Counting down to New Year's — the year can't end fast enough"
         },
         {
-          "id": "toowrungout",
-          "text": "Hollow: too wrung out for Florida chaos — that world can wait tonight."
+          "id": "leftovers",
+          "text": "🍗 Running on leftovers and vibes — day unknown, energy low"
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q2_v1",
-      "theme": "jumanji_record_christmas_crowd",
+      "theme": "doomsday_critics_vs_fans",
       "state_target": "current_state",
-      "prompt": "Jumanji: Open World just broke a 17-year-old Christmas Day box office record — the game breaks out of the console and the crowds showed up. Where are you in that crowd tonight?",
+      "prompt": "Avengers: Doomsday just had the biggest opening weekend ever — and critics are calling it Marvel's worst. Tonight, where do you land?",
       "options": [
         {
-          "id": "frontrow",
-          "text": "⚡ Front row, popcorn up — record-breaking adventure, I'm in."
+          "id": "lovedit",
+          "text": "🍿 Saw it, loved it — critics don't know fun"
         },
         {
-          "id": "dodgingcrowds",
-          "text": "🌩️ Dodging crowds and spoilers — my brain's already overstimulated."
+          "id": "criticspoint",
+          "text": "🎬 Saw it — yeah, the critics have a point"
         },
         {
-          "id": "quietmatinee",
-          "text": "🌿 Waiting for a quiet matinee — same adventure, calmer room."
+          "id": "spoilers",
+          "text": "🙈 Haven't seen it — dodging spoilers like it's a sport"
         },
         {
-          "id": "tooloud",
-          "text": "🌑 Too loud for tonight — the jungle can roar without me."
+          "id": "streaming",
+          "text": "📺 Waiting for it to stream — my couch, my rules"
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q3_v1",
-      "theme": "nfc_north_two_horse_race",
+      "theme": "ai_movie_takedown",
       "state_target": "response_tendency",
-      "prompt": "The NFC North is down to two teams — Bears and Lions, with their Chicago showdown next week likely deciding the crown. A two-horse race that tight tonight — what do you do?",
+      "prompt": "Someone made a whole Demon Slayer movie with AI — and Sony just took it down. A fan-made version of something you love disappears tonight. Your move?",
       "options": [
         {
-          "id": "pickaside",
-          "text": "⚡ Pick a side loud — two horses left, I'm riding one."
+          "id": "savecopy",
+          "text": "💾 Save a copy before it's gone — finders keepers"
         },
         {
-          "id": "runningscenarios",
-          "text": "🌩️ Running every scenario — tiebreakers spinning in my head."
+          "id": "official",
+          "text": "📀 Watch the official version instead — support the real thing"
         },
         {
-          "id": "waitforkickoff",
-          "text": "🌿 Wait for kickoff — the race will settle itself."
+          "id": "rant",
+          "text": "🔥 Rant about it online — let the people watch"
         },
         {
-          "id": "tuneout",
-          "text": "🌑 Tune out till the playoffs — wake me when it's decided."
+          "id": "shrug",
+          "text": "🤷 Shrug it off — AI movies aren't my thing"
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q4_v1",
-      "theme": "sitcom_crossover_couch_table",
+      "theme": "nye_midnight_glass",
       "state_target": "desired_state",
-      "prompt": "The 10 Best Sitcom Crossovers list just landed — Abbott Elementary meets It's Always Sunny at No. 1, two worlds colliding on one couch. Tonight, which territory is your crossover couch table?",
+      "prompt": "New Year's Eve is tomorrow night — what's in your glass at midnight?",
       "options": [
         {
-          "id": "fullspread",
-          "text": "Lit: full snack spread — enough for both shows' whole casts."
+          "id": "champagne",
+          "text": "🥂 Champagne for the toast — bubbly juice counts too"
         },
         {
-          "id": "extrashot",
-          "text": "Storm: iced coffee, extra shot — staying up for both episodes."
-        },
-        {
-          "id": "warmtea",
-          "text": "Still: warm tea, low lights — one crossover, slow laugh unwind."
+          "id": "whiskey",
+          "text": "🥃 Whiskey neat — quiet and classy (tea works too)"
         },
         {
           "id": "justwater",
-          "text": "Hollow: just water — I don't need anything else tonight."
+          "text": "💧 Just water or juice — I don't need anything else"
+        },
+        {
+          "id": "shotgun",
+          "text": "🍺 Shotgun a beer — or chug a soda like you mean it"
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q5_v1",
-      "theme": "bing_crosby_69_year_comeback",
+      "theme": "deep_freeze_cold_night_setup",
       "state_target": "desired_state",
-      "prompt": "Bing Crosby's Ultimate Christmas just hit No. 1 — his first chart-topper since 1958, a 69-year comeback. What's the sound of that return in your room tonight?",
+      "prompt": "Half the country is in a deep freeze tonight — Arctic air up north, snow by the Great Lakes. What's your perfect cold-night setup?",
       "options": [
         {
-          "id": "whitechristmasloud",
-          "text": "⚡ White Christmas loud — singing along like it's 1958 again."
+          "id": "blanketfort",
+          "text": "🎧 Wind outside, lofi inside — blanket fort, do not disturb"
         },
         {
-          "id": "huntingversions",
-          "text": "🌩️ Hunting every version — comparing crooners, brain won't settle."
+          "id": "fireplace",
+          "text": "🔥 Fireplace crackle and a slow playlist — pure cozy"
         },
         {
-          "id": "lowglowcroon",
-          "text": "🌿 Low-glow croon — one classic at a time, volume soft."
+          "id": "friendsover",
+          "text": "🏠 Friends over, house full and warm — the more the merrier"
         },
         {
-          "id": "savingit",
-          "text": "🌑 Silence after the chart news — saving Bing for a quieter night."
+          "id": "nightwalk",
+          "text": "🌨️ Bundled-up night walk — cold air, clear head"
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q6_v1",
-      "theme": "jumanji_game_loose_hour_ahead",
+      "theme": "pokemon_prerelease_anticipation",
       "state_target": "desired_state",
-      "prompt": "In Jumanji: Open World the game breaks free of the console and turns the real world into the board. How do you want the next hour of that loose-game energy to feel tonight?",
+      "prompt": "New Pokémon cards land in January — prerelease seats open Jan 23. Tonight, the hour ahead you'd love is...",
       "options": [
         {
-          "id": "rollthedice",
-          "text": "⚡ Roll the dice — next hour's an adventure, bring it on."
+          "id": "rippingpacks",
+          "text": "✨ Ripping open fresh packs — chasing that one shiny pull"
         },
         {
-          "id": "boardmoving",
-          "text": "🌩️ The board's moving without me — brain racing to keep up."
+          "id": "sorting",
+          "text": "🃏 Sorting your collection — every card in its place"
         },
         {
-          "id": "onelevel",
-          "text": "🌿 One level at a time — steady moves, no panic."
+          "id": "gamenight",
+          "text": "🎮 Trading and battling with friends — bragging rights on the line"
         },
         {
-          "id": "pausebutton",
-          "text": "🌑 Hit pause — the game can wait until morning."
+          "id": "wakeme",
+          "text": "😴 Too tired to care — wake me when the packs drop"
         }
       ],
       "allow_skip": true
