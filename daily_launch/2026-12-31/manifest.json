@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-31",
+  "territory": "the_focus",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Late Night Friends",
+    "artist": "Sugoi",
+    "epidemic_track_id": "141850",
+    "duration_seconds": 154.0,
+    "bpm": 90.0,
+    "scene": "Coffee_Shop",
+    "tier": "Tier 1",
+    "plays_in_scene": 95,
+    "search_url": "https://www.epidemicsound.com/search/?term=Late%20Night%20Friends%20Sugoi",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK0FCNT9PKDSAF49MHJ8W1AB.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2026-12-31_reel.mp4",
+        "caption_file": "2026-12-31_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_01_field_report_morning.png",
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#MoodQue #focusMood #EmotionalIntelligence #MindsetShift #LateNightThoughts #focustok #aesthetic #mindset #nightaesthetic #focusenergy #focusseason #focuswisdom #moodregulation #focusjourney #shadowwork #focusthoughts #emotionalregulation #moodboard #focusvibes #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "06:00",
+          "image": "slide_01_field_report_morning.png",
+          "caption": "Today asks you to build something that matters beyond today — start the first stone before you question the whole cathedral."
+        },
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "The work that lasts is rarely the loudest work in the room. Keep laying."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "You put something solid into the world today. It doesn't need to be finished to already be real."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2026-12-31_reel.mp4",
+      "caption_file": "2026-12-31_tiktok_caption.txt"
+    },
+    "facebook": {
+      "caption_file": "2026-12-31_facebook_caption.txt",
+      "image": "slide_01_field_report_morning.png"
+    },
+    "pinterest": {
+      "boards": [
+        "Still Places — Focus & Calm"
+      ],
+      "keywords": [
+        "deep focus",
+        "calm mind",
+        "quiet productivity",
+        "flow state",
+        "mindful focus"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: Why Working Toward Something You Won't Finish Makes the Work More Meaningful",
+          "description": "When the finish line belongs to someone else, the shortcuts get harder to justify — and the quality of your attention quietly shifts.\n\nFor days about deep focus, calm mind, quiet productivity, flow state.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-28_the_focus_aries_706"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: Why Working Toward Something You Won't Finish Makes the Work More Meaningful",
+          "description": "There is a category of effort where you will never see the result, and that distance is not a loss; it is what gives the work its weight.\n\nFor days about flow state, mindful focus, deep focus, calm mind.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-28_the_focus_aries_706"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: Why Working Toward Something You Won't Finish Makes the Work More Meaningful",
+          "description": "Ask who benefits from this being done well ten steps from now — notice whether that question changes how carefully you do it today.\n\nFor days about calm mind, quiet productivity, flow state, mindful focus.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-28_the_focus_aries_706"
+        },
+        {
+          "image": "slide_02_the_arc.png",
+          "title": "Why Working Toward Something You Won't Finish Makes the Work More Meaningful",
+          "description": "Meaning and motivation interact differently when you are building beyond your own timeline; the choices you make in the small moments start to feel less small.\n\nFor days about mindful focus, deep focus, calm mind, quiet productivity.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-28_the_focus_aries_706"
+        },
+        {
+          "image": "slide_03_ques_read.png",
+          "title": "Why Working Toward Something You Won't Finish Makes the Work More Meaningful",
+          "description": "A phase of clearing and closing is unusually good ground for asking what, exactly, you are building — and for whom it is meant to last.\n\nFor days about quiet productivity, flow state, mindful focus, deep focus.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-28_the_focus_aries_706"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "Why Working Toward Something You Won't Finish Makes the Work More Meaningful",
+          "description": "When the finish line belongs to someone else, the shortcuts get harder to justify — and the quality of your attention quietly shifts.\n\nFor days about deep focus, calm mind, quiet productivity, flow state.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-28_the_focus_aries_706"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "Why Working Toward Something You Won't Finish Makes the Work More Meaningful",
+          "description": "There is a category of effort where you will never see the result, and that distance is not a loss; it is what gives the work its weight.\n\nFor days about flow state, mindful focus, deep focus, calm mind.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?story=2026-12-28_the_focus_aries_706"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2026-12-31_facebook_caption.txt",
+    "2026-12-31_instagram_caption.txt",
+    "2026-12-31_lemon8.txt",
+    "2026-12-31_metadata.json",
+    "2026-12-31_pinterest_caption.txt",
+    "2026-12-31_pinterest_pin_01.txt",
+    "2026-12-31_pinterest_pin_02.txt",
+    "2026-12-31_pinterest_pin_03.txt",
+    "2026-12-31_pinterest_pin_05.txt",
+    "2026-12-31_pinterest_pin_06.txt",
+    "2026-12-31_pinterest_pin_07.txt",
+    "2026-12-31_pinterest_pin_08.txt",
+    "2026-12-31_pinterest_pins.json",
+    "2026-12-31_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_01_field_report_morning.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2026-12-31_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}
