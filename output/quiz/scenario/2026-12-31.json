@@ -1,155 +1,155 @@
 {
-  "scan_set_id": "2026-12-30-daily-v1",
+  "scan_set_id": "2026-12-31-daily-v1",
   "date": "2026-12-31",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
       "id": "muse_20261223_q1_v1",
-      "theme": "weird_week_between_holidays",
+      "theme": "new_years_eve_midnight_scene",
       "state_target": "current_state",
-      "prompt": "It's that weird week between Christmas and New Year's where nobody knows what day it is. Tonight, which one are you?",
+      "prompt": "It's New Year's Eve — tonight, where are you when the clock hits midnight?",
       "options": [
         {
-          "id": "holidaymode",
-          "text": "🛋️ Still in holiday mode — pajamas by 7, no regrets"
+          "id": "crowd",
+          "text": "🎆 Out in the crowd — counting down loud with everyone"
         },
         {
-          "id": "reallife",
-          "text": "📅 Back to real life already — alarms, lists, the whole thing"
+          "id": "couch",
+          "text": "🛋️ On the couch — ball drop on TV, blanket on"
         },
         {
-          "id": "countdown",
-          "text": "🎆 Counting down to New Year's — the year can't end fast enough"
+          "id": "hosting",
+          "text": "🎉 Hosting at home — house full, snacks everywhere"
         },
         {
-          "id": "leftovers",
-          "text": "🍗 Running on leftovers and vibes — day unknown, energy low"
+          "id": "bed",
+          "text": "😴 Already in bed — the new year can start without me"
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q2_v1",
-      "theme": "doomsday_critics_vs_fans",
+      "theme": "harry_potter_record_premiere",
       "state_target": "current_state",
-      "prompt": "Avengers: Doomsday just had the biggest opening weekend ever — and critics are calling it Marvel's worst. Tonight, where do you land?",
+      "prompt": "The new Harry Potter series just broke HBO records — 46.8 million watched in three days. Tonight, are you in?",
       "options": [
         {
-          "id": "lovedit",
-          "text": "🍿 Saw it, loved it — critics don't know fun"
+          "id": "watched",
+          "text": "⚡ Already watched both episodes — hooked, next one please"
         },
         {
-          "id": "criticspoint",
-          "text": "🎬 Saw it — yeah, the critics have a point"
+          "id": "binge",
+          "text": "🍿 Saving it for a cozy binge — snacks ready, lights low"
         },
         {
-          "id": "spoilers",
-          "text": "🙈 Haven't seen it — dodging spoilers like it's a sport"
+          "id": "classics",
+          "text": "📚 Sticking with the original movies — classics only tonight"
         },
         {
-          "id": "streaming",
-          "text": "📺 Waiting for it to stream — my couch, my rules"
+          "id": "skipping",
+          "text": "🙈 Skipping it — not my kind of magic"
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q3_v1",
-      "theme": "ai_movie_takedown",
+      "theme": "top10_games_snub",
       "state_target": "response_tendency",
-      "prompt": "Someone made a whole Demon Slayer movie with AI — and Sony just took it down. A fan-made version of something you love disappears tonight. Your move?",
+      "prompt": "Top 10 Games of 2026 lists are out — and your favorite game didn't make the cut. Tonight, your move?",
       "options": [
         {
-          "id": "savecopy",
-          "text": "💾 Save a copy before it's gone — finders keepers"
+          "id": "defend",
+          "text": "🗣️ Defend it online — my pick deserved better"
         },
         {
-          "id": "official",
-          "text": "📀 Watch the official version instead — support the real thing"
+          "id": "playanyway",
+          "text": "🎮 Play it anyway tonight — rankings don't run my backlog"
         },
         {
-          "id": "rant",
-          "text": "🔥 Rant about it online — let the people watch"
+          "id": "tryfirst",
+          "text": "🏆 Try the No. 1 game — okay, show me what the fuss is"
         },
         {
           "id": "shrug",
-          "text": "🤷 Shrug it off — AI movies aren't my thing"
+          "text": "🤷 Shrug it off — my backlog is already too long"
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q4_v1",
-      "theme": "nye_midnight_glass",
+      "theme": "new_years_eve_party_table",
       "state_target": "desired_state",
-      "prompt": "New Year's Eve is tomorrow night — what's in your glass at midnight?",
+      "prompt": "New Year's Eve party table tonight — what are you reaching for first?",
       "options": [
         {
-          "id": "champagne",
-          "text": "🥂 Champagne for the toast — bubbly juice counts too"
+          "id": "cheeseboard",
+          "text": "🧀 Fancy cheese board — tonight we graze in style"
         },
         {
-          "id": "whiskey",
-          "text": "🥃 Whiskey neat — quiet and classy (tea works too)"
+          "id": "pizza",
+          "text": "🍕 Pizza slices — party fuel, no notes"
+        },
+        {
+          "id": "chipsdip",
+          "text": "🍟 Chips and dip — parked by the bowl all night"
         },
         {
           "id": "justwater",
-          "text": "💧 Just water or juice — I don't need anything else"
-        },
-        {
-          "id": "shotgun",
-          "text": "🍺 Shotgun a beer — or chug a soda like you mean it"
+          "text": "💧 Just water — I don't need anything else tonight"
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q5_v1",
-      "theme": "deep_freeze_cold_night_setup",
+      "theme": "sza_low_era_ending_soundtrack",
       "state_target": "desired_state",
-      "prompt": "Half the country is in a deep freeze tonight — Arctic air up north, snow by the Great Lakes. What's your perfect cold-night setup?",
+      "prompt": "SZA just dropped a 'Low' video four years later — 'end of the year, end of an era.' Tonight your soundtrack is...?",
       "options": [
         {
-          "id": "blanketfort",
-          "text": "🎧 Wind outside, lofi inside — blanket fort, do not disturb"
+          "id": "lowrepeat",
+          "text": "🏎️ 'Low' on repeat — windows down, era ending loud"
         },
         {
-          "id": "fireplace",
-          "text": "🔥 Fireplace crackle and a slow playlist — pure cozy"
+          "id": "fullalbum",
+          "text": "💿 Whole SOS album front to back — one last full run"
         },
         {
-          "id": "friendsover",
-          "text": "🏠 Friends over, house full and warm — the more the merrier"
+          "id": "snooze",
+          "text": "🌙 'Snooze' on slow — winding the year down soft"
         },
         {
-          "id": "nightwalk",
-          "text": "🌨️ Bundled-up night walk — cold air, clear head"
+          "id": "silence",
+          "text": "🤫 Silence tonight — era closed, fresh start tomorrow"
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q6_v1",
-      "theme": "pokemon_prerelease_anticipation",
+      "theme": "new_years_eve_weather_split_hour",
       "state_target": "desired_state",
-      "prompt": "New Pokémon cards land in January — prerelease seats open Jan 23. Tonight, the hour ahead you'd love is...",
+      "prompt": "New Year's Eve weather is split tonight — dry and chilly in the East, California getting soaked. The hour ahead you want is...?",
       "options": [
         {
-          "id": "rippingpacks",
-          "text": "✨ Ripping open fresh packs — chasing that one shiny pull"
+          "id": "clearcold",
+          "text": "🎆 Clear and chilly outside — fireworks, cold air, big countdown"
         },
         {
-          "id": "sorting",
-          "text": "🃏 Sorting your collection — every card in its place"
+          "id": "rainwindow",
+          "text": "🌧️ Rain on the window — cozy inside, nowhere to be"
         },
         {
-          "id": "gamenight",
-          "text": "🎮 Trading and battling with friends — bragging rights on the line"
+          "id": "downpour",
+          "text": "☔ Dodging the downpour — plans changing on the fly"
         },
         {
-          "id": "wakeme",
-          "text": "😴 Too tired to care — wake me when the packs drop"
+          "id": "snowsoft",
+          "text": "❄️ Snow falling soft — quiet streets, fresh start"
         }
       ],
       "allow_skip": true

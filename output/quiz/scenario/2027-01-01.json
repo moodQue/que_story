@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2026-12-31-daily-v1",
+  "date": "2027-01-01",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261223_q1_v1",
+      "theme": "new_years_eve_midnight_scene",
+      "state_target": "current_state",
+      "prompt": "It's New Year's Eve — tonight, where are you when the clock hits midnight?",
+      "options": [
+        {
+          "id": "crowd",
+          "text": "🎆 Out in the crowd — counting down loud with everyone"
+        },
+        {
+          "id": "couch",
+          "text": "🛋️ On the couch — ball drop on TV, blanket on"
+        },
+        {
+          "id": "hosting",
+          "text": "🎉 Hosting at home — house full, snacks everywhere"
+        },
+        {
+          "id": "bed",
+          "text": "😴 Already in bed — the new year can start without me"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q2_v1",
+      "theme": "harry_potter_record_premiere",
+      "state_target": "current_state",
+      "prompt": "The new Harry Potter series just broke HBO records — 46.8 million watched in three days. Tonight, are you in?",
+      "options": [
+        {
+          "id": "watched",
+          "text": "⚡ Already watched both episodes — hooked, next one please"
+        },
+        {
+          "id": "binge",
+          "text": "🍿 Saving it for a cozy binge — snacks ready, lights low"
+        },
+        {
+          "id": "classics",
+          "text": "📚 Sticking with the original movies — classics only tonight"
+        },
+        {
+          "id": "skipping",
+          "text": "🙈 Skipping it — not my kind of magic"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q3_v1",
+      "theme": "top10_games_snub",
+      "state_target": "response_tendency",
+      "prompt": "Top 10 Games of 2026 lists are out — and your favorite game didn't make the cut. Tonight, your move?",
+      "options": [
+        {
+          "id": "defend",
+          "text": "🗣️ Defend it online — my pick deserved better"
+        },
+        {
+          "id": "playanyway",
+          "text": "🎮 Play it anyway tonight — rankings don't run my backlog"
+        },
+        {
+          "id": "tryfirst",
+          "text": "🏆 Try the No. 1 game — okay, show me what the fuss is"
+        },
+        {
+          "id": "shrug",
+          "text": "🤷 Shrug it off — my backlog is already too long"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q4_v1",
+      "theme": "new_years_eve_party_table",
+      "state_target": "desired_state",
+      "prompt": "New Year's Eve party table tonight — what are you reaching for first?",
+      "options": [
+        {
+          "id": "cheeseboard",
+          "text": "🧀 Fancy cheese board — tonight we graze in style"
+        },
+        {
+          "id": "pizza",
+          "text": "🍕 Pizza slices — party fuel, no notes"
+        },
+        {
+          "id": "chipsdip",
+          "text": "🍟 Chips and dip — parked by the bowl all night"
+        },
+        {
+          "id": "justwater",
+          "text": "💧 Just water — I don't need anything else tonight"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q5_v1",
+      "theme": "sza_low_era_ending_soundtrack",
+      "state_target": "desired_state",
+      "prompt": "SZA just dropped a 'Low' video four years later — 'end of the year, end of an era.' Tonight your soundtrack is...?",
+      "options": [
+        {
+          "id": "lowrepeat",
+          "text": "🏎️ 'Low' on repeat — windows down, era ending loud"
+        },
+        {
+          "id": "fullalbum",
+          "text": "💿 Whole SOS album front to back — one last full run"
+        },
+        {
+          "id": "snooze",
+          "text": "🌙 'Snooze' on slow — winding the year down soft"
+        },
+        {
+          "id": "silence",
+          "text": "🤫 Silence tonight — era closed, fresh start tomorrow"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q6_v1",
+      "theme": "new_years_eve_weather_split_hour",
+      "state_target": "desired_state",
+      "prompt": "New Year's Eve weather is split tonight — dry and chilly in the East, California getting soaked. The hour ahead you want is...?",
+      "options": [
+        {
+          "id": "clearcold",
+          "text": "🎆 Clear and chilly outside — fireworks, cold air, big countdown"
+        },
+        {
+          "id": "rainwindow",
+          "text": "🌧️ Rain on the window — cozy inside, nowhere to be"
+        },
+        {
+          "id": "downpour",
+          "text": "☔ Dodging the downpour — plans changing on the fly"
+        },
+        {
+          "id": "snowsoft",
+          "text": "❄️ Snow falling soft — quiet streets, fresh start"
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
