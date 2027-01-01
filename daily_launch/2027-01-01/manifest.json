@@ -1,0 +1,143 @@
+{
+  "date": "2027-01-01",
+  "territory": "the_focus",
+  "arm": "A",
+  "arm_format": "territory_talk",
+  "in_test": false,
+  "short_file": null,
+  "video_has_audio": false,
+  "music": {
+    "title": "Late Night Friends",
+    "artist": "Sugoi",
+    "epidemic_track_id": "141850",
+    "duration_seconds": 154.0,
+    "bpm": 90.0,
+    "scene": "Coffee_Shop",
+    "tier": "Tier 1",
+    "plays_in_scene": 95,
+    "search_url": "https://www.epidemicsound.com/search/?term=Late%20Night%20Friends%20Sugoi",
+    "source_url": "https://audiocdn.epidemicsound.com/lqmp3/01KK0FCNT9PKDSAF49MHJ8W1AB.mp3",
+    "baked_into_video": false,
+    "note": "The mp4 is SILENT — add this track in Canva from the Epidemic Sound integration before posting."
+  },
+  "posts": {
+    "instagram": {
+      "reel": {
+        "video": "video/2027-01-01_reel.mp4",
+        "caption_file": "2027-01-01_instagram_caption.txt"
+      },
+      "carousel": {
+        "slides": [
+          "slide_01_field_report_morning.png",
+          "slide_02_the_arc.png",
+          "slide_03_ques_read.png",
+          "slide_04_ques_move.png",
+          "slide_05_about.png"
+        ],
+        "hashtags": "#MoodQue #focusMood #EmotionalIntelligence #MindsetShift #LateNightThoughts #focustok #aesthetic #mindset #nightaesthetic #focusenergy #focusseason #focuswisdom #moodregulation #focusjourney #shadowwork #focusthoughts #emotionalregulation #moodboard #focusvibes #bloomscrolling"
+      },
+      "field_report": [
+        {
+          "time_et": "06:00",
+          "image": "slide_01_field_report_morning.png",
+          "caption": "Today asks you to build something that matters beyond the moment — start the one thing you'd want to still be standing long after the noise clears."
+        },
+        {
+          "time_et": "14:00",
+          "image": "slide_01_field_report_afternoon.png",
+          "caption": "The work that lasts is rarely the loudest work in the room. Keep your hands on it."
+        },
+        {
+          "time_et": "22:00",
+          "image": "slide_01_field_report_evening.png",
+          "caption": "You laid a stone today. You may not see the ceiling from here. That's not a problem — that's a cathedral."
+        }
+      ]
+    },
+    "tiktok": {
+      "video": "video/2027-01-01_reel.mp4",
+      "caption_file": "2027-01-01_tiktok_caption.txt"
+    },
+    "facebook": {
+      "caption_file": "2027-01-01_facebook_caption.txt",
+      "image": "slide_01_field_report_morning.png"
+    },
+    "pinterest": {
+      "boards": [
+        "Still Places — Focus & Calm"
+      ],
+      "keywords": [
+        "deep focus",
+        "calm mind",
+        "quiet productivity",
+        "flow state",
+        "mindful focus"
+      ],
+      "pins": [
+        {
+          "image": "slide_01_field_report.png",
+          "title": "Today's reading: Why Working on Something You'll Never See Finished Can Be the Most Meaningful…",
+          "description": "Motivation tied to personal reward has a short shelf life — motivation tied to contribution can outlast almost anything, including your ability to see the outcome.\n\nFor days about deep focus, calm mind, quiet productivity, flow state.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?territory=zenith"
+        },
+        {
+          "image": "slide_01_field_report_afternoon.png",
+          "title": "What it means: Why Working on Something You'll Never See Finished Can Be the Most Meaningful Work…",
+          "description": "When the work stops being about you, something shifts: the noise quiets, the excuses thin out, and the craft itself becomes the point.\n\nFor days about flow state, mindful focus, deep focus, calm mind.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?territory=zenith"
+        },
+        {
+          "image": "slide_01_field_report_evening.png",
+          "title": "What to do: Why Working on Something You'll Never See Finished Can Be the Most Meaningful Work You…",
+          "description": "Cathedral thinking isn't about sacrifice — it's about anchoring effort to a horizon wide enough that ego can't crowd it out.\n\nFor days about calm mind, quiet productivity, flow state, mindful focus.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?territory=zenith"
+        },
+        {
+          "image": "slide_03_ques_read.png",
+          "title": "Why Working on Something You'll Never See Finished Can Be the Most Meaningful Work You Do",
+          "description": "The next time a task feels pointless because the payoff is too far away, try asking what it makes possible for whoever comes after you — and notice whether the work sits differently in your hands.\n\nFor days about mindful focus, deep focus, calm mind, quiet productivity.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?territory=zenith"
+        },
+        {
+          "image": "slide_04_ques_move.png",
+          "title": "Why Working on Something You'll Never See Finished Can Be the Most Meaningful Work You Do",
+          "description": "Quiet completion is its own kind of momentum: finishing something well, even without an audience, is a form of contribution that travels further than you can track.\n\nFor days about quiet productivity, flow state, mindful focus, deep focus.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?territory=zenith"
+        },
+        {
+          "image": "slide_05_about.png",
+          "title": "Why Working on Something You'll Never See Finished Can Be the Most Meaningful Work You Do",
+          "description": "Motivation tied to personal reward has a short shelf life — motivation tied to contribution can outlast almost anything, including your ability to see the outcome.\n\nFor days about deep focus, calm mind, quiet productivity, flow state.\n\nDaily field readings at moodque.github.io/que_story\n\n#moodQue #EmotionalIntelligence",
+          "link": "https://moodque.github.io/que_story/?territory=zenith"
+        }
+      ]
+    }
+  },
+  "files": [
+    "2027-01-01_facebook_caption.txt",
+    "2027-01-01_instagram_caption.txt",
+    "2027-01-01_lemon8.txt",
+    "2027-01-01_metadata.json",
+    "2027-01-01_pinterest_caption.txt",
+    "2027-01-01_pinterest_pin_01.txt",
+    "2027-01-01_pinterest_pin_02.txt",
+    "2027-01-01_pinterest_pin_03.txt",
+    "2027-01-01_pinterest_pin_06.txt",
+    "2027-01-01_pinterest_pin_07.txt",
+    "2027-01-01_pinterest_pin_08.txt",
+    "2027-01-01_pinterest_pins.json",
+    "2027-01-01_tiktok_caption.txt",
+    "POST_THIS.txt",
+    "daily_card.png",
+    "slide_01_field_report.png",
+    "slide_01_field_report_afternoon.png",
+    "slide_01_field_report_evening.png",
+    "slide_01_field_report_morning.png",
+    "slide_02_the_arc.png",
+    "slide_03_ques_read.png",
+    "slide_04_ques_move.png",
+    "slide_05_about.png",
+    "video/2027-01-01_reel.mp4"
+  ],
+  "note": "One field-read card per post: the carousel uses the MORNING card only; afternoon/evening cards are separate timed posts."
+}
