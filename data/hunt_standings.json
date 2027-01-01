@@ -3,6 +3,11 @@
  "year": 2026,
  "realms": [
   {
+   "realm": "The Storm Lands",
+   "week": 1,
+   "all_time": 11
+  },
+  {
    "realm": "The Hollow Grounds",
    "week": 1,
    "all_time": 10
@@ -11,11 +16,6 @@
    "realm": "The Lit Realms",
    "week": 1,
    "all_time": 9
-  },
-  {
-   "realm": "The Storm Lands",
-   "week": 0,
-   "all_time": 10
   },
   {
    "realm": "The Still Places",
