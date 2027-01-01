@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2027-01-01-daily-v1",
+  "date": "2027-01-02",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261223_q1_v1",
+      "theme": "rose_parade_rained_out_new_years_day",
+      "state_target": "current_state",
+      "prompt": "It's New Year's Day — and the Rose Parade just got rained out to tomorrow for the first time ever. Tonight, your Jan 1 looks like...?",
+      "options": [
+        {
+          "id": "paradetomorrow",
+          "text": "🌹 Parade tomorrow instead — tradition, just a day late"
+        },
+        {
+          "id": "stillcelebrating",
+          "text": "🎉 Still celebrating — new year energy needs no parade"
+        },
+        {
+          "id": "couchallday",
+          "text": "🛋️ Couch all day — honestly, the rain did me a favor"
+        },
+        {
+          "id": "sleepingthrough",
+          "text": "😴 Sleeping through it — midnight took everything I had"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q2_v1",
+      "theme": "new_years_day_bowl_tripleheader",
+      "state_target": "current_state",
+      "prompt": "Three college football bowl games back-to-back today, ending with the Rose Bowl tonight. Tonight, are you in?",
+      "options": [
+        {
+          "id": "allthree",
+          "text": "🏈 All three games — couch, snacks, full bowl-day mode"
+        },
+        {
+          "id": "justrosebowl",
+          "text": "📺 Just the Rose Bowl tonight — one big game is enough"
+        },
+        {
+          "id": "backgroundgame",
+          "text": "🍿 Game in the background — here for the company"
+        },
+        {
+          "id": "skippingfootball",
+          "text": "🙈 Skipping football — not my kind of New Year's Day"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q3_v1",
+      "theme": "gta6_hideout_guide_vs_blind",
+      "state_target": "response_tendency",
+      "prompt": "GTA 6 gang hideout guides are everywhere tonight — every location, mapped. Your move?",
+      "options": [
+        {
+          "id": "guideopen",
+          "text": "🗺️ Guide open, clearing them all — efficient and proud"
+        },
+        {
+          "id": "goinginblind",
+          "text": "🎮 No guide, going in blind — finding them is the fun"
+        },
+        {
+          "id": "wanderingcity",
+          "text": "🌆 Wandering the city instead — hideouts can wait tonight"
+        },
+        {
+          "id": "toomuchmap",
+          "text": "😵 Too many guides, too much map — I'll start tomorrow"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q4_v1",
+      "theme": "new_years_day_lucky_food",
+      "state_target": "desired_state",
+      "prompt": "New Year's Day lucky-food tradition tonight — what's on your plate for good luck?",
+      "options": [
+        {
+          "id": "blackeyedpeas",
+          "text": "🍀 Black-eyed peas and greens — luck, fully loaded"
+        },
+        {
+          "id": "porksauerkraut",
+          "text": "🥬 Pork and sauerkraut — family tradition, every year"
+        },
+        {
+          "id": "takeoutcouch",
+          "text": "🍕 Takeout on the couch — new year, same favorites"
+        },
+        {
+          "id": "justwater",
+          "text": "💧 Just water — I don't need anything else tonight"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q5_v1",
+      "theme": "netflix_january_first_watch",
+      "state_target": "desired_state",
+      "prompt": "New Netflix movies and shows land for January tonight — fresh queue, new year. Your first watch setup is...?",
+      "options": [
+        {
+          "id": "movienight",
+          "text": "🍿 Movie night with people — first pick of the year, together"
+        },
+        {
+          "id": "solobinge",
+          "text": "🌙 Solo cozy binge — blanket on, lights low, episode one"
+        },
+        {
+          "id": "backgroundwatch",
+          "text": "🎧 Something in the background — half watching, fully relaxing"
+        },
+        {
+          "id": "queueitall",
+          "text": "📋 Queue it all, watch none — my list grows faster than I do"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q6_v1",
+      "theme": "first_night_of_2027_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "First night of 2027 tonight — the hour ahead you'd love is...?",
+      "options": [
+        {
+          "id": "freshstart",
+          "text": "✨ Fresh-start energy — resolutions out, feeling optimistic"
+        },
+        {
+          "id": "findinggroove",
+          "text": "🎵 Finding my groove — music on, easing into the year"
+        },
+        {
+          "id": "samedayrepeat",
+          "text": "🔁 Same day on repeat — honestly, it feels like yesterday"
+        },
+        {
+          "id": "readyfordoover",
+          "text": "⚡ Ready for a do-over — day one and I'm already restarting"
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}

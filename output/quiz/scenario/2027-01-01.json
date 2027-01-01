@@ -1,101 +1,101 @@
 {
-  "scan_set_id": "2026-12-31-daily-v1",
+  "scan_set_id": "2027-01-01-daily-v1",
   "date": "2027-01-01",
   "timezone": "America/New_York",
   "closes_at": null,
   "questions": [
     {
       "id": "muse_20261223_q1_v1",
-      "theme": "new_years_eve_midnight_scene",
+      "theme": "rose_parade_rained_out_new_years_day",
       "state_target": "current_state",
-      "prompt": "It's New Year's Eve — tonight, where are you when the clock hits midnight?",
+      "prompt": "It's New Year's Day — and the Rose Parade just got rained out to tomorrow for the first time ever. Tonight, your Jan 1 looks like...?",
       "options": [
         {
-          "id": "crowd",
-          "text": "🎆 Out in the crowd — counting down loud with everyone"
+          "id": "paradetomorrow",
+          "text": "🌹 Parade tomorrow instead — tradition, just a day late"
         },
         {
-          "id": "couch",
-          "text": "🛋️ On the couch — ball drop on TV, blanket on"
+          "id": "stillcelebrating",
+          "text": "🎉 Still celebrating — new year energy needs no parade"
         },
         {
-          "id": "hosting",
-          "text": "🎉 Hosting at home — house full, snacks everywhere"
+          "id": "couchallday",
+          "text": "🛋️ Couch all day — honestly, the rain did me a favor"
         },
         {
-          "id": "bed",
-          "text": "😴 Already in bed — the new year can start without me"
+          "id": "sleepingthrough",
+          "text": "😴 Sleeping through it — midnight took everything I had"
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q2_v1",
-      "theme": "harry_potter_record_premiere",
+      "theme": "new_years_day_bowl_tripleheader",
       "state_target": "current_state",
-      "prompt": "The new Harry Potter series just broke HBO records — 46.8 million watched in three days. Tonight, are you in?",
+      "prompt": "Three college football bowl games back-to-back today, ending with the Rose Bowl tonight. Tonight, are you in?",
       "options": [
         {
-          "id": "watched",
-          "text": "⚡ Already watched both episodes — hooked, next one please"
+          "id": "allthree",
+          "text": "🏈 All three games — couch, snacks, full bowl-day mode"
         },
         {
-          "id": "binge",
-          "text": "🍿 Saving it for a cozy binge — snacks ready, lights low"
+          "id": "justrosebowl",
+          "text": "📺 Just the Rose Bowl tonight — one big game is enough"
         },
         {
-          "id": "classics",
-          "text": "📚 Sticking with the original movies — classics only tonight"
+          "id": "backgroundgame",
+          "text": "🍿 Game in the background — here for the company"
         },
         {
-          "id": "skipping",
-          "text": "🙈 Skipping it — not my kind of magic"
+          "id": "skippingfootball",
+          "text": "🙈 Skipping football — not my kind of New Year's Day"
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q3_v1",
-      "theme": "top10_games_snub",
+      "theme": "gta6_hideout_guide_vs_blind",
       "state_target": "response_tendency",
-      "prompt": "Top 10 Games of 2026 lists are out — and your favorite game didn't make the cut. Tonight, your move?",
+      "prompt": "GTA 6 gang hideout guides are everywhere tonight — every location, mapped. Your move?",
       "options": [
         {
-          "id": "defend",
-          "text": "🗣️ Defend it online — my pick deserved better"
+          "id": "guideopen",
+          "text": "🗺️ Guide open, clearing them all — efficient and proud"
         },
         {
-          "id": "playanyway",
-          "text": "🎮 Play it anyway tonight — rankings don't run my backlog"
+          "id": "goinginblind",
+          "text": "🎮 No guide, going in blind — finding them is the fun"
         },
         {
-          "id": "tryfirst",
-          "text": "🏆 Try the No. 1 game — okay, show me what the fuss is"
+          "id": "wanderingcity",
+          "text": "🌆 Wandering the city instead — hideouts can wait tonight"
         },
         {
-          "id": "shrug",
-          "text": "🤷 Shrug it off — my backlog is already too long"
+          "id": "toomuchmap",
+          "text": "😵 Too many guides, too much map — I'll start tomorrow"
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q4_v1",
-      "theme": "new_years_eve_party_table",
+      "theme": "new_years_day_lucky_food",
       "state_target": "desired_state",
-      "prompt": "New Year's Eve party table tonight — what are you reaching for first?",
+      "prompt": "New Year's Day lucky-food tradition tonight — what's on your plate for good luck?",
       "options": [
         {
-          "id": "cheeseboard",
-          "text": "🧀 Fancy cheese board — tonight we graze in style"
+          "id": "blackeyedpeas",
+          "text": "🍀 Black-eyed peas and greens — luck, fully loaded"
         },
         {
-          "id": "pizza",
-          "text": "🍕 Pizza slices — party fuel, no notes"
+          "id": "porksauerkraut",
+          "text": "🥬 Pork and sauerkraut — family tradition, every year"
         },
         {
-          "id": "chipsdip",
-          "text": "🍟 Chips and dip — parked by the bowl all night"
+          "id": "takeoutcouch",
+          "text": "🍕 Takeout on the couch — new year, same favorites"
         },
         {
           "id": "justwater",
@@ -106,50 +106,50 @@
     },
     {
       "id": "muse_20261223_q5_v1",
-      "theme": "sza_low_era_ending_soundtrack",
+      "theme": "netflix_january_first_watch",
       "state_target": "desired_state",
-      "prompt": "SZA just dropped a 'Low' video four years later — 'end of the year, end of an era.' Tonight your soundtrack is...?",
+      "prompt": "New Netflix movies and shows land for January tonight — fresh queue, new year. Your first watch setup is...?",
       "options": [
         {
-          "id": "lowrepeat",
-          "text": "🏎️ 'Low' on repeat — windows down, era ending loud"
+          "id": "movienight",
+          "text": "🍿 Movie night with people — first pick of the year, together"
         },
         {
-          "id": "fullalbum",
-          "text": "💿 Whole SOS album front to back — one last full run"
+          "id": "solobinge",
+          "text": "🌙 Solo cozy binge — blanket on, lights low, episode one"
         },
         {
-          "id": "snooze",
-          "text": "🌙 'Snooze' on slow — winding the year down soft"
+          "id": "backgroundwatch",
+          "text": "🎧 Something in the background — half watching, fully relaxing"
         },
         {
-          "id": "silence",
-          "text": "🤫 Silence tonight — era closed, fresh start tomorrow"
+          "id": "queueitall",
+          "text": "📋 Queue it all, watch none — my list grows faster than I do"
         }
       ],
       "allow_skip": true
     },
     {
       "id": "muse_20261223_q6_v1",
-      "theme": "new_years_eve_weather_split_hour",
+      "theme": "first_night_of_2027_hour_ahead",
       "state_target": "desired_state",
-      "prompt": "New Year's Eve weather is split tonight — dry and chilly in the East, California getting soaked. The hour ahead you want is...?",
+      "prompt": "First night of 2027 tonight — the hour ahead you'd love is...?",
       "options": [
         {
-          "id": "clearcold",
-          "text": "🎆 Clear and chilly outside — fireworks, cold air, big countdown"
+          "id": "freshstart",
+          "text": "✨ Fresh-start energy — resolutions out, feeling optimistic"
         },
         {
-          "id": "rainwindow",
-          "text": "🌧️ Rain on the window — cozy inside, nowhere to be"
+          "id": "findinggroove",
+          "text": "🎵 Finding my groove — music on, easing into the year"
         },
         {
-          "id": "downpour",
-          "text": "☔ Dodging the downpour — plans changing on the fly"
+          "id": "samedayrepeat",
+          "text": "🔁 Same day on repeat — honestly, it feels like yesterday"
         },
         {
-          "id": "snowsoft",
-          "text": "❄️ Snow falling soft — quiet streets, fresh start"
+          "id": "readyfordoover",
+          "text": "⚡ Ready for a do-over — day one and I'm already restarting"
         }
       ],
       "allow_skip": true
