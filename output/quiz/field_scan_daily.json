@@ -1,9 +1,9 @@
 {
   "quiz_id": "field_scan_daily",
-  "quiz_version": "2027.01.01",
+  "quiz_version": "2027.01.02",
   "quiz_type": "field_scan",
-  "date": "2027-01-01",
-  "territory": "The Pressure",
+  "date": "2027-01-02",
+  "territory": "The Static",
   "quadrant": "The Storm Lands",
   "lunar_phase": "Last Quarter",
   "dominant_signal": "disputes",
@@ -59,22 +59,22 @@
       "url": "https://www.youtube.com/playlist?list=PLDz1shJrVQtUmwbyaK-6YC9ynNWAv-wed",
       "in_step": false,
       "you": "Lit",
-      "field": "The Pressure",
+      "field": "The Static",
       "territory": "the_gathering",
       "display_name": "The Gathering",
-      "text": "Your scan reads Lit · the field reads The Pressure. Balance sits in The Gathering — step outside into Nature for a while."
+      "text": "Your scan reads Lit · the field reads The Static. Balance sits in The Gathering — step outside into Nature for a while."
     },
     "storm_lands": {
-      "scene": "Synthwave",
-      "scene_label": "Synthwave",
-      "invite": "take a Synthwave night drive",
-      "url": "https://www.youtube.com/playlist?list=PLDz1shJrVQtV9Bq-zbtvq9CrFolhXnBu4",
+      "scene": "",
+      "scene_label": "the live stream",
+      "invite": "tune in to the live stream",
+      "url": "https://www.youtube.com/@moodQue/live",
       "in_step": true,
       "you": "Storm",
-      "field": "The Pressure",
-      "territory": "the_pressure",
-      "display_name": "The Pressure",
-      "text": "Your scan matches the field — you're in step with The Pressure today. Take a Synthwave night drive."
+      "field": "The Static",
+      "territory": "the_static",
+      "display_name": "The Static",
+      "text": "Your scan matches the field — you're in step with The Static today. Tune in to the live stream."
     },
     "hollow_grounds": {
       "scene": "Rain",
@@ -83,10 +83,10 @@
       "url": "https://www.youtube.com/playlist?list=PLDz1shJrVQtW6TtX6lf33iWs_LouTfSHr",
       "in_step": false,
       "you": "Hollow",
-      "field": "The Pressure",
+      "field": "The Static",
       "territory": "the_weight",
       "display_name": "The Weight",
-      "text": "Your scan reads Hollow · the field reads The Pressure. Balance sits in The Weight — sit with the Rain for a bit."
+      "text": "Your scan reads Hollow · the field reads The Static. Balance sits in The Weight — sit with the Rain for a bit."
     },
     "still_places": {
       "scene": "Jazz",
@@ -95,10 +95,10 @@
       "url": "https://www.youtube.com/playlist?list=PLDz1shJrVQtXrFz4hy6HpZVifVwEOL3Kd",
       "in_step": false,
       "you": "Still",
-      "field": "The Pressure",
+      "field": "The Static",
       "territory": "the_wandering",
       "display_name": "The Wandering",
-      "text": "Your scan reads Still · the field reads The Pressure. Balance sits in The Wandering — slip into some Late Night Jazz."
+      "text": "Your scan reads Still · the field reads The Static. Balance sits in The Wandering — slip into some Late Night Jazz."
     }
   },
   "yesterday": {
