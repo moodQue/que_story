@@ -1,0 +1,158 @@
+{
+  "scan_set_id": "2027-01-02-daily-v1",
+  "date": "2027-01-03",
+  "timezone": "America/New_York",
+  "closes_at": null,
+  "questions": [
+    {
+      "id": "muse_20261223_q1_v1",
+      "theme": "rose_parade_finally_rolls_saturday",
+      "state_target": "current_state",
+      "prompt": "The Rose Parade finally rolls today — a day late after the rain. Tonight, your parade day looked like...?",
+      "options": [
+        {
+          "id": "everyfloat",
+          "text": "🌹 Watched every float — tradition saved, worth the wait"
+        },
+        {
+          "id": "brunchcrowd",
+          "text": "🥞 Brunch with people — parade on, plates full, cozy crowd"
+        },
+        {
+          "id": "highlights",
+          "text": "📺 Slept in, caught the highlights — best floats, no alarm"
+        },
+        {
+          "id": "skipped",
+          "text": "😴 Skipped it entirely — yesterday's rain used up my parade energy"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q2_v1",
+      "theme": "gta6_in_game_podcasts_drive",
+      "state_target": "current_state",
+      "prompt": "GTA 6 has five fake podcasts you can listen to while you drive around. Tonight, your in-game drive sounds like...?",
+      "options": [
+        {
+          "id": "truecrime",
+          "text": "🎙️ True-crime episode, locked in — one more, then I'll park"
+        },
+        {
+          "id": "radioloud",
+          "text": "🎶 Music radio loud — windows down, podcast can wait"
+        },
+        {
+          "id": "backgroundpod",
+          "text": "🌙 Podcast in the background — half listening, fully cruising"
+        },
+        {
+          "id": "stationskip",
+          "text": "📻 Skipping stations nonstop — can't settle on anything tonight"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q3_v1",
+      "theme": "best_horror_2026_movie_night_dilemma",
+      "state_target": "response_tendency",
+      "prompt": "The best horror movies of 2026 lists are out — and your movie-night pick is the scariest one. Tonight, your move?",
+      "options": [
+        {
+          "id": "lightsoff",
+          "text": "🍿 Lights off, all in — scare me properly or not at all"
+        },
+        {
+          "id": "blanketshield",
+          "text": "🛋️ Blanket shield ready — watching through my fingers"
+        },
+        {
+          "id": "comedyinstead",
+          "text": "😂 Comedy instead — my heart says no thank you tonight"
+        },
+        {
+          "id": "leaveroom",
+          "text": "🙈 Leaving the room at the scary parts — I'll hear about it after"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q4_v1",
+      "theme": "first_saturday_brunch_for_dinner",
+      "state_target": "desired_state",
+      "prompt": "First Saturday of the year — brunch-for-dinner tonight. What's on your plate?",
+      "options": [
+        {
+          "id": "pancakes",
+          "text": "🥞 Pancake stack with everything — Saturday rules apply"
+        },
+        {
+          "id": "eggscoffee",
+          "text": "🍳 Eggs and coffee, simple and perfect — cafe at home"
+        },
+        {
+          "id": "leftoversnacks",
+          "text": "🧀 Leftover party snacks — grazing my way through the fridge"
+        },
+        {
+          "id": "justwater",
+          "text": "💧 Just water — I don't need anything else tonight"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q5_v1",
+      "theme": "lana_del_rey_two_albums_wait",
+      "state_target": "desired_state",
+      "prompt": "Lana Del Rey just announced TWO albums for April — tracklists and all. Tonight, your waiting soundtrack is...?",
+      "options": [
+        {
+          "id": "oldlana",
+          "text": "💿 Old Lana on repeat — dreamy, patient, counting down"
+        },
+        {
+          "id": "singles",
+          "text": "🎧 The new singles on loop — 'Henry, Come On' until April"
+        },
+        {
+          "id": "playlistparty",
+          "text": "✨ Making an April playlist with friends — release day, planned"
+        },
+        {
+          "id": "silence",
+          "text": "🤫 Silence tonight — saving my ears for the real thing"
+        }
+      ],
+      "allow_skip": true
+    },
+    {
+      "id": "muse_20261223_q6_v1",
+      "theme": "jan2_weather_split_hour_ahead",
+      "state_target": "desired_state",
+      "prompt": "January weather is split tonight — warm in the middle, rain easing in the West, snow in the Northeast. The hour ahead you want is...?",
+      "options": [
+        {
+          "id": "windowsopen",
+          "text": "☀️ Windows open, springlike air — January, is that you?"
+        },
+        {
+          "id": "rainwindow",
+          "text": "🌧️ Rain on the window — cozy inside, nowhere to be"
+        },
+        {
+          "id": "snowsoft",
+          "text": "❄️ Snow falling soft — quiet streets, fresh start"
+        },
+        {
+          "id": "dodgingsleet",
+          "text": "☔ Dodging sleet and slush — plans changing on the fly"
+        }
+      ],
+      "allow_skip": true
+    }
+  ]
+}
